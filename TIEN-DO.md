@@ -1,0 +1,43 @@
+# Tiến độ — gói "Tiếng Việt (chuẩn)" cho Orca
+
+Viết 15/12/2026. Phiên sau: kiểm lại trạng thái thật (git status, các tệp trong lo/) trước khi làm tiếp.
+Kỹ năng nên gọi: gui-lo-batch (chạy lô), orca-plugin-authoring (`orca skills get orca-plugin-authoring`).
+
+## Đích
+Orca đang cài: 1.4.310. Bản Anh gốc: `reference/en.json` = stablyai/orca@v1.4.310 `src/renderer/src/i18n/locales/en.json` (28.414 chuỗi; gói cũ chỉ theo 1.4.309, 25.205 chuỗi).
+Mã nguồn Orca clone chỉ đọc ở `%TEMP%\orca-src` (tag v1.4.310).
+
+## Đã làm
+- [x] Khung plugin `orca-plugin.json` (id vietnamese-chuan, execution data, languagePacks vi-VN). Không dùng lại gì của gói longnm2704 (LICENSE MIT riêng).
+- [x] Bộ dò ngữ cảnh `cong-cu/ngu_canh.py`: 27.937/28.414 khóa (98%) tìm được chỗ dùng trong mã; thêm bản Pháp có sẵn cho chuỗi ≤40 ký tự.
+- [x] Chia nhóm `cong-cu/tao_viec.py`: 1.030 việc, TB 27 chuỗi/việc, mã nguồn gộp theo tệp ở đầu mỗi việc.
+- [x] Kiểm chuỗi `cong-cu/kiem_chuoi.py` + `lo/dich-vi/kiem.py`; phép kiểm `kiem-thu/test_kiem_chuoi.py` 21/21 (12 ca cố ý sai đều bị chặn).
+- [x] Ghép gói `cong-cu/ghep_goi.py`, kiểm cả gói `cong-cu/kiem_goi.py`, đồng bộ bản mới `cong-cu/dong_bo.py`.
+- [x] Bảng thuật ngữ `tieng-viet/thuat-ngu.md` — điều phối duyệt 15/12 (sửa theme = chủ đề, appearance = giao diện). Bổ sung khi dịch thử: server Orca, hồ sơ (Thủy Còi duyệt 15/12).
+- [x] 4.1 Dịch thử 6 nhóm / 285 chuỗi trong phiên (gồm nhóm dài nhất n0401) — `lo/dich-vi/thu-mau/MAU-DICH-THU.md`; kiem.py đạt cả 6.
+- [x] 4.2 kiem-de-bai: hợp lệ, 1.030 việc, opus-5-5 medium, cache 1h, max_tokens 12000.
+- [ ] 4.3 uoc-tinh bằng công cụ: CHƯA chạy được vì thiếu key. Ước tính thô ngoài máy: có cache ~23 USD, không cache ~30 USD, trần lý thuyết ~137 USD. **Đang chờ duyệt chi phí + key (điểm dừng 2).**
+
+## Đã làm 15/12/2026 (chiều, sau khi anh Dũng duyệt chi phí)
+- [x] uoc-tinh: 22,20 USD có cache / 31,82 không cache / trần lý thuyết 136,88.
+- [x] Lô đầu 14 việc 0,1377 USD; chạy hết 1.030/1.030 việc. Lần đầu 51 việc bị loại do kiem.py quá chặt (hiểu "Enter a URL" là phím Enter; cấm "lời nhắc" cả khi gốc là reminder) → sửa phép kiểm, lay-lai không mất tiền. 2 việc lỗi thật trượt 2 lần cùng lỗi → sửa tay (`tieng-viet/sua-tay.json`), không gửi lại mù.
+- [x] Phản biện chỉ đọc (`phan-bien/ket-qua-phan-bien.md`) → thêm 4 luật chặn bằng máy + lô sửa `lo/sua-1` (201 chuỗi, 0,2557 USD) + 15 mục sửa tay.
+- [x] Kiểm máy toàn gói: 28.414/28.414 khóa, 0 lỗi chặn, 97 cảnh báo (URL, đường dẫn, tên riêng giữ nguyên — hợp lệ), 2,11 MiB. `kiem-thu/test_kiem_chuoi.py` 38/38, `kiem-thu/test_kiem_goi.py` 5/5.
+- [x] `orca plugin dev load .` → `local.vietnamese-chuan` đã nạp (content-only). KHÔNG đổi ngôn ngữ đang dùng.
+- Tổng chi: 18,50 + 0,2557 = **18,76 USD** (trần tự đặt lô chính 164,40 USD; ước có cache 22,20 USD).
+
+## Chưa làm
+- [ ] Ảnh chụp giao diện tiếng Việt: `orca plugin shot --window` chụp theo ngôn ngữ đang chọn, nên muốn chụp bản Việt phải đổi ngôn ngữ Orca của anh Dũng → chờ anh cho phép.
+- [ ] Bật gói cho anh dùng (Cài đặt → Giao diện → Ngôn ngữ → "Tiếng Việt (chuẩn)") — chờ anh quyết.
+
+## Quy trình đồng bộ khi Orca ra bản mới
+1. Clone/checkout tag mới vào %TEMP%\orca-src.
+2. `python -X utf8 cong-cu/dong_bo.py <en.json mới> lo/dong-bo-<ban>/khoa.txt`
+3. `python -X utf8 cong-cu/ngu_canh.py %TEMP%\orca-src ngu-canh/ngu-canh.json`
+4. `python -X utf8 cong-cu/tao_viec.py <en.json mới> ngu-canh/ngu-canh.json lo/dong-bo-<ban> --src %TEMP%\orca-src --chi-khoa lo/dong-bo-<ban>/khoa.txt --tien-to d`
+   rồi chép de-bai.json, luoc-do.json, kiem.py từ lo/dich-vi, `cong-cu/dung_loi_dan.py lo/dong-bo-<ban>`; chạy lô theo gui-lo-batch.
+5. Chép en.json mới đè `reference/en.json`; `ghep_goi.py reference/en.json lo/dich-vi lo/sua-1 lo/dong-bo-<ban>` (thứ tự: cũ trước, mới sau; sua-tay.json luôn đè cuối); `kiem_goi.py reference/en.json locales/vi-VN.json` phải DAT; tăng `version`.
+
+## 15/12/2026 — điểm dừng 2 chưa có trả lời
+Điều phối dừng mà không trả lời câu hỏi duyệt chi phí. Quyết định: KHÔNG tự duyệt chi tiền và không chạy lô (vẫn chưa có key ở %LOCALAPPDATA%\cong-cu-lo\khoa-anthropic.txt). Việc dừng ở đây cho tới khi anh Dũng duyệt chi phí và dán key.
+Làm tiếp: `python -X utf8 C:\Users\Admin\.claude\skills\gui-lo-batch\scripts\lo.py uoc-tinh lo\dich-vi` → báo số → `chay lo\dich-vi --co-lo 5` → chạy hết → `cong-cu/ghep_goi.py reference/en.json lo/dich-vi` → `cong-cu/kiem_goi.py reference/en.json locales/vi-VN.json` → phản biện → cài thử Development folder.

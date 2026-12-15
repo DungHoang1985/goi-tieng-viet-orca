@@ -1,0 +1,60 @@
+"""Kiểm một cặp (tiếng Anh, tiếng Việt). Trả danh sách lỗi (chặn) và cảnh báo (không chặn)."""
+import re, sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent))
+from chung import cac_bien
+
+# từ cấm -> chỉ cấm khi câu gốc có thuật ngữ Anh tương ứng (None = luôn cấm)
+CAM = {'tác nhân': 'agent', 'đặc vụ': 'agent', 'lời nhắc': 'prompt', 'kỹ năng': 'skill', 'cam kết': 'commit',
+       'chi nhánh': 'branch', 'yêu cầu kéo': 'pull request', 'cây công trình': 'worktree',
+       'không gian làm việc': 'workspace', 'tập tin': None, 'người mẫu': 'model', 'công nhân': 'worker',
+       'hộp cát': 'sandbox', 'hái anh đào': 'cherry'}
+GIU = ['worktree', 'workspace', 'agent', 'pull request', 'terminal', 'plugin']
+TEN_PHIM = r'(?:Ctrl|Cmd|Shift|Alt|Option|Enter|Return|Esc|Escape|Backspace|Tab|Space)'
+# Chỉ tính là phím khi: ký hiệu ⌘⇧⌥⌃↵, đứng cạnh dấu +, hoặc ngay sau press/hit/tap (Anh) — "Enter a URL" là động từ, không phải phím
+PHIM_EN = re.compile(r'[⌘⇧⌥⌃↵]|' + TEN_PHIM + r'(?=\s*\+)|(?<=\+)\s*' + TEN_PHIM + r'\b|(?:(?<=press )|(?<=Press )|(?<=hit )|(?<=Hit )|(?<=tap )|(?<=Tap ))' + TEN_PHIM + r'\b')
+
+def phim(s):
+    return sorted(x.strip() for x in PHIM_EN.findall(s))
+
+def kiem_cap(en, vi, khoa=''):
+    loi, cb = [], []
+    if not isinstance(vi, str) or not vi.strip():
+        return ['trống'], cb
+    bien_vi = cac_bien(vi)
+    if khoa.endswith('_one') and '{{count}}' in bien_vi and '{{count}}' not in cac_bien(en):
+        bien_vi.remove('{{count}}')  # dạng số ít tiếng Anh viết chữ "1"; tiếng Việt dùng {{count}} là đúng
+    if cac_bien(en) != bien_vi:
+        loi.append(f'biến/thẻ lệch: EN {cac_bien(en)} VI {cac_bien(vi)}')
+    if en.count('\n') != vi.count('\n'):
+        loi.append(f'số dòng lệch: EN {en.count(chr(10))} VI {vi.count(chr(10))}')
+    for a, b in (('…', '…'), ('...', '...')):
+        if en.rstrip().endswith(a) and not vi.rstrip().endswith(b):
+            loi.append(f'mất "{a}" cuối chuỗi')
+    if en[:1].isspace() != vi[:1].isspace() or en[-1:].isspace() != vi[-1:].isspace():
+        loi.append('khoảng trắng đầu/cuối lệch')
+    for k in set(phim(en)):
+        if vi.count(k) < phim(en).count(k):
+            loi.append(f'mất phím tắt "{k}"')
+    tv = vi.lower()
+    for w, goc in CAM.items():
+        if goc is not None and not re.search(r'\b' + goc, en, re.I):
+            continue
+        if re.search(r'(?<!\w)' + re.escape(w) + r'(?!\w)', tv) and w not in en.lower():
+            loi.append(f'từ cấm "{w}"')
+    if re.search(r'(?<!\w)(hãy|vui lòng)(?!\w)', tv) and not re.search(r'\bplease\b', en, re.I):
+        loi.append('"hãy"/"vui lòng" khi gốc không có "please"')
+    if re.search(r'\b(thay thế|thay vào đó)\s*[.!]?\s*$', tv) and re.search(r'\binstead\b', en, re.I):
+        loi.append('"thay thế/thay vào đó" ở cuối câu (instead)')
+    if 'ghép đôi' in tv and re.search(r'\bpair', en, re.I):
+        loi.append('"ghép đôi" (dùng "ghép nối")')
+    if 'nhàn rỗi' in tv:
+        loi.append('"nhàn rỗi" (dùng "rảnh")')
+    for w in GIU:
+        if re.search(r'\b' + w + r's?\b', en, re.I) and w not in tv:
+            cb.append(f'thiếu thuật ngữ giữ nguyên "{w}"')
+    if re.search(r'\bbạn\b', tv) and not re.search(r'\byou', en, re.I):
+        cb.append('thêm "bạn" khi gốc không có "you"')
+    if vi == en and len(re.findall(r'[A-Za-z]{3,}', en)) >= 3:
+        cb.append('giữ nguyên tiếng Anh')
+    return loi, cb

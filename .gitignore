@@ -1,0 +1,9 @@
+__pycache__/
+lo/*/dang-chay.*
+lo/*/thu-*/
+.orca/
+ngu-canh/
+lo/*/viec.jsonl
+lo/*/nhom/
+lo/*/__pycache__/
+lo/*/dang-chay.khoa

@@ -1,0 +1,21 @@
+{
+  "manifestVersion": 2,
+  "execution": "data",
+  "id": "vietnamese-chuan",
+  "name": "Tiếng Việt (chuẩn)",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Giao diện Orca bằng tiếng Việt, dịch theo ngữ cảnh từng chuỗi trong mã nguồn, giữ nguyên thuật ngữ lập trình quen dùng (agent, worktree, commit, pull request...).",
+  "engines": {
+    "orca": ">=1.4.309"
+  },
+  "contributes": {
+    "languagePacks": [
+      {
+        "locale": "vi-VN",
+        "path": "locales/vi-VN.json",
+        "displayName": "Tiếng Việt (chuẩn)"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+Trần tự đặt: 7.420661 USD (trần lý thuyết của 47 việc x 1.2).
+Đã gửi lô msgbatch_01FFRJxvqPVKmFRsyzSiti6f: 47 việc (ước 1.3899 USD; đã chi 0.0000 / trần 7.420661 USD)
+  lô msgbatch_01FFRJxvqPVKmFRsyzSiti6f: đang chạy 47
+  lô msgbatch_01FFRJxvqPVKmFRsyzSiti6f: đang chạy 47
+  lô msgbatch_01FFRJxvqPVKmFRsyzSiti6f: đang chạy 47
+  lô msgbatch_01FFRJxvqPVKmFRsyzSiti6f: đang chạy 47
+  lô msgbatch_01FFRJxvqPVKmFRsyzSiti6f: đang chạy 47
+  lô msgbatch_01FFRJxvqPVKmFRsyzSiti6f: đang chạy 47
+  lô msgbatch_01FFRJxvqPVKmFRsyzSiti6f xong: 47 việc, 0.2557 USD; việc này đã chi 0.2557 USD
+sua-1: 46/47 xong · 1 lần bỏ qua · đã chi 0.2557 USD
+CHUYEN_CLAUDE_CODE: con_viec_bi_bo_qua
+THOAT 10

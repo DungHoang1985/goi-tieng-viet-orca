@@ -1,0 +1,18 @@
+{
+  "_ghi_chu": "Bản sửa tay, ghép đè sau cùng (ghep_goi.py). Nguồn: phản biện chỉ đọc 15/12/2026. Mỗi mục: khóa -> bản Việt. Khi Orca đổi chữ Anh của khóa, kiem_goi.py vẫn kiểm; xem lại nếu nghĩa đổi.",
+  "auto.components.editor.LargeDiffFallback.20857938dd": "Số dòng bản đã sửa",
+  "components.native-chat.goal.limited": "Mục tiêu chạm hạn mức",
+  "auto.components.feature.wall.ReviewPRViewAnimatedVisual.dfe313e0c9": "ĐANG MỞ",
+  "auto.components.TaskPage.7da41c9225": "Ngày mục tiêu",
+  "components.native-chat.composer.optionValueShort.medium": "Vừa",
+  "auto.hooks.useSettingsNavigationMetadata.dev": "Công cụ nhà phát triển",
+  "components.workspace.cleanup.browse.undeletable": "{{count}} workspace không thể xóa",
+  "components.settings.voice.micTest.testAgain": "Kiểm tra lại",
+  "settings.windowMaterial.off": "Không trong suốt",
+  "settings.windowMaterial.translucent": "Bán trong suốt",
+  "bots.tabs.homeTitle": "Trang chính",
+  "components.native-chat.sideChat.argumentHint": "<question>",
+  "auto.components.feature.wall.ConnectIntegrationsList.list_end": ", và ",
+  "components.native-chat.explicitChatWindows": "Khung chat của agent này chưa hỗ trợ trên Windows. Mở agent trong terminal.",
+  "wslRuntimeRetired.hint": "Muốn chạy agent trong WSL thì thêm dự án trên máy chủ WSL của nó."
+}

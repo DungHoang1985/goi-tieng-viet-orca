@@ -1,0 +1,41 @@
+Trần tự đặt: 164.397888 USD (trần lý thuyết của 1030 việc x 1.2).
+  lô msgbatch_01G5PUjhX1JA54ZQ7wi3NBh3: đang chạy 1
+  lô msgbatch_01G5PUjhX1JA54ZQ7wi3NBh3: đang chạy 1
+  lô msgbatch_01G5PUjhX1JA54ZQ7wi3NBh3 xong: 1 việc, 0.0212 USD; việc này đã chi 0.1589 USD
+Đã gửi lô msgbatch_016WvVLn8WCHHCKsaUVoaAxA: 260 việc (ước 8.0621 USD; đã chi 0.1589 / trần 164.397888 USD)
+  lô msgbatch_016WvVLn8WCHHCKsaUVoaAxA: đang chạy 260
+  lô msgbatch_016WvVLn8WCHHCKsaUVoaAxA: đang chạy 260
+  lô msgbatch_016WvVLn8WCHHCKsaUVoaAxA: đang chạy 260
+  lô msgbatch_016WvVLn8WCHHCKsaUVoaAxA: đang chạy 260
+  lô msgbatch_016WvVLn8WCHHCKsaUVoaAxA: đang chạy 260
+  lô msgbatch_016WvVLn8WCHHCKsaUVoaAxA: đang chạy 260
+  lô msgbatch_016WvVLn8WCHHCKsaUVoaAxA xong: 260 việc, 5.1724 USD; việc này đã chi 5.3314 USD
+Đã gửi lô msgbatch_012PtLoEPicwm4pHRtgNxUJT: 260 việc (ước 8.0621 USD; đã chi 5.3314 / trần 164.397888 USD)
+  lô msgbatch_012PtLoEPicwm4pHRtgNxUJT: đang chạy 260
+  lô msgbatch_012PtLoEPicwm4pHRtgNxUJT: đang chạy 260
+  lô msgbatch_012PtLoEPicwm4pHRtgNxUJT: đang chạy 260
+  lô msgbatch_012PtLoEPicwm4pHRtgNxUJT: đang chạy 260
+  lô msgbatch_012PtLoEPicwm4pHRtgNxUJT: đang chạy 260
+  lô msgbatch_012PtLoEPicwm4pHRtgNxUJT: đang chạy 260
+  lô msgbatch_012PtLoEPicwm4pHRtgNxUJT: đang chạy 260
+  lô msgbatch_012PtLoEPicwm4pHRtgNxUJT xong: 260 việc, 7.6199 USD; việc này đã chi 12.9514 USD
+Đã gửi lô msgbatch_01Qcw8yh8M8scKSzQLvxJhez: 260 việc (ước 8.0621 USD; đã chi 12.9514 / trần 164.397888 USD)
+  lô msgbatch_01Qcw8yh8M8scKSzQLvxJhez: đang chạy 260
+  lô msgbatch_01Qcw8yh8M8scKSzQLvxJhez: đang chạy 260
+  lô msgbatch_01Qcw8yh8M8scKSzQLvxJhez: đang chạy 260
+  lô msgbatch_01Qcw8yh8M8scKSzQLvxJhez: đang chạy 260
+  lô msgbatch_01Qcw8yh8M8scKSzQLvxJhez: đang chạy 260
+  lô msgbatch_01Qcw8yh8M8scKSzQLvxJhez: đang chạy 260
+  lô msgbatch_01Qcw8yh8M8scKSzQLvxJhez xong: 260 việc, 2.2855 USD; việc này đã chi 15.2369 USD
+Đã gửi lô msgbatch_01Q82SPXaamJCq8mPLzhDJUp: 235 việc (ước 7.2869 USD; đã chi 15.2369 / trần 164.397888 USD)
+  lô msgbatch_01Q82SPXaamJCq8mPLzhDJUp: đang chạy 235
+  lô msgbatch_01Q82SPXaamJCq8mPLzhDJUp: đang chạy 235
+  lô msgbatch_01Q82SPXaamJCq8mPLzhDJUp: đang chạy 235
+  lô msgbatch_01Q82SPXaamJCq8mPLzhDJUp: đang chạy 235
+  lô msgbatch_01Q82SPXaamJCq8mPLzhDJUp: đang chạy 235
+  lô msgbatch_01Q82SPXaamJCq8mPLzhDJUp: đang chạy 235
+  lô msgbatch_01Q82SPXaamJCq8mPLzhDJUp: đang chạy 235
+  lô msgbatch_01Q82SPXaamJCq8mPLzhDJUp xong: 235 việc, 3.2033 USD; việc này đã chi 18.4403 USD
+dich-vi: 979/1030 xong · 51 lần bỏ qua · đã chi 18.4403 USD
+CHUYEN_CLAUDE_CODE: con_viec_bi_bo_qua
+THOAT 10
