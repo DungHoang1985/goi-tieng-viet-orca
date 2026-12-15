@@ -56,9 +56,35 @@ Thấy chữ dịch chưa ổn:
      Lệnh kiểm phải in `KET QUA: DAT`.
    - Đổi thuật ngữ chung thì sửa cả `tieng-viet/thuat-ngu.md` và nêu lý do.
 
-## Dịch bổ sung khi Orca ra bản mới
+## Chế độ dịch bổ sung
 
-Xem mục [Chế độ dịch bổ sung](#chế-độ-dịch-bổ-sung).
+Khi Orca cập nhật, chỉ cần dịch phần chữ mới hoặc đổi.
+
+**Kiểm (miễn phí, không gọi AI, không cần mạng):**
+
+```sh
+python -X utf8 cong-cu/cap-nhat.py --kiem
+```
+
+So bản tiếng Anh của Orca **đang cài trên máy** (đọc trong thư mục cài đặt) với bản gói đã dịch (`reference/en.json`).
+Thoát `0` khi có chuỗi mới, đổi hoặc bỏ (cần cập nhật); `1` khi không có gì; `2` khi lỗi. Hợp để đặt lịch chạy hằng ngày.
+
+**Cập nhật:**
+
+```sh
+python -X utf8 cong-cu/cap-nhat.py            # ngưỡng mặc định 2 USD
+python -X utf8 cong-cu/cap-nhat.py --nguong 5 # nâng ngưỡng sau khi đã duyệt
+```
+
+Các bước:
+1. Trích chuỗi mới, đổi, bỏ.
+2. Lấy mã nguồn Orca đúng phiên bản (clone vào `%TEMP%`, chỉ đọc) để có ngữ cảnh; cập nhật danh sách khóa được bảo vệ.
+3. Chỉ dịch phần mới hoặc đổi, qua công cụ lô dùng chung `gui-lo-batch`. Cấu hình: Claude Opus 5.5, effort medium, cùng lời dặn và bảng thuật ngữ, có cache.
+4. **Ước tính trước khi chi tiền.** Vượt ngưỡng thì dừng (mã `3`), in ba con số để xin duyệt.
+5. Ghép vào gói, kiểm máy toàn gói (không đạt thì trả gói về như cũ, mã `5`), nạp lại gói, tăng `version`, commit và đẩy lên GitHub (`--khong-day` để chỉ commit).
+
+Ngắt giữa chừng rồi chạy lại: lệnh tiếp tục thư mục `lo/dong-bo-<bản>` cũ, không dịch lại phần đã xong.
+Công cụ lô cần key Anthropic theo hướng dẫn của `gui-lo-batch`; người đóng góp không có key vẫn có thể sửa tay theo mục *Đóng góp*.
 
 ## Cấu trúc
 

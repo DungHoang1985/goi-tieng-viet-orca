@@ -41,3 +41,9 @@ Mã nguồn Orca clone chỉ đọc ở `%TEMP%\orca-src` (tag v1.4.310).
 ## 15/12/2026 — điểm dừng 2 chưa có trả lời
 Điều phối dừng mà không trả lời câu hỏi duyệt chi phí. Quyết định: KHÔNG tự duyệt chi tiền và không chạy lô (vẫn chưa có key ở %LOCALAPPDATA%\cong-cu-lo\khoa-anthropic.txt). Việc dừng ở đây cho tới khi anh Dũng duyệt chi phí và dán key.
 Làm tiếp: `python -X utf8 C:\Users\Admin\.claude\skills\gui-lo-batch\scripts\lo.py uoc-tinh lo\dich-vi` → báo số → `chay lo\dich-vi --co-lo 5` → chạy hết → `cong-cu/ghep_goi.py reference/en.json lo/dich-vi` → `cong-cu/kiem_goi.py reference/en.json locales/vi-VN.json` → phản biện → cài thử Development folder.
+
+## 16/12/2026
+- Rà giao diện bằng ảnh (51 màn hình, chế độ nền): sửa 104 chuỗi, 6 luật nhất quán chặn bằng máy, luật khóa bảo vệ của Orca (`cong-cu/bao_ve.py`). Bảng lỗi: `ra-soat-giao-dien/BANG-LOI.md`.
+- Công khai: https://github.com/DungHoang1985/goi-tieng-viet-orca (lịch sử đã đổi email tác giả sang noreply GitHub).
+- Chế độ dịch bổ sung: `cong-cu/cap-nhat.py` (`--kiem` thoát 0 khi cần cập nhật). Phép thử `kiem-thu/test_cap_nhat.py`.
+- Quy trình đồng bộ thủ công ở trên được thay bằng `cap-nhat.py`.
