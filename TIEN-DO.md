@@ -27,7 +27,7 @@ Mã nguồn Orca clone chỉ đọc ở `%TEMP%\orca-src` (tag v1.4.310).
 - Tổng chi: 18,50 + 0,2557 = **18,76 USD** (trần tự đặt lô chính 164,40 USD; ước có cache 22,20 USD).
 
 ## Chưa làm
-- [ ] Ảnh chụp giao diện tiếng Việt: `orca plugin shot --window` chụp theo ngôn ngữ đang chọn, nên muốn chụp bản Việt phải đổi ngôn ngữ Orca của anh Dũng → chờ anh cho phép.
+- [ ] Ảnh chụp giao diện tiếng Việt (15/12: điều phối chọn B — chờ anh Dũng tự chọn 'Tiếng Việt (chuẩn)' trong Cài đặt → Giao diện → Ngôn ngữ, Thủy Côi báo lại thì chụp bằng `orca plugin shot --window`; auto mode chặn đổi ngôn ngữ qua RPC, không xin quyền đó): `orca plugin shot --window` chụp theo ngôn ngữ đang chọn, nên muốn chụp bản Việt phải đổi ngôn ngữ Orca của anh Dũng → chờ anh cho phép.
 - [ ] Bật gói cho anh dùng (Cài đặt → Giao diện → Ngôn ngữ → "Tiếng Việt (chuẩn)") — chờ anh quyết.
 
 ## Quy trình đồng bộ khi Orca ra bản mới
