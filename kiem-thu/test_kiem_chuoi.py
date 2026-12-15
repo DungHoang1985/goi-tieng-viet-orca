@@ -26,8 +26,11 @@ DUNG = [
     ('Show tabs in Table view', 'Hiện tab ở chế độ Bảng'),
     ('Ctrl+click to open', 'Ctrl+nhấp để mở'),
 ]
-DUNG_KHOA = [('x.notListed_one', '1 more workspace is not listed.', '{{count}} workspace nữa không được liệt kê.')]
-SAI_KHOA = [('x.notListed_other', '{{count}} more', 'thêm nhiều'), ('x.a', 'One more', 'Thêm {{count}}')]
+DUNG_KHOA = [('components.native-chat.tool.runPair', '{{value0}} and {{value1}}', '{{value0}} · {{value1}}'),
+             ('x.notListed_one', '1 more workspace is not listed.', '{{count}} workspace nữa không được liệt kê.')]
+SAI_KHOA = [('components.native-chat.tool.runPair', '{{value0}} and {{value1}}', '{{value0}} và {{value1}}'),
+            ('components.native-chat.tool.runListSeparator', ', ', ', '),
+            ('x.notListed_other', '{{count}} more', 'thêm nhiều'), ('x.a', 'One more', 'Thêm {{count}}')]
 SAI = [
     ('Left', ''),                                           # trống
     ('Delete {{count}} files', 'Xóa {{số}} tệp'),            # đổi tên biến

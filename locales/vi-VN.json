@@ -23449,7 +23449,7 @@
         "commandAttachmentsUnsupported": "Gỡ tệp đính kèm trước khi dùng lệnh phiên trò chuyện.",
         "optionValueShort": {
           "minimal": "Tối thiểu",
-          "medium": "Vừa",
+          "medium": "Trung bình",
           "xhigh": "Rất cao"
         },
         "imageUnavailable": "Không có bản xem trước",
@@ -23539,9 +23539,9 @@
         },
         "runBrowserOne": "Đã dùng trình duyệt",
         "runPlanOne": "Đã cập nhật kế hoạch",
-        "runPair": "{{value0}} và {{value1}}",
-        "runList": "{{value0}} và {{value1}}",
-        "runListSeparator": ", ",
+        "runPair": "{{value0}} · {{value1}}",
+        "runList": "{{value0}} · {{value1}}",
+        "runListSeparator": " · ",
         "runLiveBrowserOne": "Đang dùng trình duyệt",
         "runLivePlanOne": "Đang cập nhật kế hoạch",
         "showBrowserPage": "Hiện",

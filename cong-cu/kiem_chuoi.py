@@ -19,10 +19,18 @@ TO_HOP = re.compile(r'(?:\b(?:Ctrl|Cmd|Shift|Alt|Option|Mod)|[⌘⇧⌥⌃])(?:\
 def phim(s):
     return sorted(x.strip() for x in PHIM_EN.findall(s))
 
+# Khóa nối mệnh đề: Orca chỉ viết thường chữ đầu mệnh đề sau với en/es/fr/pt/ru/tr
+# (LOWERCASE_CONTINUATION_LANGUAGES trong native-chat-tool-run-sentence.ts), tiếng Việt thì giữ chữ hoa
+# ("Đã dùng 1 công cụ và Đã chạy 4 lệnh"). Không được nối bằng "và"/"," — dùng dấu "·".
+KHOA_NOI_MENH_DE = {'components.native-chat.tool.runPair', 'components.native-chat.tool.runList',
+                    'components.native-chat.tool.runListSeparator'}
+
 def kiem_cap(en, vi, khoa=''):
     loi, cb = [], []
     if not isinstance(vi, str) or not vi.strip():
         return ['trống'], cb
+    if khoa in KHOA_NOI_MENH_DE and '·' not in vi:
+        loi.append('khóa nối mệnh đề phải dùng "·" (Orca không viết thường mệnh đề sau cho tiếng Việt)')
     bien_vi = cac_bien(vi)
     if khoa.endswith('_one') and '{{count}}' in bien_vi and '{{count}}' not in cac_bien(en):
         bien_vi.remove('{{count}}')  # dạng số ít tiếng Anh viết chữ "1"; tiếng Việt dùng {{count}} là đúng
@@ -33,7 +41,7 @@ def kiem_cap(en, vi, khoa=''):
     for a, b in (('…', '…'), ('...', '...')):
         if en.rstrip().endswith(a) and not vi.rstrip().endswith(b):
             loi.append(f'mất "{a}" cuối chuỗi')
-    if en[:1].isspace() != vi[:1].isspace() or en[-1:].isspace() != vi[-1:].isspace():
+    if khoa not in KHOA_NOI_MENH_DE and (en[:1].isspace() != vi[:1].isspace() or en[-1:].isspace() != vi[-1:].isspace()):
         loi.append('khoảng trắng đầu/cuối lệch')
     if thu_tu_the(en) != thu_tu_the(vi) and sorted(thu_tu_the(en)) == sorted(thu_tu_the(vi)):
         loi.append('thứ tự thẻ lệch')

@@ -4,7 +4,7 @@
   "components.native-chat.goal.limited": "Mục tiêu chạm hạn mức",
   "auto.components.feature.wall.ReviewPRViewAnimatedVisual.dfe313e0c9": "ĐANG MỞ",
   "auto.components.TaskPage.7da41c9225": "Ngày mục tiêu",
-  "components.native-chat.composer.optionValueShort.medium": "Vừa",
+  "components.native-chat.composer.optionValueShort.medium": "Trung bình",
   "auto.hooks.useSettingsNavigationMetadata.dev": "Công cụ nhà phát triển",
   "components.workspace.cleanup.browse.undeletable": "{{count}} workspace không thể xóa",
   "components.settings.voice.micTest.testAgain": "Kiểm tra lại",
@@ -14,5 +14,8 @@
   "components.native-chat.sideChat.argumentHint": "<question>",
   "auto.components.feature.wall.ConnectIntegrationsList.list_end": ", và ",
   "components.native-chat.explicitChatWindows": "Khung chat của agent này chưa hỗ trợ trên Windows. Mở agent trong terminal.",
-  "wslRuntimeRetired.hint": "Muốn chạy agent trong WSL thì thêm dự án trên máy chủ WSL của nó."
+  "wslRuntimeRetired.hint": "Muốn chạy agent trong WSL thì thêm dự án trên máy chủ WSL của nó.",
+  "components.native-chat.tool.runPair": "{{value0}} · {{value1}}",
+  "components.native-chat.tool.runList": "{{value0}} · {{value1}}",
+  "components.native-chat.tool.runListSeparator": " · "
 }
