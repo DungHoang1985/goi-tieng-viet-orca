@@ -19,7 +19,14 @@ nc = doc_json(a.ngu_canh) if a.ngu_canh != '-' else {}
 khoa = list(en)
 if a.chi_khoa:
     chon = {l.strip() for l in Path(a.chi_khoa).read_text(encoding='utf-8').splitlines() if l.strip()}
+    la = chon - set(en)
+    if la:
+        print(f'CANH BAO: {len(la)} khóa trong --chi-khoa không có trong bản Anh, bỏ qua (vd {sorted(la)[:3]})')
     khoa = [k for k in khoa if k in chon]
+if not khoa:
+    print('Không có khóa nào cần dịch.'); sys.exit(0)
+if (Path(a.thu_muc) / 'xong.jsonl').exists():
+    print('Thư mục việc đã có xong.jsonl: tạo lại sẽ trùng mã việc. Dùng thư mục mới.'); sys.exit(2)
 
 def cha(k):
     return k.rsplit('.', 1)[0] if '.' in k else ''

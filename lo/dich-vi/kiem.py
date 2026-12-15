@@ -12,6 +12,8 @@ def kiem(du_lieu, viec):
         raise ValueError('thiếu ds')
     ra = {}
     for m in ds:
+        if not isinstance(m, dict):
+            raise ValueError('phần tử ds không phải object')
         k = str(m.get('k'))
         if k in ra:
             raise ValueError(f'trùng k={k}')
@@ -20,8 +22,9 @@ def kiem(du_lieu, viec):
         raise ValueError(f'khóa lệch: thiếu {sorted(set(goc)-set(ra))[:10]} thừa {sorted(set(ra)-set(goc))[:10]}')
     sua = json.loads((_T.parent.parent / 'tieng-viet/sua-tay.json').read_text(encoding='utf-8'))
     for k, g in goc.items():
-        if g['khoa'] in sua:
-            ra[k] = sua[g['khoa']]  # khóa đã sửa tay: dùng bản sửa tay
+        # khóa đã sửa tay: dùng bản sửa tay chỉ khi nó còn hợp với chữ Anh hiện tại; không thì giữ kết quả mô hình
+        if g['khoa'] in sua and not kiem_cap(g['en'], sua[g['khoa']], g['khoa'])[0]:
+            ra[k] = sua[g['khoa']]
     loi = []
     for k, g in goc.items():
         l, _ = kiem_cap(g['en'], ra[k], g['khoa'])

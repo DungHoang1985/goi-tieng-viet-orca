@@ -36,7 +36,7 @@ Mã nguồn Orca clone chỉ đọc ở `%TEMP%\orca-src` (tag v1.4.310).
 3. `python -X utf8 cong-cu/ngu_canh.py %TEMP%\orca-src ngu-canh/ngu-canh.json`
 4. `python -X utf8 cong-cu/tao_viec.py <en.json mới> ngu-canh/ngu-canh.json lo/dong-bo-<ban> --src %TEMP%\orca-src --chi-khoa lo/dong-bo-<ban>/khoa.txt --tien-to d`
    rồi chép de-bai.json, luoc-do.json, kiem.py từ lo/dich-vi, `cong-cu/dung_loi_dan.py lo/dong-bo-<ban>`; chạy lô theo gui-lo-batch.
-5. Chép en.json mới đè `reference/en.json`; `ghep_goi.py reference/en.json lo/dich-vi lo/sua-1 lo/dong-bo-<ban>` (thứ tự: cũ trước, mới sau; sua-tay.json luôn đè cuối); `kiem_goi.py reference/en.json locales/vi-VN.json` phải DAT; tăng `version`.
+5. Chép en.json mới đè `reference/en.json`; `ghep_goi.py reference/en.json lo/dong-bo-<ban> --khoa lo/dong-bo-<ban>/khoa.txt` (CHỈ ghép thư mục mới; vi-VN.json đã chứa phần cũ; sua-tay.json đè cuối). Nếu dong_bo.py in "CAN XEM LAI" thì xem lại các mục sửa tay đó; `kiem_goi.py reference/en.json locales/vi-VN.json` phải DAT; tăng `version`.
 
 ## 15/12/2026 — điểm dừng 2 chưa có trả lời
 Điều phối dừng mà không trả lời câu hỏi duyệt chi phí. Quyết định: KHÔNG tự duyệt chi tiền và không chạy lô (vẫn chưa có key ở %LOCALAPPDATA%\cong-cu-lo\khoa-anthropic.txt). Việc dừng ở đây cho tới khi anh Dũng duyệt chi phí và dán key.

@@ -20,6 +20,11 @@ DUNG = [
     ('Please sign in again.', 'Vui lòng đăng nhập lại.'),
     ('Instead, save an API key.', 'Thay vào đó, lưu API key.'),
     ('Pair this Mac', 'Ghép nối máy Mac này'),
+    ('Press Cmd+K to search', 'Nhấn Cmd+K để tìm'),
+    ('Run `git status` first', 'Chạy `git status` trước'),
+    ('Connect with ssh %h', 'Kết nối bằng ssh %h'),
+    ('Show tabs in Table view', 'Hiện tab ở chế độ Bảng'),
+    ('Ctrl+click to open', 'Ctrl+nhấp để mở'),
 ]
 DUNG_KHOA = [('x.notListed_one', '1 more workspace is not listed.', '{{count}} workspace nữa không được liệt kê.')]
 SAI_KHOA = [('x.notListed_other', '{{count}} more', 'thêm nhiều'), ('x.a', 'One more', 'Thêm {{count}}')]
@@ -44,6 +49,12 @@ SAI = [
     ('Save an API key instead.', 'Lưu API key thay thế.'),   # instead -> cuối câu
     ('Pair this Mac', 'Ghép đôi máy Mac này'),
     ('Idle', 'Nhàn rỗi'),
+    ('Press Cmd+K to search', 'Nhấn Cmd+L để tìm'),          # đổi phím chữ trong tổ hợp
+    ('Press Ctrl+1', 'Nhấn Ctrl+2'),
+    ('Run `git status` first', 'Chạy `trạng thái git` trước'),  # dịch mã trong backtick
+    ('Connect with ssh %h', 'Kết nối bằng ssh'),             # mất %h
+    ('<b>Bold</b> text', '</b>Đậm<b> chữ'),                  # đảo thứ tự thẻ
+    ('Use Shift+Tab', 'Dùng Shift+Tabs'),                     # "Tabs" không phải phím Tab
 ]
 hong = 0
 for en, vi in DUNG:
@@ -60,5 +71,3 @@ for k, en, vi in SAI_KHOA:
     if not l: print('CA SAI LOT QUA:', k, repr(vi)); hong += 1
 tong = len(DUNG) + len(SAI) + len(DUNG_KHOA) + len(SAI_KHOA)
 print(f'{tong-hong}/{tong} DAT'); sys.exit(1 if hong else 0)
-print(f'{len(DUNG)+len(SAI)-hong}/{len(DUNG)+len(SAI)} DAT')
-sys.exit(1 if hong else 0)

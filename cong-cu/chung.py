@@ -42,7 +42,8 @@ MAU_GIU = [
     re.compile(r'\{\{[^{}]*\}\}'),             # biến i18next {{x}}
     re.compile(r'\$t\([^)]*\)'),               # lồng $t(...)
     re.compile(r'</?[A-Za-z][\w.-]*\s*/?>'),   # thẻ <b>, </b>, <actor/>
-    re.compile(r'%(?:\d+\$)?[sdif]'),          # %s %d
+    re.compile(r'%(?:\d+\$)?[sdifh]'),         # %s %d %h
+    re.compile(r'`[^`\n]+`'),                  # đoạn mã trong backtick: giữ nguyên
     re.compile(r'(?<![{\w])\{[A-Za-z_][\w]*\}(?!\})'),  # {host}
 ]
 
@@ -51,3 +52,8 @@ def cac_bien(s):
     for m in MAU_GIU:
         ra += m.findall(s)
     return sorted(ra)
+
+THE_RE = re.compile(r'</?[A-Za-z][\w.-]*\s*/?>')
+
+def thu_tu_the(s):
+    return THE_RE.findall(s)

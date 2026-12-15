@@ -2,7 +2,7 @@
 import re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from chung import cac_bien
+from chung import cac_bien, thu_tu_the
 
 # từ cấm -> chỉ cấm khi câu gốc có thuật ngữ Anh tương ứng (None = luôn cấm)
 CAM = {'tác nhân': 'agent', 'đặc vụ': 'agent', 'lời nhắc': 'prompt', 'kỹ năng': 'skill', 'cam kết': 'commit',
@@ -13,6 +13,8 @@ GIU = ['worktree', 'workspace', 'agent', 'pull request', 'terminal', 'plugin']
 TEN_PHIM = r'(?:Ctrl|Cmd|Shift|Alt|Option|Enter|Return|Esc|Escape|Backspace|Tab|Space)'
 # Chỉ tính là phím khi: ký hiệu ⌘⇧⌥⌃↵, đứng cạnh dấu +, hoặc ngay sau press/hit/tap (Anh) — "Enter a URL" là động từ, không phải phím
 PHIM_EN = re.compile(r'[⌘⇧⌥⌃↵]|' + TEN_PHIM + r'(?=\s*\+)|(?<=\+)\s*' + TEN_PHIM + r'\b|(?:(?<=press )|(?<=Press )|(?<=hit )|(?<=Hit )|(?<=tap )|(?<=Tap ))' + TEN_PHIM + r'\b')
+
+TO_HOP = re.compile(r'(?:\b(?:Ctrl|Cmd|Shift|Alt|Option|Mod)|[⌘⇧⌥⌃])(?:\s*\+\s*(?:F\d{1,2}\b|' + TEN_PHIM + r'\b|[A-Za-z0-9](?![A-Za-z0-9])|[⌘⇧⌥⌃↵\[\]\\/.,;=`-]))+')
 
 def phim(s):
     return sorted(x.strip() for x in PHIM_EN.findall(s))
@@ -33,8 +35,13 @@ def kiem_cap(en, vi, khoa=''):
             loi.append(f'mất "{a}" cuối chuỗi')
     if en[:1].isspace() != vi[:1].isspace() or en[-1:].isspace() != vi[-1:].isspace():
         loi.append('khoảng trắng đầu/cuối lệch')
+    if thu_tu_the(en) != thu_tu_the(vi) and sorted(thu_tu_the(en)) == sorted(thu_tu_the(vi)):
+        loi.append('thứ tự thẻ lệch')
+    for th in TO_HOP.findall(en):
+        if vi.count(th) < en.count(th):
+            loi.append(f'mất tổ hợp phím "{th}"')
     for k in set(phim(en)):
-        if vi.count(k) < phim(en).count(k):
+        if len(re.findall(r'(?<![A-Za-z])' + re.escape(k) + r'(?![A-Za-z])', vi)) < phim(en).count(k):
             loi.append(f'mất phím tắt "{k}"')
     tv = vi.lower()
     for w, goc in CAM.items():

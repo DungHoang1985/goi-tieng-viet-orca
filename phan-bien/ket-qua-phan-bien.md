@@ -15,3 +15,10 @@ Phản biện: một tác tử khác, chỉ đọc, không thấy lập luận c
 | "Checks" dịch "Kiểm tra" lẫn "check" | Thêm thuật ngữ (check giữ tiếng Anh); dịch lại các chuỗi EN có "checks" mà VI có "kiểm tra" |
 | "Needs you": "Cần bạn" / "Cần bạn xử lý" | Để nguyên (không sai) |
 Lô sửa: 201 chuỗi, 47 việc, 0,2557 USD. Phép kiểm `kiem-thu/test_kiem_chuoi.py` thêm ca cố ý sai cho từng luật mới: 38/38 đạt.
+
+# Phản biện công cụ (chỉ đọc, sau commit 945b070)
+Không có lỗi chặn lọt trong gói hiện tại. Đã sửa:
+- Nặng: quy trình đồng bộ phát lại thư mục cũ làm mất bản dịch mới → TIEN-DO bước 5 chỉ ghép thư mục mới; `ghep_goi.py --khoa` thoát 1 nếu khóa cần dịch chưa có bản mới (ca sai đã thử: thoát 1, không ghi gói).
+- Nặng: sửa tay che bản dịch mới khi chữ Anh đổi → kiem.py chỉ dùng bản sửa tay khi nó còn qua phép kiểm; `dong_bo.py` in "CAN XEM LAI" cho khóa sửa tay bị đổi/bỏ.
+- Vừa/nhẹ: kiểm tổ hợp phím có phím chữ/số (Cmd+K), mã trong backtick, %h, thứ tự thẻ, "Tabs" không tính là phím Tab; kiem.py chặn phần tử ds không phải object; tao_viec xử lý danh sách rỗng, khóa lạ, thư mục đã chạy.
+- Phép kiểm: test_kiem_chuoi 49/49 (thêm 6 ca cố ý sai), test_kiem_goi 7/7 (thêm ca không phải chuỗi, vượt 5 MiB).
