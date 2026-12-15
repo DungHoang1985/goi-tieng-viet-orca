@@ -67,7 +67,7 @@ python -X utf8 cong-cu/cap-nhat.py --kiem
 ```
 
 So bản tiếng Anh của Orca **đang cài trên máy** (đọc trong thư mục cài đặt) với bản gói đã dịch (`reference/en.json`).
-Thoát `0` khi có chuỗi mới, đổi hoặc bỏ (cần cập nhật); `1` khi không có gì; `2` khi lỗi. Hợp để đặt lịch chạy hằng ngày.
+Thoát `0` khi có chuỗi mới hoặc đổi (cần dịch); `1` khi không có gì cần dịch (chỉ có chuỗi bị bỏ cũng là `1`, gói vẫn dùng được); `2` khi lỗi. Hợp để đặt lịch chạy hằng ngày.
 
 **Cập nhật:**
 
@@ -80,10 +80,10 @@ Các bước:
 1. Trích chuỗi mới, đổi, bỏ.
 2. Lấy mã nguồn Orca đúng phiên bản (clone vào `%TEMP%`, chỉ đọc) để có ngữ cảnh; cập nhật danh sách khóa được bảo vệ.
 3. Chỉ dịch phần mới hoặc đổi, qua công cụ lô dùng chung `gui-lo-batch`. Cấu hình: Claude Opus 5.5, effort medium, cùng lời dặn và bảng thuật ngữ, có cache.
-4. **Ước tính trước khi chi tiền.** Vượt ngưỡng thì dừng (mã `3`), in ba con số để xin duyệt.
+4. **Ước tính trước khi chi tiền.** Vượt ngưỡng thì dừng (mã `3`), in ba con số để xin duyệt. Khi chạy, tổng chi cộng dồn của lần cập nhật cũng bị chặn ở mức ngưỡng (`--tran`).
 5. Ghép vào gói, kiểm máy toàn gói (không đạt thì trả gói về như cũ, mã `5`), nạp lại gói, tăng `version`, commit và đẩy lên GitHub (`--khong-day` để chỉ commit).
 
-Ngắt giữa chừng rồi chạy lại: lệnh tiếp tục thư mục `lo/dong-bo-<bản>` cũ, không dịch lại phần đã xong.
+Ngắt giữa chừng hay lỗi: mọi tệp của gói được trả về như trước. Chạy lại thì lệnh tiếp tục thư mục `lo/dong-bo-<bản>` cũ, không dịch lại phần đã trả tiền (kể cả khi Orca đã lên thêm một bản). Bản sửa tay của chuỗi có chữ Anh đổi được gỡ, để dùng bản dịch mới. Cây làm việc phải sạch thì lệnh mới chạy; commit tự động chỉ gồm tệp của gói.
 Công cụ lô cần key Anthropic theo hướng dẫn của `gui-lo-batch`; người đóng góp không có key vẫn có thể sửa tay theo mục *Đóng góp*.
 
 ## Cấu trúc
