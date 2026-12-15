@@ -3,6 +3,7 @@ import re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from chung import cac_bien, thu_tu_the
+from bao_ve import bi_bao_ve
 
 # từ cấm -> chỉ cấm khi câu gốc có thuật ngữ Anh tương ứng (None = luôn cấm)
 CAM = {'tác nhân': 'agent', 'đặc vụ': 'agent', 'lời nhắc': 'prompt', 'kỹ năng': 'skill', 'cam kết': 'commit',
@@ -25,12 +26,27 @@ def phim(s):
 KHOA_NOI_MENH_DE = {'components.native-chat.tool.runPair', 'components.native-chat.tool.runList',
                     'components.native-chat.tool.runListSeparator'}
 
+# Luật nhất quán (rà giao diện 16/12/2026): tên mục/tính năng phải theo bảng thuật ngữ, không để tiếng Anh lẫn.
+# Mỗi luật: (tên, điều kiện trên EN, mẫu sai trên VI). Không áp cho khóa Orca bảo vệ (gói không ghi đè được).
+LUAT_NHAT_QUAN = [
+    ('"Connectors" phải là "Kết nối"', re.compile(r'\bConnectors?\b'), re.compile(r'\bConnectors?\b')),
+    ('"hosted review" phải là "PR/MR"', re.compile(r'(?i)hosted[- ]review'), re.compile(r'(?i)hosted[- ]review')),
+    ('"Source Control" phải là "Quản lý mã nguồn"', re.compile(r'Source Control'), re.compile(r'Source Control|Quản lý mã nguồn AI')),
+    ('"[Optional]/(optional)" phải là "không bắt buộc"', re.compile(r'(?i)[\[(]optional[\])]|^Optional\.'), re.compile(r'(?i)[\[(]tùy chọn[\])]|^Tùy chọn\.')),
+    ('trang "Tasks" phải là "Công việc"', re.compile(r'\bTasks\b'), re.compile(r'(?<!^)(?<![.!?] )(?<!Công )(?<!công )\bViệc\b|Nguồn việc')),
+    ('"Assignee" phải là "Giao cho"', re.compile(r'^Assignees?$'), re.compile(r'^(?!Giao cho$)')),
+]
+
 def kiem_cap(en, vi, khoa=''):
     loi, cb = [], []
     if not isinstance(vi, str) or not vi.strip():
         return ['trống'], cb
     if khoa in KHOA_NOI_MENH_DE and '·' not in vi:
         loi.append('khóa nối mệnh đề phải dùng "·" (Orca không viết thường mệnh đề sau cho tiếng Việt)')
+    if not (khoa and bi_bao_ve(khoa)):
+        for ten, m_en, m_vi in LUAT_NHAT_QUAN:
+            if m_en.search(en) and m_vi.search(vi):
+                loi.append(ten)
     bien_vi = cac_bien(vi)
     if khoa.endswith('_one') and '{{count}}' in bien_vi and '{{count}}' not in cac_bien(en):
         bien_vi.remove('{{count}}')  # dạng số ít tiếng Anh viết chữ "1"; tiếng Việt dùng {{count}} là đúng

@@ -26,9 +26,24 @@ DUNG = [
     ('Show tabs in Table view', 'Hiện tab ở chế độ Bảng'),
     ('Ctrl+click to open', 'Ctrl+nhấp để mở'),
 ]
-DUNG_KHOA = [('components.native-chat.tool.runPair', '{{value0}} and {{value1}}', '{{value0}} · {{value1}}'),
+DUNG_KHOA = [('a.b', 'Add GitHub from a bot’s Connectors.', 'Thêm GitHub từ mục Kết nối của một bot.'),
+             ('a.c', 'Open hosted review after creation', 'Mở PR/MR sau khi tạo'),
+             ('a.d', 'Refresh Source Control.', 'Làm mới Quản lý mã nguồn.'),
+             ('a.e', 'Agent [Optional]', 'Agent [Không bắt buộc]'),
+             ('a.f', 'Show in Tasks', 'Hiện trong Công việc'),
+             ('a.g', 'Assignee', 'Giao cho'),
+             ('a.h', 'Optional arguments', 'Tham số tùy chọn'),
+             ('auto.components.settings.PluginAddMenu.add', 'Connectors', 'Connectors'),
+             ('components.native-chat.tool.runPair', '{{value0}} and {{value1}}', '{{value0}} · {{value1}}'),
              ('x.notListed_one', '1 more workspace is not listed.', '{{count}} workspace nữa không được liệt kê.')]
-SAI_KHOA = [('components.native-chat.tool.runPair', '{{value0}} and {{value1}}', '{{value0}} và {{value1}}'),
+SAI_KHOA = [('a.b', 'Add GitHub from a bot’s Connectors.', 'Thêm GitHub từ mục Connectors của một bot.'),
+            ('a.c', 'Open hosted review after creation', 'Mở hosted review sau khi tạo'),
+            ('a.d', 'Refresh Source Control.', 'Làm mới Source Control.'),
+            ('a.d2', 'Update Source Control AI settings.', 'Cập nhật cài đặt Quản lý mã nguồn AI.'),
+            ('a.e', 'Agent [Optional]', 'Agent [Tùy chọn]'),
+            ('a.f', 'Show in Tasks', 'Hiện trong Việc'),
+            ('a.g', 'Assignee', 'Người được giao'),
+            ('components.native-chat.tool.runPair', '{{value0}} and {{value1}}', '{{value0}} và {{value1}}'),
             ('components.native-chat.tool.runListSeparator', ', ', ', '),
             ('x.notListed_other', '{{count}} more', 'thêm nhiều'), ('x.a', 'One more', 'Thêm {{count}}')]
 SAI = [
