@@ -47,3 +47,18 @@ Làm tiếp: `python -X utf8 C:\Users\Admin\.claude\skills\gui-lo-batch\scripts\
 - Công khai: https://github.com/DungHoang1985/goi-tieng-viet-orca (lịch sử đã đổi email tác giả sang noreply GitHub).
 - Chế độ dịch bổ sung: `cong-cu/cap-nhat.py` (`--kiem` thoát 0 khi cần cập nhật). Phép thử `kiem-thu/test_cap_nhat.py`.
 - Quy trình đồng bộ thủ công ở trên được thay bằng `cap-nhat.py`.
+
+## 15/12/2026 22:40 — đối chiếu vi-VN.json ↔ en.json (Thủy Còi giao 6 nhóm), bản 0.3.0
+Kỹ năng nên gọi: gui-lo-batch (nếu cần lô), orca-plugin-authoring.
+Phiên sau: kiểm lại `git status`, `python -X utf8 cong-cu/kiem_goi.py reference/en.json locales/vi-VN.json` trước khi làm tiếp.
+- Sửa 107 chuỗi (so với commit trước) bằng tay qua `ra-soat-giao-dien/sua_doi_chieu.py` → `tieng-viet/sua-tay.json`; bảng: `ra-soat-giao-dien/BANG-LOI-DOI-CHIEU.md`. Không gửi lô, chi 0 USD.
+  - 1 server/máy chủ: 21 (12 server bị dịch "máy chủ", 1 lỗi server chung, 8 "máy WSL" → "máy chủ WSL"). Số đếm thô 665/886 phần lớn đúng nghĩa (host → máy chủ).
+  - 2 công việc: 22. Trong 293 chữ "việc" đứng riêng chỉ 27 là dịch từ "task"; còn lại là từ thường ("việc xóa", "việc cập nhật") nên giữ.
+  - 3 session: 1 thật ("Manage Sessions" → "Quản lý phiên"); 12 còn lại là biến {{sessions}}, đường dẫn, cờ --session.
+  - 4 giữ tiếng Anh: 52 (16 nhãn + 36 từ khóa tìm kiếm "tiếng Việt (tiếng Anh)"). Còn ~1.300 chuỗi giống hệt là tên sản phẩm/lệnh/thuật ngữ giữ nguyên — hợp lệ.
+  - 5 khóa bảo vệ: 0 sửa — Orca bỏ qua bản dịch của gói cho mọi khóa bảo vệ; lý do từng khóa: `ra-soat-giao-dien/KHOA-BAO-VE.md` (đếm lại ra 69, phiếu ghi 63).
+  - 6 menu chuột phải / thanh trạng thái / bảng nổi / chú thích: đọc 939 chuỗi, sửa 11.
+- Phản biện chỉ đọc (tác tử phụ, 15/12): luật quá rộng có thể làm hỏng lô cap-nhat.py → thu hẹp: câu có từ nối chỉ cảnh báo ("Git for Windows" hợp lệ), kiem_server chỉ chặn server Orca/MCP/SSH/Discord/this/remote, luật task chỉ cho nhãn; trả lại "Fast-forward {{count}} commit" và "Cloud VM"; sửa ngày, cơ chế khóa bảo vệ, số 468.
+- Luật máy mới (`cong-cu/kiem_chuoi.py`): kiem_server, "WSL host", "task"→công việc, kiem_session, kiem_giu_tieng_anh (CAU_ANH + TU_KHOA_PHAI_DICH), credit≠tín dụng. Phép kiểm `kiem-thu/test_kiem_chuoi.py` 106/106 (mỗi luật có ca cố ý sai, thêm 7 ca không được bắt nhầm).
+- Bản nháp đề xuất Orca (CHƯA ĐĂNG, chờ anh Dũng duyệt): `de-xuat-orca/01-them-vi-vao-lowercase-continuation.md`, `de-xuat-orca/02-chuoi-tieng-anh-chua-dich-duoc.md`.
+- Còn để ngỏ: hậu tố thời gian thu gọn thanh trạng thái "ph/g/ng" (Orca ghép liền số, "3ng" khó đọc) — chờ ảnh chụp thật mới quyết.

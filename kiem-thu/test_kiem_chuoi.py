@@ -35,7 +35,29 @@ DUNG_KHOA = [('a.b', 'Add GitHub from a bot’s Connectors.', 'Thêm GitHub từ
              ('a.h', 'Optional arguments', 'Tham số tùy chọn'),
              ('auto.components.settings.PluginAddMenu.add', 'Connectors', 'Connectors'),
              ('components.native-chat.tool.runPair', '{{value0}} and {{value1}}', '{{value0}} · {{value1}}'),
-             ('x.notListed_one', '1 more workspace is not listed.', '{{count}} workspace nữa không được liệt kê.')]
+             ('x.notListed_one', '1 more workspace is not listed.', '{{count}} workspace nữa không được liệt kê.'),
+             # đối chiếu 15/12/2026
+             ('d.s1', 'The SSH server blocks browser traffic', 'Server SSH chặn lưu lượng trình duyệt'),
+             ('d.s2', 'Server busy · retrying', 'Máy chủ bận · đang thử lại'),
+             ('d.s3', 'Remote host', 'Máy chủ từ xa'),
+             ('d.s4', 'Update the Orca server on {{host}}', 'Cập nhật server Orca trên {{host}}'),
+             ('d.s5', 'WSL hosts', 'Máy chủ WSL'),
+             ('d.t1', 'Task sources', 'Nguồn công việc'),
+             ('d.t2', 'Every task you hand it.', 'Mọi việc bạn giao.'),
+             ('d.t3', 'Task status sync failed', 'Đồng bộ trạng thái công việc thất bại'),
+             ('d.p1', '{{sessions}} sessions searchable', 'Có thể tìm kiếm {{sessions}} phiên'),
+             ('d.p2', 'src/auth/session.ts', 'src/auth/session.ts'),
+             ('d.p3', 'Kimi received conflicting options: --continue, --session.', 'Kimi nhận tùy chọn xung đột: --continue, --session.'),
+             ('d.e1', 'GitHub Copilot', 'GitHub Copilot'),
+             ('d.e2', '/path/to/destination', '/path/to/destination'),
+             ('d.e3', 'div.card:nth-of-type(1) > a.cta', 'div.card:nth-of-type(1) > a.cta'),
+             ('x.search.k', 'popover', 'bảng nổi (popover)'),
+             ('d.c1', 'Usage credits', 'Credit sử dụng'), ('x.search.c', 'credits', 'tín dụng'),
+             # ca phản biện: không được bắt nhầm (sẽ làm hỏng lô dịch bổ sung)
+             ('d.f1', 'Git for Windows', 'Git for Windows'), ('d.f2', 'Sign in with Google', 'Sign in with Google'),
+             ('d.f3', 'The server returned an error', 'Máy chủ trả về lỗi'), ('d.f4', 'GitHub server unreachable', 'Không kết nối được máy chủ GitHub'),
+             ('d.f5', 'Task completed. You can start the next one.', 'Công việc đã hoàn tất. Có thể bắt đầu việc tiếp theo.'),
+             ('d.f6', 'Add a credit card', 'Thêm thẻ tín dụng'), ('d.f7', 'Copy <session-id>', 'Sao chép <session-id>')]
 SAI_KHOA = [('a.b', 'Add GitHub from a bot’s Connectors.', 'Thêm GitHub từ mục Connectors của một bot.'),
             ('a.c', 'Open hosted review after creation', 'Mở hosted review sau khi tạo'),
             ('a.d', 'Refresh Source Control.', 'Làm mới Source Control.'),
@@ -45,7 +67,22 @@ SAI_KHOA = [('a.b', 'Add GitHub from a bot’s Connectors.', 'Thêm GitHub từ 
             ('a.g', 'Assignee', 'Người được giao'),
             ('components.native-chat.tool.runPair', '{{value0}} and {{value1}}', '{{value0}} và {{value1}}'),
             ('components.native-chat.tool.runListSeparator', ', ', ', '),
-            ('x.notListed_other', '{{count}} more', 'thêm nhiều'), ('x.a', 'One more', 'Thêm {{count}}')]
+            ('x.notListed_other', '{{count}} more', 'thêm nhiều'), ('x.a', 'One more', 'Thêm {{count}}'),
+            # đối chiếu 15/12/2026: mỗi luật mới có ca cố ý sai
+            ('d.s1', 'The SSH server blocks browser traffic', 'Máy chủ SSH chặn lưu lượng trình duyệt'),
+            ('d.s2', 'Server busy · retrying', 'Server bận · đang thử lại'),
+            ('d.s3', 'Couldn\'t reach the update server.', 'Không thể kết nối tới server cập nhật.'),
+            ('d.s5', 'WSL hosts', 'Máy WSL'),
+            ('d.t1', 'Task sources', 'Nguồn việc'),
+            ('d.t2', 'Task', 'Việc'),
+            ('d.t3', 'Linear task mode', 'Chế độ việc Linear'),
+            ('d.p1', 'Close it in Terminal → Manage Sessions.', 'Đóng trong Terminal → Manage Sessions.'),
+            ('d.e1', 'Commit & Force Push', 'Commit & Force Push'),
+            ('d.e2', 'Email & API token', 'Email & API token'),
+            ('d.t4', 'Tasks', 'Việc'), ('d.t5', 'Task', 'Tác vụ'),
+            ('x.search.k', 'popover', 'popover'),
+            ('d.c1', 'Usage credits', 'Tín dụng sử dụng'),
+            ('x.searchKeywords.m', 'model context protocol', 'model context protocol')]
 SAI = [
     ('Left', ''),                                           # trống
     ('Delete {{count}} files', 'Xóa {{số}} tệp'),            # đổi tên biến

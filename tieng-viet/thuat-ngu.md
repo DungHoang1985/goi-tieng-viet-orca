@@ -65,7 +65,7 @@ Duyệt 15/12/2026 (điều phối Thủy Côi, theo quyền anh Dũng giao), c�
 | limit (giới hạn kỹ thuật: số cột, kích thước, số ký tự) | giới hạn |
 | left (hạn mức) / used | còn lại / đã dùng |
 | reset (hạn mức) | đặt lại / làm mới (theo ngữ cảnh: "Làm mới lúc 14:00") |
-| session | phiên |
+| session | phiên (cả trong tên mục: "Manage Sessions" = "Quản lý phiên"); chỉ giữ "session" trong biến, đường dẫn, cờ lệnh. Máy kiểm: `kiem_session` |
 | pair / re-pair (ghép thiết bị, máy) | ghép nối / ghép nối lại (không dùng "ghép đôi") |
 | checks (CI/PR checks, danh từ) | check ("3 check", "Check PR: Đạt"); "kiểm tra" chỉ dùng cho động từ |
 | idle (agent, phiên) | rảnh / đang rảnh (không "nhàn rỗi"); "không hoạt động" chỉ cho workspace lâu không dùng |
@@ -85,7 +85,7 @@ Duyệt 15/12/2026 (điều phối Thủy Côi, theo quyền anh Dũng giao), c�
 | approve / approval | duyệt / phê duyệt |
 | permission | quyền |
 | automation | tự động hóa |
-| task | công việc (task trong bảng dự án: "việc") |
+| task | công việc: trang/nút Tasks, Task sources (Nguồn công việc), task status/view/mode, linked task, task của Linear/GitHub đều là "công việc" (máy kiểm chặn "Việc"). "việc" đứng riêng chỉ khi là từ thường ("việc cần làm", "giao việc cho bot", "việc xóa"). Chốt 15/12/2026 |
 | board | bảng |
 | label | nhãn |
 | status | trạng thái |
@@ -93,8 +93,10 @@ Duyệt 15/12/2026 (điều phối Thủy Côi, theo quyền anh Dũng giao), c�
 | notification | thông báo |
 | provider | nhà cung cấp |
 | integration | tích hợp |
-| host | máy chủ (remote host) / máy (local host) theo ngữ cảnh |
+| host | máy chủ (remote host, SSH host, "WSL host" = "máy chủ WSL", hostname = tên máy chủ) / máy (local host) theo ngữ cảnh |
 | server (Orca server, tiến trình Orca chạy trên máy khác) | server Orca (bổ sung khi dịch thử, Thủy Còi duyệt 15/12) |
+| server (MCP server, SSH server/sshd, Discord server, language server, dev server, "remote server", "Update server") | giữ "server" ("Server SSH", "Thêm server khác", "Cập nhật server"). Chốt 15/12/2026 |
+| server chung của dịch vụ ngoài: server error, Server busy, update server, provider's servers, local (model) servers | "máy chủ" ("lỗi máy chủ", "Máy chủ bận", "máy chủ cập nhật"). Máy kiểm: `kiem_chuoi.kiem_server` |
 | profile (hồ sơ trình duyệt, hồ sơ người dùng) | hồ sơ (bổ sung khi dịch thử, Thủy Còi duyệt 15/12) |
 | local / remote (không phải Git remote) | cục bộ / từ xa |
 | file / folder / directory | tệp / thư mục / thư mục |
@@ -126,6 +128,13 @@ Duyệt 15/12/2026 (điều phối Thủy Côi, theo quyền anh Dũng giao), c�
 | theme | chủ đề ("Chủ đề màu", "Chủ đề terminal") |
 | appearance | giao diện (mục cài đặt Appearance = "Giao diện") |
 | language pack | gói ngôn ngữ |
+
+## 4b. Chuỗi giống hệt tiếng Anh (chốt 15/12/2026)
+
+- Được giữ nguyên: tên sản phẩm, lệnh, đường dẫn, URL, mẫu nhập, biến, và nhãn chỉ gồm thuật ngữ giữ tiếng Anh ở mục 3 ("Push {{count}} commit", "Agent", "Worktree").
+- Phải dịch: nhãn có "&" (máy chặn) hoặc là câu tiếng Anh có từ nối (máy cảnh báo, vì tên riêng như "Git for Windows" giữ nguyên) ("Commit & Push" → "Commit và push", "Email & API token" → "Email và API token"); từ khóa tìm kiếm là từ thường → "tiếng Việt (tiếng Anh)" — BẮT BUỘC giữ phần tiếng Anh trong ngoặc vì một số khóa đọc bằng t() trơn, không có từ dự phòng tiếng Anh, ví dụ "giao thức ngữ cảnh model (model context protocol)". Máy kiểm: `kiem_giu_tieng_anh`, danh sách `TU_KHOA_PHAI_DICH`.
+- Khóa Orca bảo vệ (`cong-cu/bao_ve.py`) gói không ghi đè được, để nguyên: `ra-soat-giao-dien/KHOA-BAO-VE.md`.
+- credit (hạn mức AI) = "credit", không "tín dụng" (từ khóa tìm kiếm được có "tín dụng"); API key = "API key". Máy kiểm trong `kiem_cap`.
 
 ## 5. Cấm dùng (lỗi dịch máy hay gặp)
 

@@ -37,6 +37,72 @@ LUAT_NHAT_QUAN = [
     ('"Assignee" phải là "Giao cho"', re.compile(r'^Assignees?$'), re.compile(r'^(?!Giao cho$)')),
 ]
 
+# Đối chiếu 15/12/2026 (Thủy Còi giao 6 nhóm). Thêm vào LUAT_NHAT_QUAN:
+LUAT_NHAT_QUAN += [
+    # Nhóm 2: task của Orca/Linear (trang Tasks, Task sources, task status/view/mode, linked task) là "công việc".
+    ('"task" (trang/nguồn/trạng thái) phải là "công việc"',
+     re.compile(r'(?i)^\s*tasks?\s*$|\btask[- ](?:sources?|status|views?|mode)\b|\blinked tasks?\b|\bLinear tasks?\b|\bfrom tasks\b'),
+     re.compile(r'(?<![Cc]ông )(?<![Ll]àm )\b[Vv]iệc\b|[Tt]ác vụ')),
+    # Nhóm 1: "WSL host" = "máy chủ WSL".
+    ('"WSL host" phải là "máy chủ WSL"', re.compile(r'WSL hosts?\b'), re.compile(r'(?i)\bmáy WSL')),
+]
+
+# Nhóm 1: server chung (của dịch vụ ngoài) = "máy chủ"; còn lại (server Orca, MCP, SSH, Discord, language server) giữ "server".
+SERVER_CHUNG = re.compile(r"(?i)\bserver errors?\b|\bservers? busy\b|provider[’']s servers?|\blocal servers\b|\bthe update server\b")
+
+def kiem_server(en, vi):
+    tv = vi.lower()
+    if SERVER_CHUNG.search(en):
+        return ['"server" chung (lỗi máy chủ, máy chủ cập nhật, máy chủ của nhà cung cấp) phải là "máy chủ"'] if 'máy chủ' not in tv else []
+    # Chỉ chặn khi chắc là server của Orca/MCP/SSH/Discord; server khác (dịch vụ ngoài) để người dịch tự chọn.
+    if re.search(r"(?i)\b(?:Orca(?:[’']s)?|MCP|SSH|sshd|Discord|paired|remote|this|that|its) servers?\b|^\s*servers?\s*$|\bmy server\b|another server", en) \
+            and not re.search(r'(?i)\bhost', en) and 'máy chủ' in tv:
+        return ['server Orca/MCP/SSH phải giữ "server", "máy chủ" chỉ cho host (thuat-ngu.md §4)']
+    return []
+
+# Nhóm 3: chữ "session(s)" phải dịch "phiên"; bỏ qua biến, mã, đường dẫn, tên tệp, cờ dòng lệnh.
+def _bo_ma(s):
+    s = re.sub(r'\{\{[^}]*\}\}|\{[^}]*\}|`[^`]*`|<[^>]*>|(?<![\w-])--?[\w-]+|\S*[/\\]\S*|\S+\.\w{1,5}\b|\w*_\w*', ' ', s)
+    return s
+
+def kiem_session(en, vi):
+    if re.search(r'(?i)\bsessions?\b', _bo_ma(en)) and re.search(r'(?i)\bsessions?\b', _bo_ma(vi)):
+        return ['"session" phải là "phiên"']
+    return []
+
+# Nhóm 4: chuỗi giống hệt tiếng Anh mà là câu chữ.
+# (a) "A & B" giữa hai chữ: lỗi chặn. Có từ nối tiếng Anh (and/the/for…): chỉ cảnh báo, vì tên riêng như
+#     "Git for Windows" được giữ nguyên hợp lệ và không được làm hỏng lô dịch bổ sung (cap-nhat.py).
+CAU_ANH = re.compile(r'[A-Za-z] & [A-Za-z]')
+CAU_ANH_NHE = re.compile(r'(?i)\b(?:and|or|the|to|of|with|in|on|is|are|not|your|this|from|by|at)\b')
+# (b) từ khóa tìm kiếm là từ thường có nghĩa tiếng Việt: phải dịch (Orca vẫn giữ từ khóa Anh qua translateSearchKeyword).
+TU_KHOA_PHAI_DICH = {
+    'model context protocol': 'giao thức ngữ cảnh model', 'access token': 'token truy cập', 'api key': 'khóa API',
+    'browser use': 'điều khiển trình duyệt', 'computer use': 'điều khiển máy tính', 'cache': 'bộ nhớ đệm',
+    'camera': 'máy ảnh', 'client': 'máy khách', 'console': 'bảng điều khiển', 'control': 'điều khiển',
+    'emulator attach': 'gắn trình giả lập', 'emulator tap': 'chạm trên trình giả lập', 'emulator type': 'gõ trên trình giả lập',
+    'focus': 'tiêu điểm', 'hostname': 'tên máy chủ', 'minimap': 'bản đồ thu nhỏ', 'overlay': 'lớp phủ',
+    'popover': 'bảng nổi', 'recipe': 'công thức', 'scrollback': 'lịch sử cuộn', 'setup': 'thiết lập',
+    'simulator': 'trình giả lập', 'telemetry': 'dữ liệu đo từ xa', 'toast': 'thông báo nổi', 'tunnel': 'đường hầm',
+    'web client': 'ứng dụng web', 'wrapper': 'trình bao bọc', 'workflow': 'quy trình', 'yen': 'yên',
+    'auto': 'tự động', 'schema': 'lược đồ', 'symlink': 'liên kết tượng trưng', 'ui': 'giao diện',
+    'i18n': 'đa ngôn ngữ',
+}
+
+def kiem_giu_tieng_anh(en, vi, khoa):
+    if vi != en:
+        return []
+    if CAU_ANH.search(en) and not re.search(r'[{};/<>]|\$\w|\bgh |--|\w\.\w', en):
+        return ['câu tiếng Anh chưa dịch']
+    if re.search(r'(?i)search|keyword', khoa) and en in TU_KHOA_PHAI_DICH:
+        return [f'từ khóa tìm kiếm chưa dịch (gợi ý: "{TU_KHOA_PHAI_DICH[en]} ({en})")']
+    return []
+
+def canh_bao_tieng_anh(en, vi):
+    if vi == en and CAU_ANH_NHE.search(en) and not re.search(r'[{};/<>]|\$\w|\bgh |--|\w\.\w', en):
+        return ['có thể là câu tiếng Anh chưa dịch (tên riêng thì bỏ qua)']
+    return []
+
 def kiem_cap(en, vi, khoa=''):
     loi, cb = [], []
     if not isinstance(vi, str) or not vi.strip():
@@ -47,6 +113,9 @@ def kiem_cap(en, vi, khoa=''):
         for ten, m_en, m_vi in LUAT_NHAT_QUAN:
             if m_en.search(en) and m_vi.search(vi):
                 loi.append(ten)
+        loi += kiem_server(en, vi) + kiem_session(en, vi) + kiem_giu_tieng_anh(en, vi, khoa)
+        if re.search(r'(?i)\bcredits?\b(?! cards?)', en) and 'tín dụng' in vi.lower() and not re.search(r'(?i)search|keyword', khoa):
+            loi.append('"credit" giữ nguyên, không dịch "tín dụng" (trừ từ khóa tìm kiếm)')
     bien_vi = cac_bien(vi)
     if khoa.endswith('_one') and '{{count}}' in bien_vi and '{{count}}' not in cac_bien(en):
         bien_vi.remove('{{count}}')  # dạng số ít tiếng Anh viết chữ "1"; tiếng Việt dùng {{count}} là đúng
@@ -86,6 +155,7 @@ def kiem_cap(en, vi, khoa=''):
             cb.append(f'thiếu thuật ngữ giữ nguyên "{w}"')
     if re.search(r'\bbạn\b', tv) and not re.search(r'\byou', en, re.I):
         cb.append('thêm "bạn" khi gốc không có "you"')
+    cb += canh_bao_tieng_anh(en, vi)
     if vi == en and len(re.findall(r'[A-Za-z]{3,}', en)) >= 3:
         cb.append('giữ nguyên tiếng Anh')
     return loi, cb
