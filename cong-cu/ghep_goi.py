@@ -19,6 +19,10 @@ vi = lam_phang(doc_json(p_vi)) if p_vi.exists() else {}
 moi = 0
 co_moi = set()
 for thu in args[1:]:
+    td = Path(thu) / 'tai-dung.json'
+    if td.exists():
+        for k, v in json.loads(td.read_text(encoding='utf-8')).items():
+            vi[k] = v; moi += 1; co_moi.add(k)
     f = Path(thu) / 'xong.jsonl'
     if not f.exists():
         continue
