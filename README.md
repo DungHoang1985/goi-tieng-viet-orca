@@ -1,0 +1,79 @@
+# Gói tiếng Việt cho Orca — "Tiếng Việt (chuẩn)"
+
+Gói ngôn ngữ (language pack) đưa giao diện [Orca](https://github.com/stablyai/orca) sang tiếng Việt.
+
+> **Bản dịch cộng đồng, không chính thức.** Gói này không do Stably / Orca làm hay bảo trợ. Tên "Orca" thuộc chủ sở hữu của nó.
+
+## Điểm khác
+
+- **Dịch theo ngữ cảnh.** Mỗi chuỗi được dịch kèm tên khóa và đoạn mã nguồn Orca dùng nó (98% chuỗi tìm được chỗ dùng). Ví dụ `Left` ở thanh hạn mức dịch là "Còn lại", không phải "Trái".
+- **Giữ thuật ngữ lập trình quen dùng:** agent, worktree, workspace, commit, pull request, terminal, prompt, skill… Bảng thuật ngữ và văn phong: [`tieng-viet/thuat-ngu.md`](tieng-viet/thuat-ngu.md).
+- **Kiểm bằng máy từng chuỗi:** đủ khóa, giữ nguyên biến `{{...}}`, thẻ `<...>`, phím tắt, xuống dòng; chặn từ dịch sai đã biết và các lỗi lệch thuật ngữ.
+- **Rà bằng ảnh giao diện thật:** bảng lỗi đã sửa ở [`ra-soat-giao-dien/BANG-LOI.md`](ra-soat-giao-dien/BANG-LOI.md).
+
+Bản hiện tại theo Orca **1.4.310** (28.414 chuỗi).
+
+## Cài đặt
+
+Cần Orca 1.4.309 trở lên. Gói chỉ có dữ liệu (`execution: data`), không chạy mã nào, nên Orca không đòi cấp quyền.
+
+**Cách 1 — từ Git (khuyên dùng):** Orca → Cài đặt → Plugin → *Thêm plugin* → từ Git, dán:
+
+```
+https://github.com/DungHoang1985/goi-tieng-viet-orca
+```
+
+**Cách 2 — thư mục trên máy (để thử hoặc sửa):**
+
+```sh
+git clone https://github.com/DungHoang1985/goi-tieng-viet-orca
+orca plugin dev load ./goi-tieng-viet-orca
+```
+
+## Cách dùng
+
+Cài đặt → Giao diện → **Ngôn ngữ** → chọn **Tiếng Việt (chuẩn)**. Muốn quay lại tiếng Anh thì chọn lại ở cùng chỗ.
+
+### Vì sao vẫn còn một số chữ tiếng Anh?
+
+- **Chuỗi được Orca bảo vệ** (khoảng 2.900): hộp xác nhận xóa, hỏi quyền, nội dung về bảo mật, phần lớn trang Plugin. Orca cố ý không cho gói ngôn ngữ thay các chuỗi này, để không ai đánh tráo lời cảnh báo. Danh sách nằm trong [`reference/protected-copy-keys.json`](reference/protected-copy-keys.json); công cụ của gói biết luật này ([`cong-cu/bao_ve.py`](cong-cu/bao_ve.py)).
+- **Chữ Orca viết cứng trong mã**, ví dụ dòng "Community translation by … Switch back to …" dưới mục Ngôn ngữ.
+- **Tên riêng, lệnh, đường dẫn** giữ nguyên có chủ ý.
+
+## Đóng góp
+
+Thấy chữ dịch chưa ổn:
+
+1. Mở issue, ghi: màn hình, chữ đang hiện, đề xuất sửa (kèm ảnh nếu được).
+2. Hoặc gửi pull request:
+   - Sửa trong [`tieng-viet/sua-tay.json`](tieng-viet/sua-tay.json) (khóa → bản Việt). Tệp này được ghép đè sau cùng và giữ qua các lần cập nhật. Tìm khóa bằng cách tìm chữ tiếng Anh trong `reference/en.json`.
+   - Chạy:
+     ```sh
+     python -X utf8 cong-cu/ghep_goi.py reference/en.json
+     python -X utf8 cong-cu/kiem_goi.py reference/en.json locales/vi-VN.json
+     python -X utf8 kiem-thu/test_kiem_chuoi.py
+     ```
+     Lệnh kiểm phải in `KET QUA: DAT`.
+   - Đổi thuật ngữ chung thì sửa cả `tieng-viet/thuat-ngu.md` và nêu lý do.
+
+## Dịch bổ sung khi Orca ra bản mới
+
+Xem mục [Chế độ dịch bổ sung](#chế-độ-dịch-bổ-sung).
+
+## Cấu trúc
+
+| Thư mục / tệp | Nội dung |
+|---|---|
+| `orca-plugin.json`, `locales/vi-VN.json` | Gói Orca nạp |
+| `reference/` | Bản tiếng Anh gốc của Orca, danh sách khóa được bảo vệ, giấy phép Orca |
+| `tieng-viet/` | Bảng thuật ngữ, lời dặn dịch, bản sửa tay |
+| `cong-cu/` | Công cụ dò ngữ cảnh, chia việc, kiểm, ghép, đồng bộ |
+| `kiem-thu/` | Phép kiểm cho công cụ (có ca cố ý sai) |
+| `lo/` | Kết quả các lô dịch (để truy lại nguồn gốc từng chuỗi) |
+| `phan-bien/`, `ra-soat-giao-dien/` | Kết quả phản biện và rà giao diện |
+
+## Giấy phép
+
+Mã và bản dịch của gói: [MIT](LICENSE).
+
+Bản dịch dựa trên các chuỗi giao diện của Orca (stablyai/orca, giấy phép MIT, Copyright (c) 2026 Lovecast Inc.). `reference/en.json` chép nguyên từ Orca; giấy phép gốc ở [`reference/ORCA-LICENSE`](reference/ORCA-LICENSE).
