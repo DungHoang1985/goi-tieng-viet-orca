@@ -141,7 +141,6 @@
   "auto.components.feature.wall.feature.wall.setup.checklist.localized.copy.06fe30fdb0": "Khởi chạy agent từ một công việc chỉ với một cú nhấp và luôn theo dõi được trạng thái PR.",
   "auto.components.contextual.tours.contextual.tour.step.copy.tasks.filter.body": "Dùng bộ lọc có sẵn và tìm kiếm để thu hẹp issue, review, merge request hoặc công việc.",
   "auto.components.contextual.tours.contextual.tour.step.copy.tasks.start.body": "Dùng Bắt đầu hoặc Mở trên một công việc, issue, review hoặc merge request để đưa ngữ cảnh của nó vào workspace.",
-  "auto.components.settings.linear.agent.skill.install.cta.description": "Cho phép agent đọc và sửa công việc trên Linear. Thiết lập có hướng dẫn đầy đủ (kết nối + skill + hiển thị) nằm ở Cài đặt → Nguồn công việc.",
   "auto.components.mobile.MobileHero.b4ccce5cb7": "Điều khiển Orca từ điện thoại. Theo dõi agent, xem xét thay đổi và khởi chạy công việc khi không ngồi ở bàn làm việc.",
   "auto.components.settings.Settings.c0900fa64a": "Nguồn công việc",
   "auto.components.settings.linear.agent.skill.search.description": "Trạng thái skill Linear, ví dụ sử dụng và liên kết đến thiết lập Nguồn công việc.",

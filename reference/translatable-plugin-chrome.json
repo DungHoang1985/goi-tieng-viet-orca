@@ -1,5 +1,5 @@
 {
- "_nguon": "stablyai/orca orca-src-1.4.311",
+ "_nguon": "stablyai/orca orca-src-1.4.312",
  "root": "auto.components.settings.",
  "module_re": "^plugin",
  "chrome": [
@@ -42,6 +42,8 @@
   "auto.components.settings.PluginManager.shownOf",
   "auto.components.settings.PluginManager.sources",
   "auto.components.settings.PluginManager.updatesTitle",
+  "auto.components.settings.PluginManager.results",
+  "auto.components.settings.PluginManager.allPlugins",
   "auto.components.settings.PluginFilterPopover.catalog",
   "auto.components.settings.PluginFilterPopover.catalogLabel",
   "auto.components.settings.PluginFilterPopover.clear",
