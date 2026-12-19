@@ -12,7 +12,7 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
-# Không chạy ở đây (cần máy có cài Orca, công cụ gui-lo-batch và key Anthropic): chạy trên máy anh.
+# Không chạy ở đây (cần máy có cài Orca, công cụ gui-lo-batch và key Anthropic): chỉ chạy trên máy cục bộ của người bảo trì.
 #   cap-nhat.py --kiem, cap-nhat.py (dịch bổ sung thật), orca plugin dev load/reload.
 jobs:
   kiem-thu:
@@ -24,19 +24,20 @@ jobs:
           persist-credentials: false
       # Công cụ chỉ dùng thư viện chuẩn nên không có bước pip và không cần cache.
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        id: setup
         with:
           python-version: "3.14"
       - name: Kiểm cả gói
         run: python -X utf8 cong-cu/kiem_goi.py reference/en.json locales/vi-VN.json
       - name: Phép thử kiem_chuoi
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         run: python -X utf8 kiem-thu/test_kiem_chuoi.py
       - name: Phép thử kiem_goi
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         run: python -X utf8 kiem-thu/test_kiem_goi.py
       - name: Phép thử luật khóa bảo vệ
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         run: python -X utf8 kiem-thu/test_bao_ve.py
       - name: Phép thử cap-nhat (không API, không mạng)
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         run: python -X utf8 kiem-thu/test_cap_nhat.py

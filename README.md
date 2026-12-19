@@ -88,7 +88,7 @@ Công cụ lô cần key Anthropic theo hướng dẫn của `gui-lo-batch`; ng�
 
 ## Kiểm thử tự động
 
-GitHub Actions ([`.github/workflows/kiem-thu.yml`](.github/workflows/kiem-thu.yml)) chạy khi đẩy lên `main` và khi mở hoặc cập nhật pull request: kiểm cả gói và bốn phép thử trong `kiem-thu/` (ubuntu, Python 3.14, không cần key). Chạy trên máy:
+GitHub Actions ([`.github/workflows/kiem-thu.yml`](.github/workflows/kiem-thu.yml)) chạy khi đẩy lên `main` và khi mở hoặc cập nhật pull request: kiểm cả gói và bốn phép thử trong `kiem-thu/` (gồm manifest `orca-plugin.json` và đối chiếu `tieng-viet/sua-tay.json` với gói) (ubuntu, Python 3.14, không cần key). Chạy trên máy:
 
 ```sh
 python -X utf8 cong-cu/kiem_goi.py reference/en.json locales/vi-VN.json
@@ -98,7 +98,7 @@ python -X utf8 kiem-thu/test_bao_ve.py
 python -X utf8 kiem-thu/test_cap_nhat.py
 ```
 
-Bỏ qua trên GitHub, chạy trên máy anh: `cap-nhat.py --kiem` và dịch bổ sung thật (cần Orca đã cài, công cụ `gui-lo-batch`, key Anthropic), `orca plugin dev load` (cần Orca).
+Bỏ qua trên GitHub, chỉ chạy trên máy cục bộ của người bảo trì: `cap-nhat.py --kiem` và dịch bổ sung thật (cần Orca đã cài, công cụ `gui-lo-batch`, key Anthropic), `orca plugin dev load` (cần Orca).
 
 ## Cấu trúc
 
