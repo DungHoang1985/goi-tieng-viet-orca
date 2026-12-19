@@ -6,7 +6,7 @@ sys.path.insert(0, str(G / 'cong-cu'))
 from bao_ve import bi_bao_ve
 k0 = json.loads((G / 'reference/protected-copy-keys.json').read_text(encoding='utf-8'))['keys'][0]
 CA = [(k0, True), (k0 + '_other', True), ('bots.access.x', True),
-      ('auto.components.settings.PluginAddMenu.add', True),            # Plugin* trong cài đặt
+      ('auto.components.settings.PluginKhoaThu.add', True),            # Plugin* trong cài đặt (khóa bịa: Orca không mở được)
       ('auto.components.settings.PluginsSettingsSection.title', False),  # chrome được phép dịch
       ('auto.components.status.bar.AccountSwitchList.left', False), ('bots.chats.home', False)]
 hong = [(k, mong) for k, mong in CA if bi_bao_ve(k) != mong]

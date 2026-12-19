@@ -33,7 +33,7 @@ DUNG_KHOA = [('a.b', 'Add GitHub from a bot’s Connectors.', 'Thêm GitHub từ
              ('a.f', 'Show in Tasks', 'Hiện trong Công việc'),
              ('a.g', 'Assignee', 'Giao cho'),
              ('a.h', 'Optional arguments', 'Tham số tùy chọn'),
-             ('auto.components.settings.PluginAddMenu.add', 'Connectors', 'Connectors'),
+             ('auto.components.settings.PluginKhoaThu.add', 'Connectors', 'Connectors'),
              ('components.native-chat.tool.runPair', '{{value0}} and {{value1}}', '{{value0}} · {{value1}}'),
              ('x.notListed_one', '1 more workspace is not listed.', '{{count}} workspace nữa không được liệt kê.'),
              # đối chiếu 15/12/2026
