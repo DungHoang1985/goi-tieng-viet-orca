@@ -1,0 +1,10 @@
+{
+  "model": "claude-opus-5-5",
+  "effort": "medium",
+  "max_tokens": 12000,
+  "he_thong": "he-thong.md",
+  "luoc_do": "luoc-do.json",
+  "ra_du_kien": 1800,
+  "cache": "1h",
+  "du_an": "goi-tieng-viet-orca"
+}

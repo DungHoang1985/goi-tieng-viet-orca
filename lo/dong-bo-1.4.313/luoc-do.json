@@ -1,0 +1,1 @@
+{"type":"object","properties":{"ds":{"type":"array","items":{"type":"object","properties":{"k":{"type":"string"},"v":{"type":"string"}},"required":["k","v"],"additionalProperties":false}}},"required":["ds"],"additionalProperties":false}
