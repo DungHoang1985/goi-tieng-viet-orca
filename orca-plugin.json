@@ -3,7 +3,7 @@
   "execution": "data",
   "id": "vietnamese-chuan",
   "name": "Tiếng Việt (chuẩn)",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "license": "MIT",
   "description": "Bản dịch cộng đồng (không chính thức): giao diện Orca bằng tiếng Việt, dịch theo ngữ cảnh từng chuỗi trong mã nguồn, giữ nguyên thuật ngữ lập trình quen dùng (agent, worktree, commit, pull request...).",
   "engines": {
