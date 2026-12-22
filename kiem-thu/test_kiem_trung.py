@@ -20,6 +20,9 @@ CA = [  # (tên, vi, ngoại lệ, chờ xem, phải lỗi)
     ('SAI: lý do trống', VI, {'Open': {'ly_do': ' ', 'khoa': dict(VI)}}, {}, True),
     ('SAI: lý do null', VI, {'Open': {'ly_do': None, 'khoa': dict(VI)}}, {}, True),
     ('SAI: thiếu bảng khóa', VI, {'Open': {'ly_do': 'x'}}, {}, True),
+    ('SAI: cả hai khóa đã duyệt về cùng một bản', dict.fromkeys(EN, 'Mở'), NL, {}, True),
+    ('SAI: khóa đã duyệt bị hoán đổi dù có trong chờ xem', {'a.nut': 'Đang mở', 'a.trangThai': 'Mở'}, NL,
+     {'a.nut': {'en': 'Open', 'vi': 'Đang mở'}, 'a.trangThai': {'en': 'Open', 'vi': 'Mở'}}, True),
     ('SAI: chờ xem ghi bản dịch cũ', VI, {}, {'a.trangThai': {'en': 'Open', 'vi': 'Mở ra'}}, True),
 ]
 hong = []
@@ -68,9 +71,14 @@ ca('ghép 3: không có gì chờ xem', ma == 0 and not cho and k == 0)
 ma, ra, vi, cho, k = ghep({'nut': 'Mở', 'nut2': 'Mở', 'cu': 'Mở ra'}, {'khac': 'Khác'}, {},
                           {'nut': 'Open', 'nut2': 'Open', 'cu': 'Open', 'khac': 'Other'})
 ca('ghép 4: khóa cũ lệch vào chờ xem, CI không đỏ', ma == 0 and list(cho) == ['cu'] and vi['cu'] == 'Mở ra' and k == 0)
+# Ghép 5: hai khóa đã duyệt bị đảo chỗ, dịch bổ sung một khóa không liên quan: vẫn đỏ, không vào hàng chờ.
+NL5 = {'Open': {'ly_do': 'nút và trạng thái', 'khoa': {'nut': 'Mở', 'trangThai': 'Đang mở'}}}
+ma, ra, vi, cho, k = ghep({'nut': 'Đang mở', 'trangThai': 'Mở'}, {'khac': 'Khác'}, NL5,
+                          {'nut': 'Open', 'trangThai': 'Open', 'khac': 'Other'})
+ca('ghép 5: khóa đã duyệt không vào hàng chờ, kiem_trung vẫn đỏ', ma == 0 and not cho and k == 1)
 nl = doc_tep(TEP)
 ca('tệp ngoại lệ thật: mỗi mục có lý do và bảng khóa', all(
     isinstance(v.get('ly_do'), str) and v['ly_do'].strip() and len(v.get('khoa', {})) >= 1 for v in nl.values()))
 ca('tệp chờ xem thật đọc được', TEP_CHO.exists())
-tong = len(CA) + 10
+tong = len(CA) + 11
 print(f'{tong-len(hong)}/{tong} DAT'); sys.exit(1 if hong else 0)

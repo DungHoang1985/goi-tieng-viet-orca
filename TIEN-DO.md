@@ -85,3 +85,6 @@ Phiên sau: kiểm lại `git status`, `gh pr checks 3`. Kỹ năng nên gọi: 
 Phiên sau: kiểm lại `git status`, `gh pr checks 3`. Kỹ năng nên gọi: orca-plugin-authoring.
 - Sửa câu xóa/quyền: thao tác xóa hẳn dùng "xóa", không "gỡ" (`thuat-ngu.md` §8). Bác một điểm: khóa `tab.create.menu.options.a63847a742` là từ khóa tìm kiếm (đã tra mã), không phải nhãn menu.
 - `ngoai-le-trung.json` khóa theo từng khóa + bản dịch. `ghep_goi.py` không ghi đè nữa, ghi `tieng-viet/cho-xem.json`; `cap-nhat.py` commit kèm tệp này. Lịch hằng sáng chạy từ cây của `main`: chỉ có hiệu lực sau khi gộp.
+
+## 23/12/2026 — Codex vòng 2 (c1e3512)
+Sửa `kiem_trung.py`: khóa đã duyệt luôn đối chiếu trước, lệch là lỗi, không vào `cho-xem.json`; hai ca của Codex thành phép thử. KHÔNG gộp: gộp vào main là người dùng nhận bản mới, chờ anh Dũng.

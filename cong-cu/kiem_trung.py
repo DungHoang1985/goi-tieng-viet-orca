@@ -3,7 +3,7 @@ Dùng: python -X utf8 cong-cu/kiem_trung.py <en.json> <vi-VN.json> [ngoai-le-tru
 Bỏ qua khóa Orca bảo vệ (gói không ghi đè được). Thoát 1 khi có khóa chưa được duyệt.
 
 - ngoai-le-trung.json: {"câu tiếng Anh": {"ly_do": "...", "khoa": {"khóa": "bản dịch đã duyệt"}}}.
-  Khóa bị đổi sang bản dịch khác (kể cả hoán đổi giữa hai khóa) là lỗi.
+  Khóa đã duyệt mà khác bản duyệt (kể cả hoán đổi, hay cả nhóm về một bản) là lỗi, không vào hàng chờ.
 - cho-xem.json: {"khóa": {"en", "vi", "de_xuat"}}. Do ghep_goi.py ghi khi dịch bổ sung tạo thêm cách dịch;
   chỉ cảnh báo, để lịch hằng ngày không đỏ. Người soát xong thì chuyển sang ngoại lệ hoặc sửa bản dịch."""
 import collections, json, sys
@@ -33,43 +33,58 @@ def _hop_le(n):
     return (isinstance(n, dict) and isinstance(n.get('ly_do'), str) and n['ly_do'].strip() != ''
             and isinstance(n.get('khoa'), dict))
 
+def da_duyet(e, n):
+    """Bảng khóa -> bản dịch đã duyệt của một mục ngoại lệ hợp lệ."""
+    return n['khoa'] if n is not None and _hop_le(n) else {}
+
 def kiem_nhom(e, ks, vi, n, cho):
-    """Trả (lỗi, khóa gây lỗi) của một nhóm cùng câu Anh đang có hơn một bản dịch."""
-    if n is not None and not _hop_le(n):
-        return [f'{e!r}: ngoại lệ thiếu lý do (chuỗi không trống) hoặc thiếu bảng khóa'], []
-    con = [k for k in ks if not _cho(cho, k, e, vi[k])]
+    """Xét các khóa CHƯA có bản duyệt của một nhóm cùng câu Anh có hơn một bản dịch. Trả (lỗi, khóa gây lỗi).
+    Khóa đã có bản duyệt do kiem() đối chiếu riêng, không bao giờ vào hàng chờ."""
+    duyet = da_duyet(e, n)
+    con = [k for k in ks if k not in duyet and not _cho(cho, k, e, vi[k])]
     if n is None:
         ban = sorted({vi[k] for k in con})
         if len(ban) < 2:
             return [], []
         return [f'{e!r} dịch {len(ban)} kiểu, chưa có ngoại lệ: {ban} (vd {con[:3]})'], con
-    sai = [k for k in con if n['khoa'].get(k) != vi[k]]
-    return [f'{e!r}: {k} = {vi[k]!r}, bản được duyệt {n["khoa"].get(k)!r}' for k in sai], sai
+    return [f'{e!r}: {k} = {vi[k]!r}, khóa chưa được duyệt' for k in con], con
 
 def kiem(en, vi, ngoai_le, cho=None):
-    """Trả (lỗi, cảnh báo)."""
+    """Trả (lỗi, cảnh báo). Khóa đã duyệt luôn được đối chiếu trước, dù nhóm còn mấy bản dịch."""
     cho = cho or {}
-    loi, cb, con = [], [], set()
-    for e, ks in nhom(en, vi).items():
+    loi, cb = [], []
+    nhom_hien = nhom(en, vi)
+    for e, n in ngoai_le.items():
+        if not _hop_le(n):
+            loi.append(f'{e!r}: ngoại lệ thiếu lý do (chuỗi không trống) hoặc thiếu bảng khóa')
+            continue
+        lech = [f'{e!r}: {k} = {vi[k]!r}, bản được duyệt {v!r}' for k, v in n['khoa'].items()
+                if k in nhom_hien.get(e, []) and vi[k] != v]
+        loi += lech
+        if not lech and len({vi[k] for k in nhom_hien.get(e, [])}) < 2:
+            cb.append(f'ngoại lệ không còn cần: {e!r}')
+    for e, ks in nhom_hien.items():
         if len({vi[k] for k in ks}) < 2:
             continue
-        con.add(e)
-        loi += kiem_nhom(e, ks, vi, ngoai_le.get(e), cho)[0]
-        cb += [f'chờ xem: {k} = {vi[k]!r} ({e!r})' for k in ks if _cho(cho, k, e, vi[k])]
-    cb += [f'ngoại lệ không còn cần: {e!r}' for e in ngoai_le if e not in con]
+        n = ngoai_le.get(e)
+        if n is not None and not _hop_le(n):
+            continue  # đã báo ở trên
+        loi += kiem_nhom(e, ks, vi, n, cho)[0]
+        cb += [f'chờ xem: {k} = {vi[k]!r} ({e!r})' for k in ks if k not in da_duyet(e, n) and _cho(cho, k, e, vi[k])]
     return loi, cb
 
 def de_xuat(en, vi, khoa_moi, ngoai_le, cho):
-    """Sau một lần dịch bổ sung: mọi khóa làm phép kiểm đỏ -> mục chờ xem, để lịch hằng ngày không đỏ CI. KHÔNG sửa `vi`.
-    Lịch chỉ chạy khi cây sạch (CI đang xanh), nên khóa đỏ lúc này là do lần đồng bộ (khóa mới, đổi chữ, đổi danh sách bảo vệ)."""
+    """Sau một lần dịch bổ sung: khóa CHƯA có bản duyệt làm phép kiểm đỏ -> mục chờ xem. KHÔNG sửa `vi`.
+    Khóa đã duyệt mà lệch không vào đây: phép kiểm vẫn đỏ cho tới khi người sửa."""
     ra = {}
     for e, ks in nhom(en, vi).items():
         if len({vi[k] for k in ks}) < 2:
             continue
         n = ngoai_le.get(e)
         sai = kiem_nhom(e, ks, vi, n, cho)[1]
-        cu = collections.Counter(vi[k] for k in ks if k not in khoa_moi)
-        goi_y = cu.most_common(1)[0][0] if cu else collections.Counter(vi[k] for k in ks).most_common(1)[0][0]
+        duyet = da_duyet(e, n)
+        cu = collections.Counter(duyet[k] for k in ks if k in duyet) or collections.Counter(vi[k] for k in ks if k not in khoa_moi)
+        goi_y = (cu or collections.Counter(vi[k] for k in ks)).most_common(1)[0][0]
         for k in sai:
             if n is not None or vi[k] != goi_y:
                 ra[k] = {'en': e, 'vi': vi[k], 'de_xuat': goi_y if goi_y != vi[k] else None}
