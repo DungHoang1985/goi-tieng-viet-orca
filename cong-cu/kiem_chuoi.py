@@ -45,6 +45,11 @@ LUAT_NHAT_QUAN += [
      re.compile(r'(?<![Cc]ông )(?<![Ll]àm )\b[Vv]iệc\b|[Tt]ác vụ')),
     # Nhóm 1: "WSL host" = "máy chủ WSL".
     ('"WSL host" phải là "máy chủ WSL"', re.compile(r'WSL hosts?\b'), re.compile(r'(?i)\bmáy WSL')),
+    # Soát Muse 22/12/2026: các lỗi lệch thuật ngữ đã gặp lại sau nhiều đợt dịch bổ sung.
+    ('"Approve for me" phải là "Duyệt thay tôi"', re.compile(r'Approve for me'), re.compile(r'Duyệt giúp')),
+    # Chuỗi chỉ gồm "api key" là từ khóa tìm kiếm, được viết "khóa API (api key)".
+    ('"API key" giữ nguyên, không dịch "khóa API"',
+     re.compile(r'(?i)^(?!\s*api keys?\s*$).*\bAPI[ -]keys?\b', re.S), re.compile(r'(?i)khóa API')),
 ]
 
 # Nhóm 1: server chung (của dịch vụ ngoài) = "máy chủ"; còn lại (server Orca, MCP, SSH, Discord, language server) giữ "server".

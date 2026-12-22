@@ -111,6 +111,9 @@ SAI = [
     ('<b>Bold</b> text', '</b>Đậm<b> chữ'),                  # đảo thứ tự thẻ
     ('Use Shift+Tab', 'Dùng Shift+Tabs'),                     # "Tabs" không phải phím Tab
 ]
+DUNG += [('Approve for me', 'Duyệt thay tôi'), ('api key', 'khóa API (api key)'), ('Get API key', 'Lấy API key')]
+SAI += [('Agents without Approve for me', 'Agent không hỗ trợ Duyệt giúp tôi'), ('Get API key', 'Lấy khóa API'),
+        ('No subscription plan — API key billing', 'Không có gói đăng ký — tính phí theo khóa API')]
 hong = 0
 for en, vi in DUNG:
     l, _ = kiem_cap(en, vi)
