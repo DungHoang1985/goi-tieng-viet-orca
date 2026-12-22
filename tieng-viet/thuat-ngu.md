@@ -144,3 +144,25 @@ Duyệt 15/12/2026 (điều phối Thủy Côi, theo quyền anh Dũng giao), c�
 
 Left, Right, Back, Clear, Run, Open, Reset, Apply, Done, Close, Pin, Stage, Pull, Push, Fetch, Sync, Review, Issue, Ready, Idle, Busy, Draft, Default, Auto, None, All, New, Used, Free, Plan, Limit, Rate, Session, Usage.
 Nếu đoạn mã không đủ rõ, chọn nghĩa phổ biến nhất trong Orca (phần mềm quản lý agent lập trình) và dịch ngắn.
+
+## 7. Chốt 22/12/2026 (đối chiếu bảng thuật ngữ Muse đề nghị)
+
+Phần lớn bảng Muse trùng mục 3–5 nên giữ nguyên bảng của kho. Bổ sung hoặc làm rõ:
+
+| Tiếng Anh | Cách viết | Vì sao |
+|---|---|---|
+| lock / clear the lock | khóa / gỡ khóa chặn | kho chưa có; "xóa khóa" dễ đọc thành xóa API key |
+| clear (bộ lọc) / clear (lựa chọn) | bỏ lọc / bỏ chọn | nhận của Muse: đúng cách gói đang dùng |
+| revoke | thu hồi | chỉ cho quyền, liên kết, phê duyệt đã cấp; remove vẫn là gỡ |
+| dismiss | bỏ qua | |
+| Open (nút) / Open (trạng thái) | mở / đang mở | |
+| Completed (trạng thái) | đã hoàn thành | Muse vừa ghi "đã hoàn thành" vừa đề nghị "Hoàn tất"; chọn theo bảng |
+| recommended | khuyên dùng | |
+| rate limit (GitHub, GitLab) | giới hạn tần suất | không theo Muse ("tốc độ"): đa số trong gói là "tần suất" |
+| checks (danh từ) | check | giữ bảng của kho, bỏ các đề xuất "kiểm tra" của Muse |
+| hosted review | PR/MR | giữ bảng của kho, bỏ "review trên nền tảng lưu trữ" |
+| chat | trò chuyện | giữ bảng của kho, bỏ "Giao diện chat" |
+| Artifact | Artifact (không thêm "s") | |
+| "Duyệt thay tôi", tên tùy chọn được nhắc trong câu | đúng như nhãn tùy chọn | Muse đề nghị "Khớp terminal" trong khi nhãn là "Theo terminal" |
+
+Câu tiếng Anh giống hệt thì dịch giống nhau. Cần khác (nút và trạng thái, đối tượng khác) thì ghi vào `tieng-viet/ngoai-le-trung.json` kèm lý do; `cong-cu/kiem_trung.py` chạy trên CI chặn trường hợp thiếu. `ghep_goi.py` khi dịch bổ sung tự đưa khóa mới về cách dịch đã có.
