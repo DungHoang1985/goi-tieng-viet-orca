@@ -82,7 +82,7 @@ Duyệt 15/12/2026 (điều phối Thủy Côi, theo quyền anh Dũng giao), c�
 | shortcut / keybinding | phím tắt |
 | review (code) | review / xem xét: "Review" khi là tính năng review mã; "xem xét" trong câu thường |
 | comment | bình luận |
-| approve / approval | duyệt / phê duyệt |
+| approve / approval | phê duyệt |
 | permission | quyền |
 | automation | tự động hóa |
 | task | công việc: trang/nút Tasks, Task sources (Nguồn công việc), task status/view/mode, linked task, task của Linear/GitHub đều là "công việc" (máy kiểm chặn "Việc"). "việc" đứng riêng chỉ khi là từ thường ("việc cần làm", "giao việc cho bot", "việc xóa"). Chốt 15/12/2026 |
@@ -113,6 +113,7 @@ Duyệt 15/12/2026 (điều phối Thủy Côi, theo quyền anh Dũng giao), c�
 | run / stop / restart | chạy / dừng / khởi động lại |
 | retry | thử lại |
 | cancel | hủy |
+| discard | bỏ ("Bỏ thay đổi"); không dùng "hủy" vì trùng nút Cancel |
 | clear | xóa (khi xóa nội dung), "bỏ chọn" (khi bỏ lọc/chọn) |
 | delete / remove | xóa / gỡ (gỡ khỏi danh sách, không xóa dữ liệu) |
 | archive | lưu trữ |
@@ -166,3 +167,18 @@ Phần lớn bảng Muse trùng mục 3–5 nên giữ nguyên bảng của kho.
 | "Duyệt thay tôi", tên tùy chọn được nhắc trong câu | đúng như nhãn tùy chọn | Muse đề nghị "Khớp terminal" trong khi nhãn là "Theo terminal" |
 
 Câu tiếng Anh giống hệt thì dịch giống nhau. Cần khác (nút và trạng thái, đối tượng khác) thì ghi vào `tieng-viet/ngoai-le-trung.json` kèm lý do; `cong-cu/kiem_trung.py` chạy trên CI chặn trường hợp thiếu. `ghep_goi.py` khi dịch bổ sung tự đưa khóa mới về cách dịch đã có.
+
+## 8. Chốt 22/12/2026 (học từ bản dịch chính thức của Orca)
+
+| Tiếng Anh | Cách viết | Ghi chú |
+|---|---|---|
+| nhãn bị Orca khóa được nhắc trong câu ("Approve for me", "Full access", "Allow", "End all", "Edit details", "Update in Slack") | giữ đúng chữ Anh, đặt trong ngoặc kép | màn hình hiện tiếng Anh; máy kiểm `kiem_nhan_khoa` |
+| destroy (VM) | xóa VM / xóa hẳn VM | "hủy" đọc như Cancel, người dùng tưởng máy ảo vẫn còn |
+| approve / approval | phê duyệt | "duyệt" còn là duyệt web |
+| recipe (VM, tạo văn bản) | recipe | "Action recipes" vẫn là "Công thức thao tác"; từ khóa tìm kiếm "recipe" viết "công thức (recipe)" |
+| Computer Use | Computer Use | tên tính năng; từ khóa tìm kiếm vẫn "điều khiển máy tính (computer use)" |
+| SSH target | máy chủ SSH | không "đích SSH" |
+| thread bình luận review (GitHub) | cuộc thảo luận | thread trò chuyện vẫn là "luồng" |
+| soul (bot) | tính cách | đúng nhãn trên màn hình |
+
+Đã cân nhắc và giữ cách của gói: "máy chủ" cho host (bản chính thức viết "host"; đổi sẽ đụng hơn 800 câu, chờ quyết), "mức dùng", "ô" (pane), "credit", "API key", "agent con" (child agent).

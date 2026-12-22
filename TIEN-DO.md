@@ -75,3 +75,8 @@ Phiên sau: kiểm lại `git status`, `gh pr checks 3` trước khi làm tiếp
 - Bảng từng câu và độ tin của Muse: `ra-soat-giao-dien/BANG-THONG-NHAT-MUSE.md`. Không gửi lô, 0 USD.
 - Phép kiểm mới trên CI: `cong-cu/kiem_trung.py` + `tieng-viet/ngoai-le-trung.json` + `kiem-thu/test_kiem_trung.py`. `ghep_goi.py` khi dịch bổ sung tự đưa khóa mới về cách dịch đã có để lịch hằng sáng không làm CI đỏ (khi câu tiếng Anh cũ bị đổi chữ vẫn có thể phát sinh; xem CI).
 - Còn lại: kiểm mù Codex/Gemini; PR #3 vẫn nháp.
+
+## 22/12/2026 (đêm) — đối chiếu 15 mục nhận xét bản dịch chính thức
+Phiên sau: kiểm lại `git status`, `gh pr checks 3`. Kỹ năng nên gọi: orca-plugin-authoring.
+- Đã sửa trên gói (xem commit và `tieng-viet/thuat-ngu.md` §8). Luật máy mới: nhãn bị Orca khóa phải giữ tiếng Anh (`kiem_nhan_khoa`).
+- Chờ quyết: host = "máy chủ" (gói) hay "host" (bản chính thức). Còn kiểm mù Codex.

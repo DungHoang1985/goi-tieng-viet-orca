@@ -102,9 +102,9 @@
   "Discard": {
     "ban": [
       "Bỏ",
-      "Hủy thay đổi"
+      "Bỏ thay đổi"
     ],
-    "ly_do": "Bỏ bản nháp hay ghi chú khác với hủy các thay đổi chưa lưu trong cài đặt và source control."
+    "ly_do": "bỏ ghi chú/bản nháp: \"Bỏ\"; bỏ thay đổi chưa lưu: \"Bỏ thay đổi\" (không dùng \"Hủy\" vì trùng nút Cancel)"
   },
   "Disconnected": {
     "ban": [
