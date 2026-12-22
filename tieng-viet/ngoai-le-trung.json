@@ -1,833 +1,1152 @@
 {
-  "_ghi_chu": "Câu tiếng Anh được phép dịch nhiều kiểu (kiem_trung.py, chạy trên CI). Thêm mục phải ghi lý do theo ngữ cảnh khóa.",
+  "_ghi_chu": "Câu tiếng Anh được dịch nhiều kiểu: lý do và từng khóa kèm bản dịch đã duyệt (kiem_trung.py, chạy trên CI).",
   "+{{value0}} more": {
-    "ban": [
-      "+{{value0}} khác",
-      "+{{value0}} tin nữa"
-    ],
-    "ly_do": "Khóa queuedMessages xác định đối tượng là tin nhắn, khóa còn lại là mục chung."
+    "ly_do": "Khóa queuedMessages xác định đối tượng là tin nhắn, khóa còn lại là mục chung.",
+    "khoa": {
+      "auto.components.settings.SparsePresetSettingsSection.8b64731aaf": "+{{value0}} khác",
+      "components.native-chat.queuedMessages.moreRows": "+{{value0}} tin nữa"
+    }
   },
   ", ": {
-    "ban": [
-      " · ",
-      ", "
-    ],
-    "ly_do": "khóa nối mệnh đề phải dùng \"·\" (luật kiểm của gói)"
+    "ly_do": "khóa nối mệnh đề phải dùng \"·\" (luật kiểm của gói)",
+    "khoa": {
+      "auto.components.feature.wall.ConnectIntegrationsList.list_mid": ", ",
+      "components.native-chat.memoryUpdated.summarySeparator": ", ",
+      "components.native-chat.tool.runListSeparator": " · ",
+      "components.settings.workspaceCleanup.listSeparator": ", ",
+      "nativeChat.hiddenCharacters.listSeparator": ", "
+    }
   },
   "5-hour reset": {
-    "ban": [
-      "lượt đặt lại 5 giờ",
-      "Đặt lại 5 giờ"
-    ],
-    "ly_do": "Một khóa là tiêu đề, khóa _one là cụm danh từ đếm lượt trong câu nên giữ hai vai trò."
+    "ly_do": "Một khóa là tiêu đề, khóa _one là cụm danh từ đếm lượt trong câu nên giữ hai vai trò.",
+    "khoa": {
+      "auto.components.status.bar.StatusBar.claudeResetKindSessionTitle": "Đặt lại 5 giờ",
+      "auto.components.status.bar.StatusBar.claudeResetKindSession_one": "lượt đặt lại 5 giờ"
+    }
   },
   "Active": {
-    "ban": [
-      "Đang dùng",
-      "Đang hoạt động"
-    ],
-    "ly_do": "Tài khoản, hồ sơ trình duyệt và máy active nghĩa là đang được dùng, khác trạng thái đang hoạt động."
+    "ly_do": "Tài khoản, hồ sơ trình duyệt và máy active nghĩa là đang được dùng, khác trạng thái đang hoạt động.",
+    "khoa": {
+      "accounts.directory.active": "Đang dùng",
+      "auto.components.automations.AutomationDetail.active": "Đang hoạt động",
+      "auto.components.automations.ExternalAutomationManagers.b3feba84c7": "Đang hoạt động",
+      "auto.components.automations.listGroups.active": "Đang hoạt động",
+      "auto.components.mobile.slides.WorktreeListSlide.357a519567": "Đang hoạt động",
+      "auto.components.settings.BrowserProfileRow.c29648fe5b": "Đang dùng",
+      "auto.components.status.bar.CaffeinateStatusSegment.active": "Đang hoạt động",
+      "auto.components.status.bar.StatusBar.ff0fbe9311": "Đang dùng",
+      "auto.components.status.bar.UsageMachineSwitcher.activeBadge": "Đang dùng",
+      "bots.settingsPage.active": "Đang hoạt động",
+      "settings.bots.active": "Đang hoạt động",
+      "workspace.activity.active": "Đang hoạt động"
+    }
+  },
+  "All time": {
+    "ly_do": "phạm vi xóa lịch sử trình duyệt dùng nhãn gọn \"Mọi lúc\"; thống kê mức dùng là \"Toàn bộ thời gian\"",
+    "khoa": {
+      "auto.components.stats.ClaudeUsagePane.rangeAllTime": "Toàn bộ thời gian",
+      "auto.components.stats.CodexUsagePane.rangeAllTime": "Toàn bộ thời gian",
+      "auto.components.stats.OpenCodeUsagePane.rangeAllTime": "Toàn bộ thời gian",
+      "browser.history.clearAllTime": "Mọi lúc"
+    }
   },
   "Always": {
-    "ban": [
-      "Luôn bật",
-      "Luôn luôn"
-    ],
-    "ly_do": "chế độ \"Luôn bật\" (tắt/tự động/bật) khác trạng từ \"Luôn luôn\""
+    "ly_do": "chế độ \"Luôn bật\" (tắt/tự động/bật) khác trạng từ \"Luôn luôn\"",
+    "khoa": {
+      "components.settings.TerminalPredictiveEcho.modeAlways": "Luôn bật",
+      "components.settings.voice.keepLoaded.always": "Luôn luôn"
+    }
+  },
+  "Back to projects": {
+    "ly_do": "nút ở màn hình chuyển máy chủ WSL dùng bản gọn để vừa chỗ",
+    "khoa": {
+      "auto.components.linear.project.view.surfaces.5f79bc76b0": "Quay lại danh sách dự án",
+      "wslMove.result.review": "Về danh sách dự án"
+    }
   },
   "Cleanup": {
-    "ban": [
-      "Dọn dẹp",
-      "Làm gọn"
-    ],
-    "ly_do": "Khóa VM và quản lý tài nguyên là dọn dẹp, còn mục cleanup trong cài đặt giọng nói là làm gọn nội dung."
+    "ly_do": "Khóa VM và quản lý tài nguyên là dọn dẹp, còn mục cleanup trong cài đặt giọng nói là làm gọn nội dung.",
+    "khoa": {
+      "auto.components.settings.EphemeralVmRuntimesSection.cleanup": "Dọn dẹp",
+      "components.settings.voice.cleanup.title": "Làm gọn",
+      "resourceManager.cleanup.tab": "Dọn dẹp"
+    }
   },
   "Clear": {
-    "ban": [
-      "Bỏ chọn",
-      "Bỏ lọc",
-      "Xóa"
-    ],
-    "ly_do": "Khóa cho thấy ba đối tượng khác nhau: nội dung bị xóa, lựa chọn bị bỏ chọn và bộ lọc bị bỏ lọc."
+    "ly_do": "Khóa cho thấy ba đối tượng khác nhau: nội dung bị xóa, lựa chọn bị bỏ chọn và bộ lọc bị bỏ lọc.",
+    "khoa": {
+      "accounts.search.clearButton": "Xóa",
+      "activityInbox.clear": "Xóa",
+      "auto.components.LinearItemDrawer.ceeb8c6153": "Xóa",
+      "auto.components.artifacts.ArtifactListSelectionBar.clear": "Bỏ chọn",
+      "auto.components.github.PRFilterPickers.472c12ae03": "Bỏ lọc",
+      "auto.components.github.project.ProjectCell.ebde486e3c": "Xóa",
+      "auto.components.new.workspace.SmartWorkspaceNameField.0c9e668e3a": "Xóa",
+      "auto.components.right.sidebar.AiVaultPanelControls.clearAgents": "Bỏ chọn",
+      "auto.components.settings.AccountsPane.b398b834c9": "Xóa",
+      "auto.components.settings.KagiSessionLinkForm.92f0b4e472": "Xóa",
+      "auto.components.settings.MobileEmulatorSdkStatus.8c52684db8": "Xóa",
+      "auto.components.settings.SettingsFormControls.74bcecd5ec": "Xóa",
+      "auto.components.settings.SshPaneToolbar.clear": "Bỏ chọn",
+      "auto.components.sidebar.SidebarFilter.779b7ba05d": "Bỏ lọc",
+      "auto.components.sidebar.SidebarRepositoryFilterSection.d3a9c4cea1": "Bỏ lọc",
+      "auto.components.skills.SkillsSelectionHeader.clear": "Bỏ chọn",
+      "auto.components.status.bar.WorkspaceSpaceManagerPanel.e4a12c455b": "Bỏ chọn",
+      "browser.googleCookieClear.clear": "Xóa",
+      "browser.profileCookieClear.clear": "Xóa",
+      "components.native-chat.notes.clear": "Xóa",
+      "components.native-chat.workerDock.clear": "Xóa",
+      "dashboardPopout.filters.clear": "Bỏ lọc",
+      "resourceManager.pty.clearSelection": "Bỏ chọn",
+      "sessionHistory.settings.delete": "Xóa"
+    }
   },
   "Clear all": {
-    "ban": [
-      "Bỏ chọn tất cả",
-      "Xóa tất cả"
-    ],
-    "ly_do": "Khóa markup và hàng đợi tin nhắn xóa nội dung thật, còn khóa nhập chủ đề và bộ lọc chỉ bỏ lựa chọn."
+    "ly_do": "Khóa markup và hàng đợi tin nhắn xóa nội dung thật, còn khóa nhập chủ đề và bộ lọc chỉ bỏ lựa chọn.",
+    "khoa": {
+      "auto.components.browser-pane.markup.clear": "Xóa tất cả",
+      "auto.components.settings.WarpThemeImportModal.clear_all": "Bỏ chọn tất cả",
+      "components.native-chat.queuedMessages.clearAll": "Xóa tất cả",
+      "worktreeJumpPalette.filter.clearAll": "Bỏ chọn tất cả"
+    }
   },
   "Copy key": {
-    "ban": [
-      "Sao chép khóa",
-      "Sao chép mã issue"
-    ],
-    "ly_do": "Khóa Jira chỉ mã issue, khóa webhook chỉ khóa bí mật, hai đối tượng khác nhau."
+    "ly_do": "Khóa Jira chỉ mã issue, khóa webhook chỉ khóa bí mật, hai đối tượng khác nhau.",
+    "khoa": {
+      "auto.components.JiraIssueWorkspace.38839801e8": "Sao chép mã issue",
+      "bots.webhooks.copyKey": "Sao chép khóa"
+    }
   },
   "Created": {
-    "ban": [
-      "Ngày tạo",
-      "Đã tạo"
-    ],
-    "ly_do": "Khóa bảng AiVault là nhãn trường thời gian tạo, khóa bot là trạng thái đã tạo xong."
+    "ly_do": "Khóa bảng AiVault là nhãn trường thời gian tạo, khóa bot là trạng thái đã tạo xong.",
+    "khoa": {
+      "auto.components.right.sidebar.AiVaultPanelControls.created": "Ngày tạo",
+      "components.native-chat.botCreateOffer.created": "Đã tạo"
+    }
   },
   "Current": {
-    "ban": [
-      "Hiện tại",
-      "Đang dùng"
-    ],
-    "ly_do": "ngôn ngữ \"Đang dùng\" khác mục \"Hiện tại\""
+    "ly_do": "ngôn ngữ \"Đang dùng\" khác mục \"Hiện tại\"",
+    "khoa": {
+      "auto.components.WorktreeJumpPalette.556e7232ca": "Hiện tại",
+      "auto.components.github.project.ProjectGroupHeader.82a22d2079": "Hiện tại",
+      "auto.components.settings.BaseRefPicker.d166ff883d": "Hiện tại",
+      "auto.components.sidebar.WorktreeParentPickerPopover.current": "Hiện tại",
+      "languages.current": "Đang dùng",
+      "threads.currentLabel": "Hiện tại"
+    }
   },
   "Cursor": {
-    "ban": [
-      "Con trỏ",
-      "Cursor"
-    ],
-    "ly_do": "Khóa tài khoản/agent/ứng dụng chỉ sản phẩm Cursor, còn ThemeStep/terminal chỉ con trỏ nên giữ khác nhau."
+    "ly_do": "Khóa tài khoản/agent/ứng dụng chỉ sản phẩm Cursor, còn ThemeStep/terminal chỉ con trỏ nên giữ khác nhau.",
+    "khoa": {
+      "auto.components.onboarding.ThemeStep.ab2a583a97": "Con trỏ",
+      "auto.components.settings.CursorAccountsSection.title": "Cursor",
+      "auto.components.settings.TerminalWindowSection.c9e1fdf42f": "Con trỏ",
+      "auto.lib.agent.catalog.667c104cff": "Cursor",
+      "auto.lib.open.in.app.catalog.d62b12e98a": "Cursor"
+    }
   },
   "Cut": {
-    "ban": [
-      "Cắt",
-      "Đã cắt"
-    ],
-    "ly_do": "Hai khóa menu là lệnh Cắt, còn khóa toast báo việc cắt phần tử đã hoàn tất."
+    "ly_do": "Hai khóa menu là lệnh Cắt, còn khóa toast báo việc cắt phần tử đã hoàn tất.",
+    "khoa": {
+      "auto.components.browser.pane.BrowserPane.cut": "Cắt",
+      "browser.grabToast.cutElements_one": "Đã cắt",
+      "menu.cut": "Cắt"
+    }
   },
   "Delivered": {
-    "ban": [
-      "Đã chuyển",
-      "Đã gửi tới"
-    ],
-    "ly_do": "Một khóa là trạng thái chuyển webhook, khóa kia là trạng thái tin nhắn đã tới nơi."
+    "ly_do": "Một khóa là trạng thái chuyển webhook, khóa kia là trạng thái tin nhắn đã tới nơi.",
+    "khoa": {
+      "bots.webhooks.calls.delivered": "Đã chuyển",
+      "components.native-chat.clientAsk.delivered": "Đã gửi tới"
+    }
   },
   "Discard": {
-    "ban": [
-      "Bỏ",
-      "Bỏ thay đổi"
-    ],
-    "ly_do": "bỏ ghi chú/bản nháp: \"Bỏ\"; bỏ thay đổi chưa lưu: \"Bỏ thay đổi\" (không dùng \"Hủy\" vì trùng nút Cancel)"
+    "ly_do": "bỏ ghi chú/bản nháp: \"Bỏ\"; bỏ thay đổi chưa lưu: \"Bỏ thay đổi\" (không dùng \"Hủy\" vì trùng nút Cancel)",
+    "khoa": {
+      "auto.components.diff.comments.discardDraft": "Bỏ",
+      "auto.components.settings.AutoRenameBranchFromWorkSetting.0de9fda203": "Bỏ thay đổi",
+      "auto.components.settings.PrivacyDiagnosticBundleControls.a5acaffdb6": "Bỏ",
+      "auto.components.settings.Settings.65358016ea": "Bỏ thay đổi",
+      "auto.components.settings.SourceControlAiActionRecipeDefaults.b3914ecbbc": "Bỏ thay đổi",
+      "bots.items.activity.discard": "Bỏ",
+      "bots.teamShare.discard": "Bỏ",
+      "components.native-chat.notes.discard": "Bỏ"
+    }
   },
   "Disconnected": {
-    "ban": [
-      "Mất kết nối",
-      "Đã ngắt kết nối"
-    ],
-    "ly_do": "ngắt chủ động (\"Đã ngắt kết nối\") khác mất kết nối do sự cố (\"Mất kết nối\")"
+    "ly_do": "ngắt chủ động (\"Đã ngắt kết nối\") khác mất kết nối do sự cố (\"Mất kết nối\")",
+    "khoa": {
+      "auto.components.mobile.slides.HomeSlide.cf3f98fa3f": "Mất kết nối",
+      "auto.components.settings.RuntimeEnvironmentsPane.serverDisconnected": "Đã ngắt kết nối",
+      "auto.components.sidebar.WorktreeList.hostDisconnected": "Đã ngắt kết nối",
+      "auto.components.status.bar.SshStatusSegment.runtime_unavailable": "Đã ngắt kết nối",
+      "bots.lark.connection.disconnected": "Mất kết nối",
+      "bots.panel.disconnected": "Mất kết nối",
+      "bots.row.disconnected": "Mất kết nối",
+      "bots.telegram.card.disconnected": "Đã ngắt kết nối",
+      "runtime.health.disconnected": "Đã ngắt kết nối",
+      "settings.project.secrets.providerDisconnected": "Mất kết nối",
+      "settings.ssh.status.disconnected": "Đã ngắt kết nối"
+    }
   },
   "Duplicate": {
-    "ban": [
-      "Nhân bản",
-      "Trùng lặp"
-    ],
-    "ly_do": "Khóa trạng thái issue nghĩa là trùng lặp, còn khóa tệp và tab là hành động nhân bản."
+    "ly_do": "Khóa trạng thái issue nghĩa là trùng lặp, còn khóa tệp và tab là hành động nhân bản.",
+    "khoa": {
+      "auto.components.TaskPage.issueStateDuplicate": "Trùng lặp",
+      "auto.components.right.sidebar.FileExplorerRow.0fec99bfd7": "Nhân bản",
+      "auto.components.tab.bar.BrowserTab.5d6e89891f": "Nhân bản"
+    }
   },
   "Environment": {
-    "ban": [
-      "Biến môi trường",
-      "Môi trường"
-    ],
-    "ly_do": "Khóa launch.env của MCP chỉ mục biến môi trường, hai khóa còn lại là nhãn môi trường chung."
+    "ly_do": "Khóa launch.env của MCP chỉ mục biến môi trường, hai khóa còn lại là nhãn môi trường chung.",
+    "khoa": {
+      "accounts.antigravity.environment": "Môi trường",
+      "auto.components.settings.AgentsPane.8fbe1f37c1": "Môi trường",
+      "settings.mcpServers.launch.env": "Biến môi trường"
+    }
   },
   "Fable reset": {
-    "ban": [
-      "lượt đặt lại Fable",
-      "Đặt lại Fable"
-    ],
-    "ly_do": "Khóa Title là tiêu đề viết hoa, khóa _one là mảnh đếm số lượt viết thường ghép vào câu."
+    "ly_do": "Khóa Title là tiêu đề viết hoa, khóa _one là mảnh đếm số lượt viết thường ghép vào câu.",
+    "khoa": {
+      "auto.components.status.bar.StatusBar.claudeResetKindFableTitle": "Đặt lại Fable",
+      "auto.components.status.bar.StatusBar.claudeResetKindFable_one": "lượt đặt lại Fable"
+    }
   },
   "File Explorer": {
-    "ban": [
-      "File Explorer",
-      "Trình duyệt tệp"
-    ],
-    "ly_do": "Khóa nhãn trình quản lý tệp cục bộ là tên ứng dụng hệ thống, còn hai khóa phím tắt chỉ tính năng của Orca."
+    "ly_do": "Khóa nhãn trình quản lý tệp cục bộ là tên ứng dụng hệ thống, còn hai khóa phím tắt chỉ tính năng của Orca.",
+    "khoa": {
+      "auto.lib.local.file.manager.label.f2aa906c95": "File Explorer",
+      "keybindings.group.fileExplorer": "Trình duyệt tệp",
+      "settings.shortcuts.groups.fileExplorer": "Trình duyệt tệp"
+    }
   },
   "Forward": {
-    "ban": [
-      "Chuyển tiếp",
-      "Tiến tới"
-    ],
-    "ly_do": "Khóa điều hướng trình duyệt là tiến tới, còn khóa bảng cổng là chuyển tiếp cổng."
+    "ly_do": "Khóa điều hướng trình duyệt là tiến tới, còn khóa bảng cổng là chuyển tiếp cổng.",
+    "khoa": {
+      "auto.components.browser.pane.BrowserPane.250a9b3e42": "Tiến tới",
+      "auto.components.right.sidebar.PortsPanel.c9d106547a": "Chuyển tiếp",
+      "browser.navigation.forward": "Tiến tới"
+    }
   },
   "GitHub issue": {
-    "ban": [
-      "Issue GitHub",
-      "issue GitHub"
-    ],
-    "ly_do": "Khóa waitingOn là mảnh viết thường ghép sau trạng thái chờ, khóa kind là nhãn loại liên kết viết hoa."
+    "ly_do": "Khóa waitingOn là mảnh viết thường ghép sau trạng thái chờ, khóa kind là nhãn loại liên kết viết hoa.",
+    "khoa": {
+      "bots.items.row.waitingOn.githubIssue": "issue GitHub",
+      "workspace.links.kind.github_issue": "Issue GitHub"
+    }
   },
   "Grab": {
-    "ban": [
-      "Chụp",
-      "Lấy"
-    ],
-    "ly_do": "nút lấy phần tử (\"Lấy\") và hộp xác nhận ảnh chụp (\"Chụp\")"
+    "ly_do": "nút lấy phần tử (\"Lấy\") và hộp xác nhận ảnh chụp (\"Chụp\")",
+    "khoa": {
+      "auto.components.browser.pane.GrabConfirmationSheet.f3575229df": "Chụp",
+      "browser.toolbar.grab": "Lấy"
+    }
   },
   "Group": {
-    "ban": [
-      "Nhóm",
-      "Nhóm theo"
-    ],
-    "ly_do": "Khóa controls là nhãn điều khiển nhóm theo tiêu chí, khóa groupTag là thẻ danh từ chỉ nhóm người."
+    "ly_do": "Khóa controls là nhãn điều khiển nhóm theo tiêu chí, khóa groupTag là thẻ danh từ chỉ nhóm người.",
+    "khoa": {
+      "auto.components.right.sidebar.AiVaultPanelControls.group": "Nhóm theo",
+      "bots.lark.whoCanAsk.groupTag": "Nhóm"
+    }
   },
   "Hidden": {
-    "ban": [
-      "Đã ẩn",
-      "Ẩn"
-    ],
-    "ly_do": "Khóa cài đặt là giá trị tùy chọn ẩn, khóa hiddenLabel là nhãn trạng thái đã ẩn của tab."
+    "ly_do": "Khóa cài đặt là giá trị tùy chọn ẩn, khóa hiddenLabel là nhãn trạng thái đã ẩn của tab.",
+    "khoa": {
+      "auto.components.settings.GeneralEditorSettingsSection.5a1ea6eaa2": "Ẩn",
+      "tabBar.createRow.hiddenLabel": "Đã ẩn"
+    }
   },
   "Hide CLI-created": {
-    "ban": [
-      "Ẩn mục do CLI tạo",
-      "Ẩn workspace do CLI tạo"
-    ],
-    "ly_do": "Khóa phạm vi hoạt động ẩn mục chung, còn hai khóa lọc thanh bên ẩn workspace cụ thể."
+    "ly_do": "Khóa phạm vi hoạt động ẩn mục chung, còn hai khóa lọc thanh bên ẩn workspace cụ thể.",
+    "khoa": {
+      "auto.components.activity.ActivityScopeFilterControls.hideCliCreated": "Ẩn mục do CLI tạo",
+      "auto.components.sidebar.SidebarFilter.cliCreated": "Ẩn workspace do CLI tạo",
+      "auto.components.sidebar.SidebarWorkspaceFilterSection.cliCreated": "Ẩn workspace do CLI tạo"
+    }
   },
   "Hide automation-created": {
-    "ban": [
-      "Ẩn mục do tự động hóa tạo",
-      "Ẩn workspace do tự động hóa tạo"
-    ],
-    "ly_do": "Khóa phạm vi hoạt động ẩn mục chung, còn hai khóa lọc thanh bên ẩn workspace cụ thể."
+    "ly_do": "Khóa phạm vi hoạt động ẩn mục chung, còn hai khóa lọc thanh bên ẩn workspace cụ thể.",
+    "khoa": {
+      "auto.components.activity.ActivityScopeFilterControls.hideAutomationCreated": "Ẩn mục do tự động hóa tạo",
+      "auto.components.sidebar.SidebarFilter.automationCreated": "Ẩn workspace do tự động hóa tạo",
+      "auto.components.sidebar.SidebarWorkspaceFilterSection.automationCreated": "Ẩn workspace do tự động hóa tạo"
+    }
   },
   "Home": {
-    "ban": [
-      "Màn hình chính",
-      "Thư mục chính",
-      "Trang chính"
-    ],
-    "ly_do": "Khóa emulator, nguồn skill và tab điều hướng chỉ ba đối tượng Home khác nhau nên giữ ba cách nói."
+    "ly_do": "Khóa emulator, nguồn skill và tab điều hướng chỉ ba đối tượng Home khác nhau nên giữ ba cách nói.",
+    "khoa": {
+      "auto.components.emulator.pane.emulator.pane.toolbar.e7a0d1897e": "Màn hình chính",
+      "auto.components.skills.sourceKind.home": "Thư mục chính",
+      "bots.items.tab": "Trang chính",
+      "bots.tabs.homeTitle": "Trang chính",
+      "threads.home": "Trang chính"
+    }
   },
   "Identity": {
-    "ban": [
-      "Danh tính",
-      "Nhận diện"
-    ],
-    "ly_do": "Khóa repo chỉ phần nhận diện của repo, khóa bots.new chỉ danh tính của bot mới."
+    "ly_do": "Khóa repo chỉ phần nhận diện của repo, khóa bots.new chỉ danh tính của bot mới.",
+    "khoa": {
+      "auto.components.settings.RepositoryPane.499a437335": "Nhận diện",
+      "bots.new.purposeLabel": "Danh tính"
+    }
   },
   "Idle": {
-    "ban": [
-      "Không hoạt động",
-      "Rảnh"
-    ],
-    "ly_do": "Trạng thái agent là Rảnh, còn hàng workspace trong màn hình dọn dẹp nói về không hoạt động."
+    "ly_do": "Trạng thái agent là Rảnh, còn hàng workspace trong màn hình dọn dẹp nói về không hoạt động.",
+    "khoa": {
+      "accounts.claude.switchSessions.idle": "Rảnh",
+      "auto.components.AgentStateDot.idle": "Rảnh",
+      "auto.components.activity.ActivityPrototypePage.state.idle": "Rảnh",
+      "auto.components.sidebar.titleDerivedAgentRows.idle": "Rảnh",
+      "auto.components.sidebar.wslHostRowStatus.idle": "Rảnh",
+      "bots.activity.idle": "Rảnh",
+      "bots.panel.idle": "Rảnh",
+      "bots.row.idle": "Rảnh",
+      "components.native-chat.subagents.stateHeading.idle": "Rảnh",
+      "components.native-chat.workerDock.idle": "Rảnh",
+      "components.workspace.cleanup.row.idle": "Không hoạt động",
+      "dashboardPopout.bucket.idle": "Rảnh",
+      "featureTips.botsTeammate.idle": "Rảnh"
+    }
   },
   "Inline": {
-    "ban": [
-      "Gộp dòng",
-      "Nội dòng"
-    ],
-    "ly_do": "Khóa xem diff chỉ chế độ gộp thay đổi vào một cột, hai khóa còn lại là tính từ nội dòng chung."
+    "ly_do": "Khóa xem diff chỉ chế độ gộp thay đổi vào một cột, hai khóa còn lại là tính từ nội dòng chung.",
+    "khoa": {
+      "auto.components.GitHubItemDialog.6e43a16435": "Nội dòng",
+      "auto.components.editor.CombinedDiffViewer.f786fd54e1": "Gộp dòng",
+      "auto.components.settings.GeneralEditorSettingsSection.05b6df93b3": "Nội dòng"
+    }
   },
   "Install": {
-    "ban": [
-      "Cài đặt",
-      "Tự cài"
-    ],
-    "ly_do": "Khóa modeAuto của cập nhật tự động xác định chế độ tự cài, khác nút cài đặt thông thường."
+    "ly_do": "Khóa modeAuto của cập nhật tự động xác định chế độ tự cài, khác nút cài đặt thông thường.",
+    "khoa": {
+      "auto.components.settings.AgentSkillSetupPanel.installLabel": "Cài đặt",
+      "auto.components.settings.AgentsPane.f95b5c79b8": "Cài đặt",
+      "auto.components.skills.skillPlanOpCopy.install": "Cài đặt",
+      "auto.components.skills.skillPlanOpCopy.write": "Cài đặt",
+      "components.managed-runtime.installShort": "Cài đặt",
+      "components.native-chat.install.cliInstall": "Cài đặt",
+      "languages.suggestionInstall": "Cài đặt",
+      "settings.automaticUpdates.modeAuto": "Tự cài",
+      "speechModelUpdate.pill.install": "Cài đặt"
+    }
   },
   "Left": {
-    "ban": [
-      "Còn lại",
-      "Trái"
-    ],
-    "ly_do": "Khóa AccountSwitchList chỉ lượng còn lại của tài khoản, các khóa còn lại chỉ vị trí bên trái."
+    "ly_do": "Khóa AccountSwitchList chỉ lượng còn lại của tài khoản, các khóa còn lại chỉ vị trí bên trái.",
+    "khoa": {
+      "auto.components.settings.TerminalPane.e7aec1fd60": "Trái",
+      "auto.components.status.bar.AccountSwitchList.left": "Còn lại",
+      "auto.components.tab.bar.TabWorkspaceLayoutMenuSection.left": "Trái",
+      "browser.annotatePalette.positionLeft": "Trái"
+    }
   },
   "Linear issue": {
-    "ban": [
-      "Issue Linear",
-      "issue Linear"
-    ],
-    "ly_do": "mảnh câu viết thường \"issue Linear\", đứng đầu nhãn thì \"Issue Linear\""
+    "ly_do": "mảnh câu viết thường \"issue Linear\", đứng đầu nhãn thì \"Issue Linear\"",
+    "khoa": {
+      "auto.components.LinearIssueWorkspace.61f424f8ca": "Issue Linear",
+      "auto.components.LinearItemDrawer.39883467f4": "Issue Linear",
+      "auto.components.sidebar.SidebarWorkspaceOptionsMenu.ca4d3c522e": "Issue Linear",
+      "automations.botTarget.linearIssueLabel": "Issue Linear",
+      "bots.chats.kindLinear": "Issue Linear",
+      "bots.items.row.waitingOn.linearIssue": "issue Linear"
+    }
   },
   "Message": {
-    "ban": [
-      "Thông điệp",
-      "Tin nhắn"
-    ],
-    "ly_do": "Khóa SourceControl/gitGraph chỉ thông điệp commit, còn native-chat/Slack chỉ tin nhắn nên giữ khác nhau."
+    "ly_do": "Khóa SourceControl/gitGraph chỉ thông điệp commit, còn native-chat/Slack chỉ tin nhắn nên giữ khác nhau.",
+    "khoa": {
+      "auto.components.feature.wall.ReviewShipAnimatedVisual.7347fa5839": "Thông điệp",
+      "auto.components.right.sidebar.SourceControl.0d0a8359d3": "Thông điệp",
+      "components.native-chat.agentMessage.event.message": "Tin nhắn",
+      "components.native-chat.automationRun.what.slack.message": "Tin nhắn",
+      "components.native-chat.railEmptyMessage": "Tin nhắn",
+      "gitGraph.message": "Thông điệp"
+    }
   },
   "Minimal": {
-    "ban": [
-      "Tối giản",
-      "Tối thiểu"
-    ],
-    "ly_do": "Khóa composer/thinking chỉ mức suy nghĩ còn worktreeCardStyle chỉ kiểu thẻ giao diện nên hai nghĩa khác nhau."
+    "ly_do": "Khóa composer/thinking chỉ mức suy nghĩ còn worktreeCardStyle chỉ kiểu thẻ giao diện nên hai nghĩa khác nhau.",
+    "khoa": {
+      "components.native-chat.composer.optionValue.minimal": "Tối thiểu",
+      "settings.appearance.worktreeCardStyle.minimal": "Tối giản",
+      "sourceControl.thinking.minimal": "Tối thiểu"
+    }
   },
   "Missing": {
-    "ban": [
-      "Không tìm thấy",
-      "Thiếu"
-    ],
-    "ly_do": "Khóa skill chỉ thành phần bị thiếu, còn khóa trạng thái workspace chỉ đối tượng không còn tìm thấy trên đĩa."
+    "ly_do": "Khóa skill chỉ thành phần bị thiếu, còn khóa trạng thái workspace chỉ đối tượng không còn tìm thấy trên đĩa.",
+    "khoa": {
+      "auto.components.settings.OrchestrationSkillAgentCoverage.ffe13e36fb": "Thiếu",
+      "auto.components.skills.managedInstall.skillMissing": "Thiếu",
+      "auto.components.status.bar.workspaceSpaceFormat.status.missing": "Không tìm thấy"
+    }
   },
   "Monitoring": {
-    "ban": [
-      "Giám sát",
-      "Đang theo dõi"
-    ],
-    "ly_do": "Một khóa là tên danh mục, khóa còn lại là nhãn trạng thái trên thẻ thanh bên."
+    "ly_do": "Một khóa là tên danh mục, khóa còn lại là nhãn trạng thái trên thẻ thanh bên.",
+    "khoa": {
+      "bots.apps.category.monitoring": "Giám sát",
+      "sidebar.cardSlot.monitoring": "Đang theo dõi"
+    }
   },
   "Move": {
-    "ban": [
-      "Chuyển",
-      "Di chuyển"
-    ],
-    "ly_do": "Khóa QuickOpen/palette chỉ di chuyển lựa chọn, còn thư mục/máy chủ MCP/WSL chỉ chuyển đối tượng nên giữ khác nhau."
+    "ly_do": "Khóa QuickOpen/palette chỉ di chuyển lựa chọn, còn thư mục/máy chủ MCP/WSL chỉ chuyển đối tượng nên giữ khác nhau.",
+    "khoa": {
+      "auto.components.QuickOpen.1dbd3f59ff": "Di chuyển",
+      "auto.components.WorktreeJumpPalette.ac037cfac2": "Di chuyển",
+      "bots.folders.moveEmpty": "Chuyển",
+      "settings.mcpServers.move.confirm": "Chuyển",
+      "wslMove.orchestrator.move": "Chuyển"
+    }
   },
   "Native": {
-    "ban": [
-      "Gốc",
-      "Gốc của hệ thống"
-    ],
-    "ly_do": "phông chữ \"Gốc của hệ thống\" khác user agent \"Gốc\""
+    "ly_do": "phông chữ \"Gốc của hệ thống\" khác user agent \"Gốc\"",
+    "khoa": {
+      "auto.components.settings.editorTypography.fontSmoothingNative": "Gốc của hệ thống",
+      "settings.browser.userAgent.optionNative": "Gốc"
+    }
   },
   "Needs you": {
-    "ban": [
-      "Cần bạn",
-      "Cần bạn xử lý"
-    ],
-    "ly_do": "thẻ/nhãn gọn dùng \"Cần bạn\", câu và danh sách dùng \"Cần bạn xử lý\""
+    "ly_do": "thẻ/nhãn gọn dùng \"Cần bạn\", câu và danh sách dùng \"Cần bạn xử lý\"",
+    "khoa": {
+      "activityInbox.itemNeedsYou": "Cần bạn xử lý",
+      "activityInbox.statusAttention": "Cần bạn xử lý",
+      "auto.components.NativeChatResumeToast.stateNeedsYou": "Cần bạn xử lý",
+      "bots.activity.needsYou": "Cần bạn",
+      "bots.chats.needsYou": "Cần bạn xử lý",
+      "bots.items.status.needsYou": "Cần bạn xử lý",
+      "components.native-chat.needsYou.tag": "Cần bạn",
+      "components.native-chat.subagents.needsYou": "Cần bạn",
+      "featureTips.botsTeammate.needsYou": "Cần bạn",
+      "sidebar.cardSlot.needsYou": "Cần bạn"
+    }
   },
   "Never": {
-    "ban": [
-      "Chưa bao giờ",
-      "Không bao giờ"
-    ],
-    "ly_do": "Khóa automationPageParts ghi lần chạy chưa bao giờ xảy ra, các khóa còn lại là lựa chọn không bao giờ nên giữ khác nhau."
+    "ly_do": "Khóa automationPageParts ghi lần chạy chưa bao giờ xảy ra, các khóa còn lại là lựa chọn không bao giờ nên giữ khác nhau.",
+    "khoa": {
+      "auto.components.automations.automationPageParts.never": "Chưa bao giờ",
+      "automations.botTarget.never": "Không bao giờ",
+      "bots.settingsView.itemsStale.never": "Không bao giờ",
+      "components.settings.nativeChat.idleStopNever": "Không bao giờ",
+      "components.settings.voice.keepLoaded.never": "Không bao giờ"
+    }
   },
   "New": {
-    "ban": [
-      "Mới",
-      "Tạo mới"
-    ],
-    "ly_do": "Hầu hết khóa là nhãn Mới, còn common.new là nút tạo mới."
+    "ly_do": "Hầu hết khóa là nhãn Mới, còn common.new là nút tạo mới.",
+    "khoa": {
+      "auto.components.browser-pane.markup.drawHintBadge": "Mới",
+      "auto.components.sidebar.SidebarNav.c86d83b5c3": "Mới",
+      "auto.components.skills.install.rowNew": "Mới",
+      "bots.chats.newTag": "Mới",
+      "common.new": "Tạo mới",
+      "components.contextualTours.badgeNew": "Mới",
+      "components.native-chat.newRowsMarker": "Mới",
+      "components.tabGroup.splitPaneLanding.new": "Mới",
+      "featureTips.eyebrowNew": "Mới"
+    }
   },
   "Next": {
-    "ban": [
-      "Lần tới",
-      "Tiếp"
-    ],
-    "ly_do": "Khóa automations chỉ lần chạy tới theo lịch, các khóa còn lại là nút chuyển sang bước/mục tiếp theo."
+    "ly_do": "Khóa automations chỉ lần chạy tới theo lịch, các khóa còn lại là nút chuyển sang bước/mục tiếp theo.",
+    "khoa": {
+      "auto.components.TaskPage.b73717af92": "Tiếp",
+      "auto.components.contextual.tours.contextual.tour.overlay.measurement.38b3155418": "Tiếp",
+      "bots.automations.next": "Lần tới",
+      "components.native-chat.question.next": "Tiếp"
+    }
   },
   "No": {
-    "ban": [
-      "Không",
-      "Không tìm thấy tự động hóa"
-    ],
-    "ly_do": "\"No\" là mảnh câu ghép \"No OpenClaw jobs found\""
+    "ly_do": "\"No\" là mảnh câu ghép \"No OpenClaw jobs found\"",
+    "khoa": {
+      "auto.components.automations.ExternalAutomationManagers.3d58d5b67d": "Không tìm thấy tự động hóa",
+      "auto.components.plugins.declarative.KeyValue.no": "Không"
+    }
   },
   "None": {
-    "ban": [
-      "Không chọn",
-      "Không có",
-      "Không màu",
-      "Trống"
-    ],
-    "ly_do": "Ngoài mặc định Không có, khóa pickNone, menu màu tab và bucket trống xác định chắc chắn đối tượng riêng."
+    "ly_do": "Ngoài mặc định Không có, khóa pickNone, menu màu tab và bucket trống xác định chắc chắn đối tượng riêng.",
+    "khoa": {
+      "activityInbox.pickNone": "Không chọn",
+      "auto.components.ComposerParentWorktreePicker.none": "Không có",
+      "auto.components.TaskPage.5ebff3a0aa": "Không có",
+      "auto.components.activity.ActivityPrototypePage.none": "Không có",
+      "auto.components.automations.AutomationDetail.precheckNone": "Không có",
+      "auto.components.linear.project.view.surfaces.8bbecb2510": "Không có",
+      "auto.components.right.sidebar.SourceControl.scopeNone": "Không có",
+      "auto.components.settings.GitPane.3d172725cc": "Không có",
+      "auto.components.settings.QuickCommandsPane.d1d0976320": "Không có",
+      "auto.components.sidebar.SidebarWorkspaceOptionsMenu.c2c7a45cda": "Không có",
+      "auto.components.tab.bar.SortableTabContextMenu.20baa43c05": "Không màu",
+      "bots.panel.contextNone": "Không có",
+      "bots.settingsPage.none": "Không có",
+      "bots.share.none": "Không có",
+      "components.native-chat.composer.optionValue.none": "Không có",
+      "components.native-chat.webhookSetup.noSecret": "Không có",
+      "components.settings.TerminalPredictiveEcho.styleNone": "Không có",
+      "components.settings.voice.cleanup.correctionWordOff": "Không có",
+      "dashboardPopout.bucket.empty": "Trống",
+      "settings.project.hub.none": "Không có"
+    }
   },
   "Not started": {
-    "ban": [
-      "Chưa bắt đầu",
-      "Chưa khởi động"
-    ],
-    "ly_do": "Nhóm bot là công việc chưa bắt đầu, còn MCP là tiến trình chưa khởi động."
+    "ly_do": "Nhóm bot là công việc chưa bắt đầu, còn MCP là tiến trình chưa khởi động.",
+    "khoa": {
+      "bots.groups.notStarted": "Chưa bắt đầu",
+      "components.native-chat.mcp.status.notStarted": "Chưa khởi động"
+    }
   },
   "On": {
-    "ban": [
-      "Bật",
-      "Đang bật"
-    ],
-    "ly_do": "nhãn trạng thái \"Đang bật\" khác nút/tùy chọn \"Bật\""
+    "ly_do": "nhãn trạng thái \"Đang bật\" khác nút/tùy chọn \"Bật\"",
+    "khoa": {
+      "auto.components.settings.AgentAwakeSetting.on": "Bật",
+      "auto.components.settings.GeneralEditorSettingsSection.3f6892f307": "Bật",
+      "auto.components.settings.RepositorySourceControlAiHostedReviewDefaults.777443bf89": "Bật",
+      "auto.components.settings.TerminalAppearanceSection.84bd22f2cd": "Bật",
+      "auto.components.settings.TerminalPane.9c0b1c1792": "Bật",
+      "auto.components.settings.editorTypography.ligaturesOn": "Bật",
+      "bots.settingsView.sharingOn": "Bật",
+      "bots.webhooks.status.on": "Đang bật",
+      "components.settings.workspaceCleanup.automatic.on": "Bật",
+      "settings.sourceControl.actionModel.on": "Bật"
+    }
   },
   "Open": {
-    "ban": [
-      "Mở",
-      "Đang mở"
-    ],
-    "ly_do": "Khóa trạng thái PR/công việc/tab/bộ lọc đòi Đang mở, còn nút và menu là hành động Mở."
+    "ly_do": "Khóa trạng thái PR/công việc/tab/bộ lọc đòi Đang mở, còn nút và menu là hành động Mở.",
+    "khoa": {
+      "accounts.hostSignIn.open": "Mở",
+      "agentCliUpdate.open": "Mở",
+      "auto.components.GitHubItemDialog.dc1ca081a8": "Đang mở",
+      "auto.components.NativeChatResumeToast.open": "Mở",
+      "auto.components.PullRequestPage.7b8f6bf6d8": "Đang mở",
+      "auto.components.QuickOpen.61b1c871a6": "Mở",
+      "auto.components.TaskPage.606a85c774": "Đang mở",
+      "auto.components.WorktreeJumpPalette.45def60329": "Mở",
+      "auto.components.activity.ActivityThreadContextMenu.open": "Mở",
+      "auto.components.browser.pane.BrowserPane.756bfc25c9": "Mở",
+      "auto.components.diff.comments.DiffCommentCard.6978871a3d": "Mở",
+      "auto.components.feature.wall.TasksAnimatedVisual.4331c4d0f8": "Đang mở",
+      "auto.components.feature.wall.connect.integration.step.open_step": "Mở",
+      "auto.components.github.PRFilterSections.d78b60b5c2": "Đang mở",
+      "auto.components.new.workspace.SmartWorkspaceNameField.622864b52a": "Đang mở",
+      "auto.components.right.sidebar.FileExplorerRow.1a3df04ae1": "Mở",
+      "auto.components.settings.AccountsPane.codexLoginLinkOpen": "Mở",
+      "auto.components.settings.ComputerUsePane.45f8e22c2e": "Mở",
+      "auto.components.settings.McpConfigFileRow.e720c139cd": "Mở",
+      "bots.chats.open": "Mở",
+      "bots.needs.open": "Mở",
+      "bots.share.receive.open": "Mở",
+      "browser.extensions.open": "Mở",
+      "browser.history.open": "Mở",
+      "browser.newTab.state.open": "Đang mở",
+      "components.native-chat.botCreateOffer.open": "Mở",
+      "components.native-chat.importDone.open": "Mở",
+      "components.sidebar.agentRowMenu.open": "Mở",
+      "dashboardPopout.filters.review.open": "Đang mở",
+      "featureTips.sessionSearch.readyToastOpen": "Mở",
+      "sessionHistory.dialog.open": "Mở",
+      "sessionHistory.settings.open": "Mở",
+      "settings.mcpServers.found.open": "Mở",
+      "statusBar.attention.open": "Mở",
+      "threads.open": "Đang mở"
+    }
   },
   "Open pull request": {
-    "ban": [
-      "Mở pull request",
-      "Pull request đang mở"
-    ],
-    "ly_do": "Khóa openPrBlocker nêu lý do chặn dọn workspace (trạng thái), còn openAction là hành động mở pull request."
+    "ly_do": "Khóa openPrBlocker nêu lý do chặn dọn workspace (trạng thái), còn openAction là hành động mở pull request.",
+    "khoa": {
+      "components.workspace.cleanup.candidateRow.openPrBlocker": "Pull request đang mở",
+      "pullRequestTab.openAction": "Mở pull request"
+    }
   },
   "Plan": {
-    "ban": [
-      "Gói",
-      "Kế hoạch"
-    ],
-    "ly_do": "Khóa Cursor chỉ gói tài khoản, khóa planMode là chế độ lập kế hoạch, khóa notices là danh từ kế hoạch."
+    "ly_do": "Khóa Cursor chỉ gói tài khoản, khóa planMode là chế độ lập kế hoạch, khóa notices là danh từ kế hoạch.",
+    "khoa": {
+      "auto.components.settings.CursorAccountsSection.planTotal": "Gói",
+      "auto.components.status.bar.tooltip.cursor.plan": "Gói",
+      "components.native-chat.notices.plan": "Kế hoạch"
+    }
   },
   "Previous": {
-    "ban": [
-      "Cách cũ",
-      "Phiên bản trước",
-      "Trước"
-    ],
-    "ly_do": "Khóa plugin xác định phiên bản trước, khóa queueTag chỉ cách xếp hàng đợi cũ, còn khóa còn lại là điều hướng chung."
+    "ly_do": "Khóa plugin xác định phiên bản trước, khóa queueTag chỉ cách xếp hàng đợi cũ, còn khóa còn lại là điều hướng chung.",
+    "khoa": {
+      "auto.components.TaskPage.297a805b64": "Trước",
+      "auto.components.settings.PluginDetailInfo.previous": "Phiên bản trước",
+      "bots.followUpsChangeDialog.queueTag": "Cách cũ"
+    }
   },
   "Project on this host": {
-    "ban": [
-      "Dự án trên máy chủ này",
-      "Dự án trên máy này"
-    ],
-    "ly_do": "Khóa settingOwnership nói host nói chung, còn localHostProject chỉ rõ host cục bộ nên «máy này» đúng ngữ cảnh hơn."
+    "ly_do": "Khóa settingOwnership nói host nói chung, còn localHostProject chỉ rõ host cục bộ nên «máy này» đúng ngữ cảnh hơn.",
+    "khoa": {
+      "auto.components.settings.settingOwnership.projectOnThisHost": "Dự án trên máy chủ này",
+      "auto.components.sidebar.NoticeHostGlyph.localHostProject": "Dự án trên máy này"
+    }
   },
   "Pull first": {
-    "ban": [
-      "Cần pull trước",
-      "Pull trước"
-    ],
-    "ly_do": "Khóa blockedPullFirst là mục hành động khi bị chặn, còn statusPullFirst là dòng trạng thái nên cần «Cần»."
+    "ly_do": "Khóa blockedPullFirst là mục hành động khi bị chặn, còn statusPullFirst là dòng trạng thái nên cần «Cần».",
+    "khoa": {
+      "auto.components.right.sidebar.source.control.dropdown.items.blockedPullFirst": "Pull trước",
+      "auto.components.right.sidebar.source.control.dropdown.items.statusPullFirst": "Cần pull trước"
+    }
   },
   "Read": {
-    "ban": [
-      "Đã đọc",
-      "Đọc"
-    ],
-    "ly_do": "Khóa hộp thư và công cụ ghi trạng thái đã đọc, còn soulRead và hình minh họa là nhãn đọc nên giữ khác nhau."
+    "ly_do": "Khóa hộp thư và công cụ ghi trạng thái đã đọc, còn soulRead và hình minh họa là nhãn đọc nên giữ khác nhau.",
+    "khoa": {
+      "activityInbox.pickRead": "Đã đọc",
+      "activityInbox.rowRead": "Đã đọc",
+      "auto.components.feature.wall.WorkbenchAnimatedVisual.9923847785": "Đọc",
+      "components.native-chat.tool.row.read": "Đã đọc",
+      "settings.bots.soulRead": "Đọc"
+    }
   },
   "Remote": {
-    "ban": [
-      "Remote",
-      "Từ xa"
-    ],
-    "ly_do": "Khóa dashboard là nhãn tính từ chỉ chạy từ xa, còn defaultRemoteLabel là nhãn tên mặc định nên giữ «Remote»."
+    "ly_do": "Khóa dashboard là nhãn tính từ chỉ chạy từ xa, còn defaultRemoteLabel là nhãn tên mặc định nên giữ «Remote».",
+    "khoa": {
+      "auto.components.automations.AutomationRunsDashboard.remote": "Từ xa",
+      "settings.project.members.defaultRemoteLabel": "Remote"
+    }
   },
   "Remove": {
-    "ban": [
-      "Gỡ",
-      "Xóa"
-    ],
-    "ly_do": "Gỡ kết nối/plugin/dự án không mất dữ liệu gốc, còn dữ liệu quản lý, lịch sử duyệt và runtime bị xóa thật."
+    "ly_do": "Gỡ kết nối/plugin/dự án không mất dữ liệu gốc, còn dữ liệu quản lý, lịch sử duyệt và runtime bị xóa thật.",
+    "khoa": {
+      "accounts.antigravity.apiKeyRemove": "Gỡ",
+      "accounts.antigravity.remove": "Gỡ",
+      "auto.components.right.sidebar.PortsPanel.e740075063": "Gỡ",
+      "auto.components.settings.CliSection.9a5f8a4568": "Gỡ",
+      "auto.components.settings.PluginDevelopmentSection.remove": "Gỡ",
+      "auto.components.settings.SshTargetDestructiveActions.remove": "Gỡ",
+      "auto.components.settings.WslCliRegistration.f951f85196": "Gỡ",
+      "auto.components.skills.managedInstall.remove": "Gỡ",
+      "bots.composio.remove": "Gỡ",
+      "bots.discord.connection.removeConfirm": "Gỡ",
+      "bots.github.connection.removeConfirm": "Gỡ",
+      "bots.lark.connection.removeConfirm": "Gỡ",
+      "bots.slack.connection.removeConfirm": "Gỡ",
+      "bots.telegram.card.removeConfirm": "Gỡ",
+      "bots.toolApp.remove": "Gỡ",
+      "browser.history.removeShort": "Xóa",
+      "components.native-chat.notes.remove": "Gỡ",
+      "components.native-chat.toolAdded.remove": "Gỡ",
+      "components.notes.sendButton.removeSentNotes": "Gỡ",
+      "settings.agents.removeEnvironment": "Gỡ",
+      "settings.bots.skills.remove": "Gỡ",
+      "settings.bots.tools.details.remove": "Gỡ",
+      "settings.bots.tools.remove": "Gỡ",
+      "settings.browser.passwords.removeNever": "Gỡ",
+      "settings.mcpServers.remove.confirm": "Gỡ"
+    }
   },
   "Remove {{value0}}": {
-    "ban": [
-      "Gỡ {{value0}}",
-      "Xóa {{value0}}"
-    ],
-    "ly_do": "Đối tượng theo khóa gồm mục liên kết bị gỡ, lệnh/mục bị xóa và quyền bị thu hồi."
+    "ly_do": "Đối tượng theo khóa gồm mục liên kết bị gỡ, lệnh/mục bị xóa và quyền bị thu hồi.",
+    "khoa": {
+      "auto.components.settings.ExperimentalPane.nativeChat.shellEnvNameRemove": "Gỡ {{value0}}",
+      "auto.components.settings.QuickCommandsPane.8764c6e9e4": "Xóa {{value0}}",
+      "auto.components.settings.WorktreeSymlinksSection.1c1e35b219": "Gỡ {{value0}}",
+      "auto.components.sidebar.WorkspaceKanbanSettingsMenu.054cb50df7": "Xóa {{value0}}",
+      "auto.components.sidebar.WorktreeVisibilitySourceList.remove": "Gỡ {{value0}}",
+      "auto.components.status.bar.PetStatusSegment.3668339495": "Xóa {{value0}}",
+      "auto.components.tab.bar.TabBarQuickCommandsButton.196593b6a9": "Xóa {{value0}}"
+    }
   },
   "Removed": {
-    "ban": [
-      "Đã gỡ",
-      "Đã xóa"
-    ],
-    "ly_do": "Workspace và mục bộ nhớ bị loại bỏ hẳn nên là đã xóa, còn công cụ chỉ bị gỡ khỏi danh sách."
+    "ly_do": "Workspace và mục bộ nhớ bị loại bỏ hẳn nên là đã xóa, còn công cụ chỉ bị gỡ khỏi danh sách.",
+    "khoa": {
+      "auto.components.automations.runWorkspaceDisplay.removed": "Đã xóa",
+      "components.native-chat.memoryUpdated.removed": "Đã xóa",
+      "components.native-chat.toolAdded.removed": "Đã gỡ"
+    }
   },
   "Resolved": {
-    "ban": [
-      "Đã giải quyết",
-      "Đã xử lý"
-    ],
-    "ly_do": "Khóa xung đột và check chỉ việc đã giải quyết, còn biên nhận trong chat chỉ yêu cầu đã được xử lý."
+    "ly_do": "Khóa xung đột và check chỉ việc đã giải quyết, còn biên nhận trong chat chỉ yêu cầu đã được xử lý.",
+    "khoa": {
+      "auto.components.editor.ConflictReviewFileTree.8528a5eaf5": "Đã giải quyết",
+      "auto.components.right.sidebar.checks.panel.content.8987d5a3dd": "Đã giải quyết",
+      "components.native-chat.receipt.resolved": "Đã xử lý"
+    }
   },
   "Restore": {
-    "ban": [
-      "Khôi phục",
-      "Khôi phục kích thước"
-    ],
-    "ly_do": "nút thu cửa sổ terminal về đúng cỡ: \"Khôi phục kích thước\""
+    "ly_do": "nút thu cửa sổ terminal về đúng cỡ: \"Khôi phục kích thước\"",
+    "khoa": {
+      "auto.App.66f0a552e5": "Khôi phục kích thước",
+      "auto.components.diff.comments.restoreDraft": "Khôi phục",
+      "auto.components.floating.terminal.FloatingTerminalWindowControls.b5686fee1e": "Khôi phục",
+      "auto.components.settings.SshRestoreRemovedHosts.confirm": "Khôi phục",
+      "auto.components.terminal.pane.MobileDriverOverlay.1e5c8b7d43": "Khôi phục"
+    }
   },
   "Retry all": {
-    "ban": [
-      "Thử lại hết",
-      "Thử lại tất cả"
-    ],
-    "ly_do": "Khóa retryAllNarrow là biến thể cho giao diện hẹp nên cố ý ngắn hơn bản thường."
+    "ly_do": "Khóa retryAllNarrow là biến thể cho giao diện hẹp nên cố ý ngắn hơn bản thường.",
+    "khoa": {
+      "settings.about.servers.retryAll": "Thử lại tất cả",
+      "settings.about.servers.retryAllNarrow": "Thử lại hết"
+    }
   },
   "Review": {
-    "ban": [
-      "Review",
-      "Xem xét"
-    ],
-    "ly_do": "Khóa nút/menu là hành động Xem xét, còn nhãn trạng thái PR và workspace giữ thuật ngữ Review."
+    "ly_do": "Khóa nút/menu là hành động Xem xét, còn nhãn trạng thái PR và workspace giữ thuật ngữ Review.",
+    "khoa": {
+      "accounts.claude.switchSessions.review": "Xem xét",
+      "auto.components.PullRequestPage.review": "Review",
+      "auto.components.settings.SourceControlActionRepoOverrideNote.review": "Xem xét",
+      "auto.components.sidebar.preserved.branch.batch.toast.review": "Xem xét",
+      "auto.components.sidebar.workspace.status.409528031f": "Review",
+      "auto.components.status.bar.WorkspaceSpaceCompactPanel.6a5dc3c61a": "Review",
+      "auto.components.status.bar.WorkspaceSpaceManagerPanel.fb2069acb7": "Review",
+      "auto.components.workspace.cleanup.WorkspaceCleanupDialog.4a35c08764": "Xem xét",
+      "bots.accessRequest.review": "Xem xét",
+      "bots.hover.review": "Xem xét",
+      "components.native-chat.automationRun.what.github.review": "Review",
+      "settings.bots.tidyUp.review": "Xem xét"
+    }
   },
   "Review requested": {
-    "ban": [
-      "Yêu cầu review",
-      "Được yêu cầu review"
-    ],
-    "ly_do": "Khóa PRFilterSections là mục lọc theo trạng thái được yêu cầu review, còn khóa automationRun là tên sự kiện đã xảy ra."
+    "ly_do": "Khóa PRFilterSections là mục lọc theo trạng thái được yêu cầu review, còn khóa automationRun là tên sự kiện đã xảy ra.",
+    "khoa": {
+      "auto.components.github.PRFilterSections.94b42b0edf": "Được yêu cầu review",
+      "components.native-chat.automationRun.what.github.review_requested": "Yêu cầu review"
+    }
   },
   "Run": {
-    "ban": [
-      "Chạy",
-      "Lần chạy"
-    ],
-    "ly_do": "Khóa AutomationRunHistory là danh từ chỉ một lần chạy, các khóa còn lại là lệnh chạy."
+    "ly_do": "Khóa AutomationRunHistory là danh từ chỉ một lần chạy, các khóa còn lại là lệnh chạy.",
+    "khoa": {
+      "auto.components.automations.AutomationRunHistory.8faaa00726": "Lần chạy",
+      "auto.components.tab.bar.TabBarQuickCommandsButton.7b1c9d6ae1": "Chạy"
+    }
   },
   "Scheduled": {
-    "ban": [
-      "Theo lịch",
-      "Đã lên lịch"
-    ],
-    "ly_do": "Khóa triggerScheduled chỉ loại kích hoạt theo lịch, hai khóa còn lại chỉ trạng thái đã lên lịch của lượt chạy."
+    "ly_do": "Khóa triggerScheduled chỉ loại kích hoạt theo lịch, hai khóa còn lại chỉ trạng thái đã lên lịch của lượt chạy.",
+    "khoa": {
+      "auto.components.automations.runIdentity.triggerScheduled": "Theo lịch",
+      "components.native-chat.automationRun.scheduled": "Đã lên lịch",
+      "components.native-chat.tool.row.scheduled": "Đã lên lịch"
+    }
   },
   "Shared": {
-    "ban": [
-      "Dùng chung",
-      "Được chia sẻ"
-    ],
-    "ly_do": "Khóa Linear chỉ trạng thái được chia sẻ, còn khóa profileScope là tùy chọn hồ sơ dùng chung."
+    "ly_do": "Khóa Linear chỉ trạng thái được chia sẻ, còn khóa profileScope là tùy chọn hồ sơ dùng chung.",
+    "khoa": {
+      "auto.components.linear.project.view.surfaces.27d91cb1a6": "Được chia sẻ",
+      "settings.browser.profileScope.optionShared": "Dùng chung"
+    }
   },
   "Source": {
-    "ban": [
-      "Mã nguồn",
-      "Nguồn"
-    ],
-    "ly_do": "Khóa EditorViewToggle và source control chỉ mã nguồn, các khóa còn lại chỉ nguồn gốc/dữ liệu nên giữ khác nhau."
+    "ly_do": "Khóa EditorViewToggle và source control chỉ mã nguồn, các khóa còn lại chỉ nguồn gốc/dữ liệu nên giữ khác nhau.",
+    "khoa": {
+      "auto.components.automations.AutomationDetail.29baf8f4c2": "Nguồn",
+      "auto.components.editor.EditorViewToggle.4d6ccb7ba6": "Mã nguồn",
+      "auto.components.right.sidebar.source.control.branch.line.total.chip.c8d5b21e07": "Mã nguồn",
+      "settings.project.secrets.sourceShort": "Nguồn"
+    }
   },
   "Split": {
-    "ban": [
-      "Chia ô",
-      "Song song"
-    ],
-    "ly_do": "Khóa diffSplit chỉ cách xem diff song song, còn khóa BrowserLinkPlacement chỉ mở liên kết trong ô chia."
+    "ly_do": "Khóa diffSplit chỉ cách xem diff song song, còn khóa BrowserLinkPlacement chỉ mở liên kết trong ô chia.",
+    "khoa": {
+      "auto.components.PullRequestPage.diffSplit": "Song song",
+      "auto.components.settings.BrowserLinkPlacementSetting.split": "Chia ô"
+    }
   },
   "Start": {
-    "ban": [
-      "Bắt đầu",
-      "Khởi động"
-    ],
-    "ly_do": "Khóa hostOutage.start là khởi động lại host, các khóa còn lại là bắt đầu công việc."
+    "ly_do": "Khóa hostOutage.start là khởi động lại host, các khóa còn lại là bắt đầu công việc.",
+    "khoa": {
+      "auto.components.TaskPage.7d08e8be0f": "Bắt đầu",
+      "auto.components.linear.project.view.surfaces.3fb6473111": "Bắt đầu",
+      "bots.upNext.start": "Bắt đầu",
+      "components.native-chat.hostOutage.start": "Khởi động"
+    }
   },
   "Started": {
-    "ban": [
-      "Bắt đầu",
-      "Đã bắt đầu",
-      "Đã khởi động"
-    ],
-    "ly_do": "cột/nhãn thời điểm \"Bắt đầu\" khác trạng thái \"Đã khởi động\", \"Đã bắt đầu\""
+    "ly_do": "cột/nhãn thời điểm \"Bắt đầu\" khác trạng thái \"Đã khởi động\", \"Đã bắt đầu\"",
+    "khoa": {
+      "auto.components.GitHubItemDialog.4812814bc8": "Bắt đầu",
+      "auto.components.PullRequestPage.76551b1161": "Bắt đầu",
+      "auto.components.editor.CheckRunDetailsPanel.fd46a70f1a": "Bắt đầu",
+      "auto.components.right.sidebar.checks.panel.content.fd46a70f1a": "Bắt đầu",
+      "bots.webhooks.calls.started": "Đã bắt đầu",
+      "components.native-chat.agentMessage.kind.started": "Đã khởi động",
+      "components.native-chat.agentMessage.row.started": "Đã khởi động"
+    }
   },
   "Steer": {
-    "ban": [
-      "Chen ngay",
-      "Gửi ngay"
-    ],
-    "ly_do": "Khóa composer chỉ chen vào lượt đang chạy, còn khóa queuedMessages là gửi ngay tin đang chờ."
+    "ly_do": "Khóa composer chỉ chen vào lượt đang chạy, còn khóa queuedMessages là gửi ngay tin đang chờ.",
+    "khoa": {
+      "components.native-chat.composer.previewSteer": "Chen ngay",
+      "components.native-chat.queuedMessages.steer": "Gửi ngay"
+    }
   },
   "Target": {
-    "ban": [
-      "Mục tiêu",
-      "Ngày mục tiêu"
-    ],
-    "ly_do": "Khóa TaskPage là trường ngày mục tiêu, còn khóa Linear là mục tiêu dự án nói chung."
+    "ly_do": "Khóa TaskPage là trường ngày mục tiêu, còn khóa Linear là mục tiêu dự án nói chung.",
+    "khoa": {
+      "auto.components.TaskPage.7da41c9225": "Ngày mục tiêu",
+      "auto.components.linear.project.view.surfaces.25a2196732": "Mục tiêu"
+    }
   },
   "Test": {
-    "ban": [
-      "Kiểm tra",
-      "Thử"
-    ],
-    "ly_do": "Khóa SSH và tích hợp chỉ việc kiểm tra kết nối, còn khóa micTest chỉ việc thử micrô."
+    "ly_do": "Khóa SSH và tích hợp chỉ việc kiểm tra kết nối, còn khóa micTest chỉ việc thử micrô.",
+    "khoa": {
+      "auto.components.settings.SshPaneToolbar.testSelected": "Kiểm tra",
+      "auto.components.settings.task.tracker.integration.cards.c24e56c532": "Kiểm tra",
+      "components.settings.voice.micTest.test": "Thử"
+    }
   },
   "Thinking": {
-    "ban": [
-      "Suy luận",
-      "Đang suy nghĩ"
-    ],
-    "ly_do": "Khóa composer là nhãn chế độ suy luận, còn khóa status là trạng thái đang suy nghĩ."
+    "ly_do": "Khóa composer là nhãn chế độ suy luận, còn khóa status là trạng thái đang suy nghĩ.",
+    "khoa": {
+      "components.native-chat.composer.thinking": "Suy luận",
+      "components.native-chat.status.thinking": "Đang suy nghĩ"
+    }
   },
   "Time": {
-    "ban": [
-      "Giờ",
-      "Thời gian"
-    ],
-    "ly_do": "Khóa AutomationSchedulePicker chọn thời gian chạy, còn khóa snooze chọn giờ hoãn."
+    "ly_do": "Khóa AutomationSchedulePicker chọn thời gian chạy, còn khóa snooze chọn giờ hoãn.",
+    "khoa": {
+      "auto.components.automations.AutomationSchedulePicker.d90981f766": "Thời gian",
+      "bots.items.snooze.time": "Giờ"
+    }
   },
   "Type": {
-    "ban": [
-      "Gõ",
-      "Loại"
-    ],
-    "ly_do": "Hai khóa là tiêu đề cột loại, còn khóa hình minh họa trình soạn thảo chỉ hành động gõ phím."
+    "ly_do": "Hai khóa là tiêu đề cột loại, còn khóa hình minh họa trình soạn thảo chỉ hành động gõ phím.",
+    "khoa": {
+      "auto.components.artifacts.ArtifactListTableHeader.type": "Loại",
+      "auto.components.feature.wall.EditorAnimatedVisual.3fe42a1da0": "Gõ",
+      "projectViews.columns.type": "Loại"
+    }
   },
   "Unassigned": {
-    "ban": [
-      "Chưa giao",
-      "Chưa gán"
-    ],
-    "ly_do": "Khóa Jira/TaskPage chỉ việc chưa giao cho người, còn cổng/phím tắt/pty là chưa gán nên giữ hai cách nói."
+    "ly_do": "Khóa Jira/TaskPage chỉ việc chưa giao cho người, còn cổng/phím tắt/pty là chưa gán nên giữ hai cách nói.",
+    "khoa": {
+      "auto.components.JiraIssueWorkspace.0b6b5646ed": "Chưa giao",
+      "auto.components.TaskPage.42a9160321": "Chưa giao",
+      "auto.components.TaskPage.groupUnassigned": "Chưa giao",
+      "auto.components.right.sidebar.PortsPanel.unassigned": "Chưa gán",
+      "auto.components.settings.ShortcutFilterRail.filterUnassigned": "Chưa gán",
+      "common.unassigned": "Chưa gán",
+      "resourceManager.pty.unassigned": "Chưa gán"
+    }
   },
   "Untitled": {
-    "ban": [
-      "Chưa đặt tên",
-      "Không có tiêu đề"
-    ],
-    "ly_do": "Khóa QuickCommandsPane chỉ lệnh nhanh chưa đặt tên, các khóa còn lại chỉ mục không có tiêu đề."
+    "ly_do": "Khóa QuickCommandsPane chỉ lệnh nhanh chưa đặt tên, các khóa còn lại chỉ mục không có tiêu đề.",
+    "khoa": {
+      "auto.components.browser.pane.GrabConfirmationSheet.405bb315da": "Không có tiêu đề",
+      "auto.components.github.project.slug.dialog.SlugDialogBody.7c302f8174": "Không có tiêu đề",
+      "auto.components.settings.QuickCommandsPane.2bb9e38e93": "Chưa đặt tên",
+      "auto.components.settings.QuickCommandsPane.untitled": "Chưa đặt tên"
+    }
   },
   "Update all": {
-    "ban": [
-      "Cập nhật hết",
-      "Cập nhật tất cả"
-    ],
-    "ly_do": "Khóa updateAllNarrow là biến thể cho bề ngang hẹp nên cần bản ngắn hơn."
+    "ly_do": "Khóa updateAllNarrow là biến thể cho bề ngang hẹp nên cần bản ngắn hơn.",
+    "khoa": {
+      "auto.components.settings.serverList.updateAll": "Cập nhật tất cả",
+      "settings.about.servers.updateAll": "Cập nhật tất cả",
+      "settings.about.servers.updateAllNarrow": "Cập nhật hết"
+    }
   },
   "Updated": {
-    "ban": [
-      "Cập nhật",
-      "Cập nhật lúc",
-      "Đã cập nhật"
-    ],
-    "ly_do": "Tiêu đề cột, nhãn trạng thái hoàn tất và nhãn kèm mốc thời gian là ba vai trò khác nhau."
+    "ly_do": "Tiêu đề cột, nhãn trạng thái hoàn tất và nhãn kèm mốc thời gian là ba vai trò khác nhau.",
+    "khoa": {
+      "auto.components.TaskPage.f362667d55": "Cập nhật",
+      "auto.components.artifacts.ArtifactListTableHeader.updated": "Cập nhật",
+      "auto.components.feature.wall.agents.orchestration.StatusesPage.139e3d7458": "Đã cập nhật",
+      "auto.components.settings.PluginDetailInfo.updated": "Cập nhật",
+      "auto.components.settings.RemoteServerUpdateStatus.updated": "Đã cập nhật",
+      "auto.components.skills.SkillBundleInstallOutcome.01c5a12e02": "Đã cập nhật",
+      "auto.components.skills.SkillDetailDialog.updated": "Cập nhật",
+      "auto.components.skills.skillPlanOpCopy.updated": "Đã cập nhật",
+      "auto.components.status.bar.WorkspaceSpaceCompactPanel.a471aa9c24": "Cập nhật lúc",
+      "auto.components.status.bar.WorkspaceSpaceManagerPanel.52b629eb84": "Cập nhật"
+    }
   },
   "View": {
-    "ban": [
-      "Chế độ xem",
-      "Hiển thị",
-      "Xem"
-    ],
-    "ly_do": "Nút và menu ngữ cảnh là Xem, tiêu đề mục là Hiển thị, còn mục trong menu mức dùng là Chế độ xem."
+    "ly_do": "Nút và menu ngữ cảnh là Xem, tiêu đề mục là Hiển thị, còn mục trong menu mức dùng là Chế độ xem.",
+    "khoa": {
+      "auto.components.TaskPage.9c57663908": "Xem",
+      "auto.components.activity.ActivityPrototypePage.viewSection": "Hiển thị",
+      "auto.components.right.sidebar.SourceControlEntryContextMenu.a1f2c8d901": "Xem",
+      "auto.components.right.sidebar.checks.panel.content.5e6e5a13fa": "Hiển thị",
+      "auto.components.status.bar.UsageOptionsMenu.view": "Chế độ xem",
+      "menu.view": "Xem"
+    }
   },
   "Visibility": {
-    "ban": [
-      "Phạm vi hiển thị",
-      "Theo dõi"
-    ],
-    "ly_do": "\"Visibility\" là phạm vi hiển thị hoặc trạng thái theo dõi tùy màn hình"
+    "ly_do": "\"Visibility\" là phạm vi hiển thị hoặc trạng thái theo dõi tùy màn hình",
+    "khoa": {
+      "auto.components.TaskPage.a04fe7ba73": "Phạm vi hiển thị",
+      "featureWall.steps.statuses.name": "Theo dõi"
+    }
   },
   "Zoom": {
-    "ban": [
-      "Phóng to",
-      "Thu phóng"
-    ],
-    "ly_do": "\"Zoom\" ở bản đồ dung lượng là phóng to, ở menu là thu phóng"
+    "ly_do": "\"Zoom\" ở bản đồ dung lượng là phóng to, ở menu là thu phóng",
+    "khoa": {
+      "auto.components.browser.pane.BrowserToolbarMenu.zoom": "Thu phóng",
+      "auto.components.status.bar.WorkspaceSpaceManagerPanel.d3f9c69ddc": "Phóng to",
+      "menu.zoom": "Thu phóng"
+    }
   },
   "active": {
-    "ban": [
-      "đang dùng",
-      "đang hoạt động"
-    ],
-    "ly_do": "Khóa tìm kiếm trong cài đặt tài khoản chỉ tài khoản đang dùng, còn khóa terminal và đích agent chỉ trạng thái đang hoạt động."
+    "ly_do": "Khóa tìm kiếm trong cài đặt tài khoản chỉ tài khoản đang dùng, còn khóa terminal và đích agent chỉ trạng thái đang hoạt động.",
+    "khoa": {
+      "auto.components.settings.accounts.search.8b06729e0f": "đang dùng",
+      "auto.components.settings.terminal.search.f036794286": "đang hoạt động",
+      "components.agentNotes.targetActive": "đang hoạt động"
+    }
   },
   "ai credits": {
-    "ban": [
-      "credit ai",
-      "tín dụng ai"
-    ],
-    "ly_do": "từ khóa tìm kiếm credit được có \"tín dụng\" (bảng thuật ngữ §4b)"
+    "ly_do": "từ khóa tìm kiếm credit được có \"tín dụng\" (bảng thuật ngữ §4b)",
+    "khoa": {
+      "auto.components.settings.accounts.search.copilot.kw.credits": "tín dụng ai",
+      "auto.components.settings.appearance.search.copilot.kw.aic": "credit ai"
+    }
   },
   "background": {
-    "ban": [
-      "chạy nền (background)",
-      "nền (background)"
-    ],
-    "ly_do": "Khóa appearance/terminal chỉ nền giao diện, còn tray và nén ngữ cảnh chỉ tiến trình chạy nền nên giữ khác nhau; khóa tìm kiếm giữ dạng «tiếng Việt (tiếng Anh)» theo bảng thuật ngữ của gói."
+    "ly_do": "Khóa appearance/terminal chỉ nền giao diện, còn tray và nén ngữ cảnh chỉ tiến trình chạy nền nên giữ khác nhau; khóa tìm kiếm giữ dạng «tiếng Việt (tiếng Anh)» theo bảng thuật ngữ của gói.",
+    "khoa": {
+      "auto.components.settings.appearance.search.leftSidebarAppearance.background": "nền (background)",
+      "auto.components.settings.appearance.search.tray.background": "chạy nền (background)",
+      "auto.components.settings.browser.search.linkRoutingBackground.background": "nền (background)",
+      "auto.components.settings.mobile.pane.search.9e16be01d6": "nền (background)",
+      "auto.components.settings.terminal.search.f6dd9ff606": "nền (background)",
+      "components.settings.nativeChat.backgroundCompactionSearchBackground": "chạy nền (background)"
+    }
   },
   "compact": {
-    "ban": [
-      "gọn (compact)",
-      "nén (compact)"
-    ],
-    "ly_do": "Khóa bố cục thẻ chỉ độ gọn, còn hai khóa compaction chỉ việc nén ngữ cảnh; khóa tìm kiếm giữ dạng «tiếng Việt (tiếng Anh)» theo bảng thuật ngữ của gói."
+    "ly_do": "Khóa bố cục thẻ chỉ độ gọn, còn hai khóa compaction chỉ việc nén ngữ cảnh; khóa tìm kiếm giữ dạng «tiếng Việt (tiếng Anh)» theo bảng thuật ngữ của gói.",
+    "khoa": {
+      "auto.components.settings.appearance.search.workspaceCardLayout.compact": "gọn (compact)",
+      "components.settings.nativeChat.backgroundCompactionSearchCompact": "nén (compact)",
+      "components.settings.nativeChat.idleCompactionSearchCompact": "nén (compact)"
+    }
   },
   "conflicts": {
-    "ban": [
-      "có xung đột",
-      "xung đột"
-    ],
-    "ly_do": "Một khóa là nhãn trạng thái trên bản đồ PR, khóa kia là từ khóa tìm kiếm danh từ."
+    "ly_do": "Một khóa là nhãn trạng thái trên bản đồ PR, khóa kia là từ khóa tìm kiếm danh từ.",
+    "khoa": {
+      "auto.components.right.sidebar.GitHubPRStackMap.bea9ade223": "có xung đột",
+      "auto.components.settings.commit.message.ai.search.d22a6459e4": "xung đột"
+    }
   },
   "cursor": {
-    "ban": [
-      "con trỏ",
-      "cursor"
-    ],
-    "ly_do": "Khóa tài khoản/menu mở ứng dụng chỉ sản phẩm Cursor, còn tìm kiếm terminal chỉ con trỏ nên giữ khác nhau."
+    "ly_do": "Khóa tài khoản/menu mở ứng dụng chỉ sản phẩm Cursor, còn tìm kiếm terminal chỉ con trỏ nên giữ khác nhau.",
+    "khoa": {
+      "auto.components.settings.OpenInMenuSetting.810ef39b56": "cursor",
+      "auto.components.settings.accounts.search.cursor.kw.cursor": "cursor",
+      "auto.components.settings.appearance.search.cursor.kw.cursor": "cursor",
+      "auto.components.settings.general.search.0cb3d94f00": "cursor",
+      "auto.components.settings.terminal.search.6eaf7ee0e4": "con trỏ"
+    }
   },
   "default": {
-    "ban": [
-      "default",
-      "mặc định"
-    ],
-    "ly_do": "Khóa awsProfilePlaceholder là tên profile AWS mẫu giữ nguyên «default», các khóa tìm kiếm còn lại dịch là mặc định."
+    "ly_do": "Khóa awsProfilePlaceholder là tên profile AWS mẫu giữ nguyên «default», các khóa tìm kiếm còn lại dịch là mặc định.",
+    "khoa": {
+      "auto.components.settings.TerminalPane.ddc72a4860": "mặc định",
+      "auto.components.settings.agents.search.d8f3a8b8a0": "mặc định",
+      "auto.components.settings.browser.search.5448f4097b": "mặc định",
+      "settings.project.connectors.awsProfilePlaceholder": "default"
+    }
   },
   "deploy": {
-    "ban": [
-      "deploy",
-      "triển khai"
-    ],
-    "ly_do": "Hai khóa placeholder là tên người dùng SSH mẫu phải giữ nguyên, còn khóa bots là trạng thái chờ triển khai."
+    "ly_do": "Hai khóa placeholder là tên người dùng SSH mẫu phải giữ nguyên, còn khóa bots là trạng thái chờ triển khai.",
+    "khoa": {
+      "auto.components.settings.SshTargetForm.47e082bc17": "deploy",
+      "auto.components.sidebar.AddRemoteHostDialog.usernamePlaceholder": "deploy",
+      "bots.items.row.waitingOn.deploy": "triển khai"
+    }
   },
   "global": {
-    "ban": [
-      "global",
-      "toàn cục"
-    ],
-    "ly_do": "Khóa vị trí Antigravity là giá trị global giữ nguyên, còn hai khóa tìm kiếm dịch là toàn cục."
+    "ly_do": "Khóa vị trí Antigravity là giá trị global giữ nguyên, còn hai khóa tìm kiếm dịch là toàn cục.",
+    "khoa": {
+      "accounts.antigravity.locationGlobal": "global",
+      "auto.components.settings.floating.workspace.search.2b5efa55c9": "toàn cục",
+      "auto.components.settings.quick.commands.search.8bf43c2dad": "toàn cục"
+    }
   },
   "idle": {
-    "ban": [
-      "không hoạt động",
-      "rảnh",
-      "đang rảnh"
-    ],
-    "ly_do": "từ khóa tìm kiếm: \"không hoạt động\" (workspace) và \"rảnh\" (agent) là hai khái niệm"
+    "ly_do": "từ khóa tìm kiếm: \"không hoạt động\" (workspace) và \"rảnh\" (agent) là hai khái niệm",
+    "khoa": {
+      "auto.components.settings.notifications.search.dd9d3e5f0f": "rảnh",
+      "components.native-chat.subagents.state.idle": "đang rảnh",
+      "components.settings.nativeChat.idleStopSearchIdle": "không hoạt động",
+      "settings.browser.memorySaver.searchKeywords.idle": "không hoạt động",
+      "sidebar.agentSummary.state.idle": "rảnh"
+    }
   },
   "input": {
-    "ban": [
-      "nhập liệu",
-      "đầu vào"
-    ],
-    "ly_do": "Khóa cài đặt nhập/terminal chỉ thao tác nhập liệu, còn mic và thống kê token chỉ đầu vào nên giữ khác nhau."
+    "ly_do": "Khóa cài đặt nhập/terminal chỉ thao tác nhập liệu, còn mic và thống kê token chỉ đầu vào nên giữ khác nhau.",
+    "khoa": {
+      "auto.components.settings.input.search.b51d47ceb7": "nhập liệu",
+      "auto.components.settings.notifications.search.009548060d": "nhập liệu",
+      "auto.components.settings.voice.pane.search.micInput": "đầu vào",
+      "auto.components.stats.share.card.utils.5d66fdd7c2": "đầu vào",
+      "components.settings.terminal.search.input": "nhập liệu"
+    }
   },
   "interface": {
-    "ban": [
-      "giao diện",
-      "giao diện mạng"
-    ],
-    "ly_do": "từ khóa \"interface\": giao diện mạng khác giao diện"
+    "ly_do": "từ khóa \"interface\": giao diện mạng khác giao diện",
+    "khoa": {
+      "auto.components.settings.appearance.search.5095258df2": "giao diện",
+      "auto.components.settings.mobile.pane.search.a023683767": "giao diện mạng"
+    }
   },
   "leading": {
-    "ban": [
-      "giãn dòng",
-      "đầu dòng"
-    ],
-    "ly_do": "Leading ở clipboard là đầu dòng, còn trong line height là giãn dòng."
+    "ly_do": "Leading ở clipboard là đầu dòng, còn trong line height là giãn dòng.",
+    "khoa": {
+      "components.settings.terminal.clipboard.search.leading": "đầu dòng",
+      "settings.appearance.chat.lineHeightKeywordLeading": "giãn dòng"
+    }
   },
   "now": {
-    "ban": [
-      "bây giờ",
-      "hiện tại",
-      "vừa xong"
-    ],
-    "ly_do": "Khóa thời gian tương đối, mốc bây giờ trên thanh mức dùng và trạng thái chủ đề hiện tại khác vai trò."
+    "ly_do": "Khóa thời gian tương đối, mốc bây giờ trên thanh mức dùng và trạng thái chủ đề hiện tại khác vai trò.",
+    "khoa": {
+      "auto.components.automations.automationPageParts.now": "vừa xong",
+      "auto.components.mobile.slides.HomeSlide.005afbad3d": "vừa xong",
+      "auto.components.status.bar.InlineUsageBars.now": "bây giờ",
+      "components.onboarding.theme.looks.activeNow": "hiện tại",
+      "featureTips.botsTeammate.now": "vừa xong"
+    }
   },
   "open": {
-    "ban": [
-      "mở",
-      "đang mở"
-    ],
-    "ly_do": "Khóa hình minh họa PR và sơ đồ PR chỉ trạng thái, còn khóa search chỉ là từ khóa tìm kiếm."
+    "ly_do": "Khóa hình minh họa PR và sơ đồ PR chỉ trạng thái, còn khóa search chỉ là từ khóa tìm kiếm.",
+    "khoa": {
+      "auto.components.feature.wall.ReviewPRViewAnimatedVisual.fb1a856b6d": "đang mở",
+      "auto.components.right.sidebar.GitHubPRStackMap.e6cb964305": "đang mở",
+      "auto.components.settings.commit.message.ai.search.181cdb0637": "mở"
+    }
   },
   "remote": {
-    "ban": [
-      "remote",
-      "từ xa"
-    ],
-    "ly_do": "Khóa branchPicker.remote là remote của Git giữ tiếng Anh, còn các khóa search là từ khóa từ xa."
+    "ly_do": "Khóa branchPicker.remote là remote của Git giữ tiếng Anh, còn các khóa search là từ khóa từ xa.",
+    "khoa": {
+      "auto.components.settings.appearance.search.a278406ed5": "từ xa",
+      "auto.components.settings.browser.search.clientHostedRemote.remote": "từ xa",
+      "auto.components.settings.mobile.pane.search.126afc5dbd": "từ xa",
+      "auto.components.settings.mobile.settings.search.7e801801ac": "từ xa",
+      "auto.components.settings.notifications.search.remote": "từ xa",
+      "auto.components.settings.runtime.environments.search.5cd7dca3b8": "từ xa",
+      "auto.components.settings.ssh.search.d4bcd497c7": "từ xa",
+      "auto.components.settings.terminal.clipboard.search.d106f44fb4": "từ xa",
+      "components.settings.terminal.search.remote": "từ xa",
+      "settings.appearance.reduceVisualEffects.keywords.remote": "từ xa",
+      "sourceControl.branchPicker.remote": "remote"
+    }
   },
   "routing": {
-    "ban": [
-      "điều hướng",
-      "định tuyến"
-    ],
-    "ly_do": "Khóa linkRoutingModifier nói điều hướng liên kết, còn sshWorkspaceRouting nói định tuyến kết nối SSH."
+    "ly_do": "Khóa linkRoutingModifier nói điều hướng liên kết, còn sshWorkspaceRouting nói định tuyến kết nối SSH.",
+    "khoa": {
+      "auto.components.settings.browser.search.linkRoutingModifier.routing": "điều hướng",
+      "auto.components.settings.browser.search.sshWorkspaceRouting.routing": "định tuyến"
+    }
   },
   "source": {
-    "ban": [
-      "mã nguồn",
-      "nguồn"
-    ],
-    "ly_do": "Khóa markdownSourceKw chỉ mã nguồn Markdown, các khóa còn lại là từ khóa nguồn nói chung."
+    "ly_do": "Khóa markdownSourceKw chỉ mã nguồn Markdown, các khóa còn lại là từ khóa nguồn nói chung.",
+    "khoa": {
+      "auto.components.settings.general.search.markdownSourceKw": "mã nguồn",
+      "auto.components.settings.repository.search.f1e1bfa89f": "nguồn",
+      "auto.components.settings.tasks.search.3d81c26d78": "nguồn",
+      "settings.general.search.keywords.source": "nguồn"
+    }
   },
   "spacing": {
-    "ban": [
-      "giãn dòng",
-      "khoảng cách"
-    ],
-    "ly_do": "Khóa editorTypography chỉ giãn dòng, còn khóa terminal là khoảng cách nói chung."
+    "ly_do": "Khóa editorTypography chỉ giãn dòng, còn khóa terminal là khoảng cách nói chung.",
+    "khoa": {
+      "auto.components.settings.editorTypography.spacingKw": "giãn dòng",
+      "auto.components.settings.terminal.search.b2f52cb96c": "khoảng cách"
+    }
   },
   "support": {
-    "ban": [
-      "hỗ trợ",
-      "ủng hộ"
-    ],
-    "ly_do": "từ khóa \"support\": hỗ trợ (trợ giúp) và ủng hộ (dự án)"
+    "ly_do": "từ khóa \"support\": hỗ trợ (trợ giúp) và ủng hộ (dự án)",
+    "khoa": {
+      "auto.components.settings.advanced.search.79e0947e95": "hỗ trợ",
+      "auto.components.settings.general.search.b65665703a": "ủng hộ",
+      "auto.components.settings.privacy.search.1686c07fee": "hỗ trợ"
+    }
   },
   "test": {
-    "ban": [
-      "kiểm tra",
-      "thử"
-    ],
-    "ly_do": "Khóa notifications chỉ gửi thử thông báo, còn khóa ssh chỉ kiểm tra kết nối."
+    "ly_do": "Khóa notifications chỉ gửi thử thông báo, còn khóa ssh chỉ kiểm tra kết nối.",
+    "khoa": {
+      "auto.components.settings.notifications.search.aa288005c3": "thử",
+      "auto.components.settings.ssh.search.8cb870b109": "kiểm tra"
+    }
   },
   "working": {
-    "ban": [
-      "đang chạy",
-      "đang làm việc"
-    ],
-    "ly_do": "Khóa trạng thái agent chỉ đang làm việc, còn backgroundTasks chỉ công việc nền đang chạy nên giữ khác nhau."
+    "ly_do": "Khóa trạng thái agent chỉ đang làm việc, còn backgroundTasks chỉ công việc nền đang chạy nên giữ khác nhau.",
+    "khoa": {
+      "auto.components.settings.agents.search.affbf130f6": "đang làm việc",
+      "components.native-chat.backgroundTasks.stateWorking": "đang chạy",
+      "components.native-chat.subagents.state.working": "đang làm việc",
+      "notifications.agentStatus.working": "đang làm việc",
+      "sidebar.agentSummary.state.working": "đang làm việc"
+    }
   },
   "wrapper": {
-    "ban": [
-      "trình bao bọc (wrapper)",
-      "wrapper"
-    ],
-    "ly_do": "Khóa trong ô terminal giữ thuật ngữ wrapper, còn khóa tìm kiếm dùng nghĩa tiếng Việt trình bao bọc theo chuẩn từ khóa không kèm tiếng Anh trong ngoặc; khóa tìm kiếm giữ dạng «tiếng Việt (tiếng Anh)» theo bảng thuật ngữ của gói."
+    "ly_do": "Khóa trong ô terminal giữ thuật ngữ wrapper, còn khóa tìm kiếm dùng nghĩa tiếng Việt trình bao bọc theo chuẩn từ khóa không kèm tiếng Anh trong ngoặc; khóa tìm kiếm giữ dạng «tiếng Việt (tiếng Anh)» theo bảng thuật ngữ của gói.",
+    "khoa": {
+      "auto.components.settings.TerminalPane.73c211e979": "wrapper",
+      "auto.components.settings.terminal.search.d9e29543a1": "trình bao bọc (wrapper)"
+    }
   },
   "{{count}} added": {
-    "ban": [
-      "Đã thêm {{count}}",
-      "đã thêm {{count}}"
-    ],
-    "ly_do": "Khóa bots là nhãn độc lập viết hoa, còn summary là mảnh trong câu tóm tắt viết thường."
+    "ly_do": "Khóa bots là nhãn độc lập viết hoa, còn summary là mảnh trong câu tóm tắt viết thường.",
+    "khoa": {
+      "bots.apps.addedCount": "Đã thêm {{count}}",
+      "components.native-chat.memoryUpdated.summaryAdded_one": "đã thêm {{count}}",
+      "components.native-chat.memoryUpdated.summaryAdded_other": "đã thêm {{count}}"
+    }
   },
   "{{count}} removed": {
-    "ban": [
-      "Đã gỡ {{count}}",
-      "đã gỡ {{count}}",
-      "đã xóa {{count}}"
-    ],
-    "ly_do": "Khóa summaryRemoved là mảnh tóm tắt cập nhật bộ nhớ viết thường và chỉ mục bộ nhớ bị xóa, khác thông báo gỡ độc lập."
+    "ly_do": "Khóa summaryRemoved là mảnh tóm tắt cập nhật bộ nhớ viết thường và chỉ mục bộ nhớ bị xóa, khác thông báo gỡ độc lập.",
+    "khoa": {
+      "auto.components.settings.sshBulkRemove.removedCount": "Đã gỡ {{count}}",
+      "components.native-chat.memoryUpdated.summaryRemoved_one": "đã xóa {{count}}",
+      "components.native-chat.memoryUpdated.summaryRemoved_other": "đã xóa {{count}}",
+      "components.native-chat.notes.removed": "Đã gỡ {{count}}",
+      "components.native-chat.notes.removed_one": "Đã gỡ {{count}}",
+      "components.native-chat.notes.removed_other": "Đã gỡ {{count}}",
+      "components.settings.workspaceCleanup.activity.removedCount": "Đã gỡ {{count}}"
+    }
   },
   "{{count}} reset available": {
-    "ban": [
-      "Có {{count}} lượt đặt lại",
-      "Có {{count}} lượt đặt lại hạn mức"
-    ],
-    "ly_do": "Thanh trạng thái cần ngắn, còn chú thích rateLimit nêu rõ đối tượng hạn mức."
+    "ly_do": "Thanh trạng thái cần ngắn, còn chú thích rateLimit nêu rõ đối tượng hạn mức.",
+    "khoa": {
+      "auto.components.status.bar.StatusBar.claudeLimitResetsAvailable_one": "Có {{count}} lượt đặt lại",
+      "auto.components.status.bar.StatusBar.rateLimitResetsAvailable_one": "Có {{count}} lượt đặt lại",
+      "auto.components.status.bar.tooltip.rateLimitResetsAvailable_one": "Có {{count}} lượt đặt lại hạn mức"
+    }
   },
   "{{count}} resets available": {
-    "ban": [
-      "Có {{count}} lượt đặt lại",
-      "Có {{count}} lượt đặt lại hạn mức"
-    ],
-    "ly_do": "Thanh trạng thái cần ngắn, còn chú thích rateLimit nêu rõ đối tượng hạn mức."
+    "ly_do": "Thanh trạng thái cần ngắn, còn chú thích rateLimit nêu rõ đối tượng hạn mức.",
+    "khoa": {
+      "auto.components.status.bar.StatusBar.claudeLimitResetsAvailable_other": "Có {{count}} lượt đặt lại",
+      "auto.components.status.bar.StatusBar.rateLimitResetsAvailable_other": "Có {{count}} lượt đặt lại",
+      "auto.components.status.bar.tooltip.rateLimitResetsAvailable_other": "Có {{count}} lượt đặt lại hạn mức"
+    }
   },
   "{{count}} updates": {
-    "ban": [
-      "{{count}} bản cập nhật",
-      "{{count}} cập nhật"
-    ],
-    "ly_do": "Khóa server và attention là bản cập nhật phần mềm, còn botFold là các mục cập nhật trong chat."
+    "ly_do": "Khóa server và attention là bản cập nhật phần mềm, còn botFold là các mục cập nhật trong chat.",
+    "khoa": {
+      "auto.components.settings.serverList.updatesCount_other": "{{count}} bản cập nhật",
+      "components.native-chat.botFold.count": "{{count}} cập nhật",
+      "statusBar.attention.updatesCount_other": "{{count}} bản cập nhật"
+    }
   },
   "{{names}} +{{count}} more": {
-    "ban": [
-      "{{names}} và {{count}} biến khác",
-      "{{names}} và {{count}} hồ sơ khác"
-    ],
-    "ly_do": "đối tượng đếm khác nhau: hồ sơ, biến"
+    "ly_do": "đối tượng đếm khác nhau: hồ sơ, biến",
+    "khoa": {
+      "auto.components.settings.EphemeralVmRecipeRow.envNamesMore": "{{names}} và {{count}} biến khác",
+      "auto.store.slices.repos.presenceProfileOverflow": "{{names}} và {{count}} hồ sơ khác"
+    }
   },
   "{{names}} and {{count}} more": {
-    "ban": [
-      "{{names}} và {{count}} bot khác",
-      "{{names}} và {{count}} mục khác"
-    ],
-    "ly_do": "Khóa batchMenu xác định đối tượng là bot, hai khóa còn lại chỉ là mục chung."
+    "ly_do": "Khóa batchMenu xác định đối tượng là bot, hai khóa còn lại chỉ là mục chung.",
+    "khoa": {
+      "automations.botEvents.andMore": "{{names}} và {{count}} mục khác",
+      "bots.batchMenu.andMore": "{{names}} và {{count}} bot khác",
+      "bots.firstScreen.namesMore": "{{names}} và {{count}} mục khác"
+    }
   },
   "{{value0}} active": {
-    "ban": [
-      "{{value0}} đang dùng",
-      "{{value0}} đang áp dụng"
-    ],
-    "ly_do": "Khóa danh bạ tài khoản đếm tài khoản đang dùng còn khóa bảng chọn worktree đếm bộ lọc đang áp dụng."
+    "ly_do": "Khóa danh bạ tài khoản đếm tài khoản đang dùng còn khóa bảng chọn worktree đếm bộ lọc đang áp dụng.",
+    "khoa": {
+      "accounts.directory.multiple": "{{value0}} đang dùng",
+      "worktreeJumpPalette.filter.activeCount": "{{value0}} đang áp dụng"
+    }
   },
   "{{value0}} and {{value1}}": {
-    "ban": [
-      "{{value0}} và {{value1}}",
-      "{{value0}} · {{value1}}"
-    ],
-    "ly_do": "khóa nối mệnh đề phải dùng \"·\" (luật kiểm của gói)"
+    "ly_do": "khóa nối mệnh đề phải dùng \"·\" (luật kiểm của gói)",
+    "khoa": {
+      "auto.components.settings.ProjectWindowsRuntimeSetting.runtimeSessionJoin": "{{value0}} và {{value1}}",
+      "components.native-chat.tool.runPair": "{{value0}} · {{value1}}"
+    }
   },
   "{{value0}} working": {
-    "ban": [
-      "{{value0}} đang chạy",
-      "{{value0}} đang làm"
-    ],
-    "ly_do": "Khóa backgroundTasks đếm công việc nền đang chạy, khóa subagents đếm subagent đang làm việc."
+    "ly_do": "Khóa backgroundTasks đếm công việc nền đang chạy, khóa subagents đếm subagent đang làm việc.",
+    "khoa": {
+      "components.native-chat.backgroundTasks.stateWorkingCount": "{{value0}} đang chạy",
+      "components.native-chat.backgroundTasks.stateWorkingCount_one": "{{value0}} đang chạy",
+      "components.native-chat.backgroundTasks.stateWorkingCount_other": "{{value0}} đang chạy",
+      "components.native-chat.subagents.state.workingCount": "{{value0}} đang làm"
+    }
   }
 }

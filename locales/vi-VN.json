@@ -614,7 +614,7 @@
     },
     "history": {
       "clear": "Xóa lịch sử",
-      "clearAllTime": "Toàn bộ thời gian",
+      "clearAllTime": "Mọi lúc",
       "clearLastHour": "Một giờ qua",
       "clearRange": "Xóa lịch sử trong khoảng",
       "clearToday": "Hôm nay",
@@ -1066,7 +1066,7 @@
       "refreshFailed": "Không thể cập nhật bản xem trước. Đang hiển thị phiên bản trước; mở chế độ xem mã nguồn để xem nội dung hiện tại."
     },
     "fileLoad": {
-      "hostUnresolved": "Máy chủ không tìm thấy workspace của tệp này. Workspace có thể đã bị gỡ, hoặc máy chủ chưa biết đến nó. Thử lại, hoặc đóng tab này trên thanh tab.",
+      "hostUnresolved": "Máy chủ không tìm thấy workspace của tệp này. Workspace có thể đã bị xóa, hoặc máy chủ chưa biết đến nó. Thử lại, hoặc đóng tab này trên thanh tab.",
       "remoteTooLarge": "Tệp này quá lớn để mở từ máy chủ của nó.",
       "hostConnecting": "Đang kết nối tới máy chủ từ xa… sẽ thử lại khi workspace sẵn sàng.",
       "hostUnreachable": "Không thể kết nối tới máy chủ từ xa. Kiểm tra kết nối rồi thử lại."
@@ -3190,14 +3190,14 @@
         "valuePlaceholder": "Giá trị",
         "emptyPlain": "Trống",
         "editValue": "Sửa giá trị",
-        "remove": "Gỡ biến môi trường",
+        "remove": "Xóa biến môi trường",
         "removeShort": "Xóa biến",
         "importEmpty": "Không tìm thấy cặp KEY=VALUE hợp lệ nào trong nội dung .env.",
         "importedOne": "Đã thêm 1 biến",
         "importedMany": "Đã thêm {{count}} biến",
         "invalidNameShort": "Dùng A–Z, 0–9 và _",
         "duplicateName": "{{key}} đã tồn tại",
-        "removedToast": "Đã gỡ {{key}}",
+        "removedToast": "Đã xóa {{key}}",
         "saveError": "Không thể lưu biến môi trường. Thử lại.",
         "title": "Biến môi trường",
         "descriptionShort": "Giá trị không bí mật cho terminal, agent và hook.",
@@ -3739,13 +3739,13 @@
         "workspace": {
           "cleanup": {
             "9d6e531da6": "Workspace không còn tồn tại.",
-            "changedSinceConfirmation": "Workspace đã thay đổi sau khi xác nhận. Làm mới để xem xét lại trước khi gỡ.",
+            "changedSinceConfirmation": "Workspace đã thay đổi sau khi xác nhận. Làm mới để kiểm tra lại trước khi xóa.",
             "hostCollision": "Lỗi: workspace này tồn tại trên nhiều máy chủ ở cùng một đường dẫn",
             "hostUnresolved": "Orca không xác định được máy chủ nào sở hữu workspace này. Làm mới dự án rồi xem xét lại.",
             "gitStatusUnavailable": "Orca không thể kiểm tra trạng thái git của workspace này. Thử lại, hoặc xóa nó từ thanh bên hay danh sách dự án của máy chủ tương ứng.",
             "gitStatusUnavailableOlderPeer": "Orca không thể xác định lỗi trạng thái git này thuộc máy chủ nào. Cập nhật máy kết nối đang dùng phiên bản cũ, hoặc xóa workspace từ thanh bên hay danh sách dự án của máy chủ tương ứng.",
             "forceNeedsApproval": "Xem xét và xác nhận workspace này trước khi buộc xóa.",
-            "agentStartedSinceConfirmation": "Một agent đang chạy trong workspace này. Bấm xóa lại để xem lại việc dừng agent."
+            "agentStartedSinceConfirmation": "Một agent đang chạy trong workspace này. Chọn xóa workspace lần nữa để xem xét việc dừng agent."
           }
         },
         "worktrees": {
@@ -6642,10 +6642,10 @@
           },
           "backgroundRemoval": {
             "error": "Dọn dẹp workspace thất bại",
-            "skippedAncestor": "Đã bỏ qua vì không thể gỡ một workspace lồng bên trong.",
-            "timedOut": "Việc gỡ {{value0}} đang lâu hơn dự kiến. Quá trình này sẽ tiếp tục chạy nền.",
+            "skippedAncestor": "Đã bỏ qua vì không thể xóa một workspace lồng bên trong.",
+            "timedOut": "Xóa {{value0}} lâu hơn dự kiến. Quá trình xóa sẽ tiếp tục chạy nền.",
             "stillRemoving": "Vẫn đang xóa workspace: {{value0}}",
-            "skippedPendingAncestor": "Đã bỏ qua vì một workspace lồng bên trong chưa gỡ xong."
+            "skippedPendingAncestor": "Đã bỏ qua vì một workspace lồng bên trong chưa xóa xong."
           },
           "candidateRow": {
             "unpushedCommits": "Commit chưa push",
@@ -8855,8 +8855,8 @@
         },
         "managedRemoval": {
           "removed": "Đã xóa {{removed}}.",
-          "removedPreserved_one": "Đã gỡ {{removed}} · Giữ lại {{count}} skill đã sửa đổi.",
-          "removedPreserved_other": "Đã gỡ {{removed}} · Giữ lại {{count}} skill đã sửa đổi."
+          "removedPreserved_one": "Đã xóa {{removed}} · Giữ lại {{count}} skill đã sửa đổi.",
+          "removedPreserved_other": "Đã xóa {{removed}} · Giữ lại {{count}} skill đã sửa đổi."
         },
         "skillFreshnessAutoUpdate": {
           "strandedTitle": "Orca không thể sao lưu các chỉnh sửa của bạn vào {{value0}}",
@@ -9611,7 +9611,7 @@
           "sleepWithDescendantsDescription": "Đóng các bảng đang hoạt động trong workspace này và mọi workspace con cháu để giải phóng bộ nhớ và CPU.",
           "sleepThisWorkspace": "Workspace này",
           "sleepDescendantsOption": "Kèm con cháu ({{value0}})",
-          "deleteWithDescendants": "Xóa cả các workspace con…",
+          "deleteWithDescendants": "Xóa workspace này và mọi workspace con cháu…",
           "editDetails": "Sửa chi tiết…",
           "copySubmenu": "Sao chép",
           "copyPathOption": "Đường dẫn",
@@ -10564,7 +10564,7 @@
           "0b4591ff93": "Chọn nơi xem và thêm tài khoản Claude và Codex.",
           "0c67a2a1aa": "WSL không có sẵn trên máy này.",
           "2cd197025c": "Xem và thêm tài khoản trong {{value0}} hoặc WSL.",
-          "fd62f37c24": "Đăng nhập Codex trên {{value0}} đã cũ.",
+          "fd62f37c24": "Thông tin đăng nhập Codex trên {{value0}} đã lỗi thời.",
           "e4a28e8894": "Đăng nhập lại Codex trên {{value0}} trước khi bắt đầu phiên mới.",
           "75ca9b718e": "Codex báo tài khoản đang dùng cần đăng nhập lại. Xác thực lại trước khi bắt đầu phiên Codex mới.",
           "e05d0ff737": "Dùng đăng nhập Claude trên {{value0}}.",
@@ -10975,7 +10975,7 @@
           "4a73f5217a": "Apple Events cho các script điều khiển ứng dụng cục bộ khác.",
           "e119f0d66b": "Tự động hóa",
           "7ca17b62c8": "macOS quy quyền truy cập của agent và terminal cho Orca. Cấp quyền truy cập và khởi động lại Orca để giảm số lần bị hỏi khi đọc dữ liệu của ứng dụng khác.",
-          "c566bca278": "Truy cập toàn bộ ổ đĩa",
+          "c566bca278": "Quyền truy cập toàn bộ ổ đĩa",
           "9f35980756": "Công cụ giả lập phím bấm, điều khiển cửa sổ và tự động hóa giao diện.",
           "5b2f22ca2d": "Trợ năng",
           "0639db5496": "Công cụ chụp màn hình, tự động hóa trực quan và kiểm tra giao diện.",
@@ -11528,7 +11528,7 @@
           "workerAutoReleaseDescription": "Đóng terminal hoặc cuộc trò chuyện của worker 2 phút sau khi xong, trừ khi bạn chọn Giữ mở. Có thêm việc thì bộ đếm giờ được đặt lại.",
           "workerAutoReleaseKeywordClose": "đóng",
           "workerAutoReleaseKeywordRelease": "giải phóng",
-          "coordinatorApprovalsTitle": "Cho phép điều phối viên phê duyệt quyền của worker",
+          "coordinatorApprovalsTitle": "Cho phép điều phối viên phê duyệt yêu cầu cấp quyền của worker",
           "coordinatorApprovalsDescription": "Điều phối viên có thể phê duyệt yêu cầu kèm lý do. Bạn vẫn có thể cho phép hoặc từ chối. Câu trả lời đầu tiên được tính.",
           "coordinatorApprovalsDescriptionOnHost": "Điều phối viên có thể phê duyệt yêu cầu từ worker trên {{host}} kèm lý do. Bạn vẫn có thể cho phép hoặc từ chối. Câu trả lời đầu tiên được tính.",
           "coordinatorApprovalsKeywordApprove": "phê duyệt",
@@ -13205,7 +13205,7 @@
               "4438f81bfa": "tài liệu",
               "c10e36cbd1": "truy cập toàn bộ ổ đĩa",
               "05ab708ee5": "Mở mục quyền riêng tư của macOS để cấp quyền truy cập tệp dự án và worktree nằm trong vùng được bảo vệ.",
-              "bbf543a3a1": "Truy cập toàn bộ ổ đĩa",
+              "bbf543a3a1": "Quyền truy cập toàn bộ ổ đĩa",
               "7f145a3984": "cửa sổ",
               "5610022e1e": "tự động hóa",
               "0a467b750e": "ảnh chụp màn hình",
@@ -19509,7 +19509,7 @@
             "6db9a69f4e": "Khuyên dùng",
             "fa809e8ada": "Đã mở Privacy & Security của macOS",
             "bfa3402305": "Không thể yêu cầu quyền",
-            "c566bca278": "Truy cập toàn bộ ổ đĩa",
+            "c566bca278": "Quyền truy cập toàn bộ ổ đĩa",
             "0d6efe9cf4": "Nên bật trên macOS khi dự án hoặc worktree nằm trong thư mục được bảo vệ.",
             "dac08ec03e": "Đang mở...",
             "6e3d62b816": "Mở Quyền truy cập toàn bộ ổ đĩa"
@@ -21327,7 +21327,7 @@
           "2a20596d6b": "Đã lưu tự động hóa.",
           "244727e655": "Đã cập nhật tự động hóa.",
           "moved": "Đã chuyển tự động hóa sang {host}.",
-          "moveOriginalKept": "Đã tạo trên {host}, nhưng không thể xóa bản gốc. Gỡ bản gốc khỏi máy chủ cũ.",
+          "moveOriginalKept": "Đã tạo trên {host}, nhưng không thể xóa bản gốc. Xóa bản gốc trên máy chủ cũ.",
           "moveOriginalUnverified": "Đã tạo trên {host}, nhưng không thể xác minh việc xóa bản gốc. Kiểm tra máy chủ cũ trước khi thử lại.",
           "32534e7c9c": "Chọn một workspace khả dụng trước khi lưu.",
           "2360ffc956": "Chọn một agent đang bật trước khi lưu.",
@@ -21688,8 +21688,8 @@
         },
         "runWorkspaceDisplay": {
           "notLaunched": "Chưa khởi chạy",
-          "removed": "Đã gỡ",
-          "namedRemoved": "{{name}} đã bị gỡ"
+          "removed": "Đã xóa",
+          "namedRemoved": "{{name}} đã bị xóa"
         },
         "usage": {
           "tokensAndCost_one": "{{tokens}} token · {{cost}}",
@@ -23360,7 +23360,7 @@
         "failed": "Thất bại",
         "empty": "Không có công việc",
         "added": "Đã thêm {{task}}",
-        "removed": "Đã gỡ {{task}}",
+        "removed": "Đã xóa {{task}}",
         "started": "Đã bắt đầu {{task}}",
         "finished": "Đã hoàn thành {{task}}",
         "skippedTask": "Đã bỏ qua {{task}}",
@@ -24275,7 +24275,7 @@
         "editChangedPrompt": "Tin nhắn này đã thay đổi trong lúc bạn sửa. Nội dung bạn sửa sẽ ở ô trò chuyện sau khi bạn trả lời agent.",
         "editChangedNotSaved": "Tin nhắn này đã thay đổi trong lúc bạn sửa. Nội dung bạn sửa chưa được lưu.",
         "editFailed": "Không thể sửa tin nhắn này.",
-        "editGone": "Tin nhắn này đã được gửi hoặc đã bị gỡ. Nội dung bạn sửa đang ở ô trò chuyện.",
+        "editGone": "Tin nhắn này đã được gửi hoặc đã bị xóa. Nội dung bạn sửa đang ở ô trò chuyện.",
         "editGonePrompt": "Tin nhắn này đã được gửi hoặc bị xóa. Nội dung bạn sửa sẽ ở ô trò chuyện sau khi bạn trả lời agent.",
         "imageCount_one": "{{count}} ảnh",
         "imageCount_other": "{{count}} ảnh",
@@ -24988,7 +24988,7 @@
         "summaryChanges_other": "{{count}} thay đổi",
         "summaryAdded_one": "đã thêm {{count}}",
         "summaryAdded_other": "đã thêm {{count}}",
-        "summaryRemoved_one": "đã gỡ {{count}}",
+        "summaryRemoved_one": "đã xóa {{count}}",
         "summaryRemoved_other": "đã xóa {{count}}",
         "summaryNotesChanged_one": "{{count}} ghi chú đã thay đổi",
         "summaryNotesChanged_other": "{{count}} ghi chú đã thay đổi",
@@ -25253,7 +25253,7 @@
         "remoteOwner": "Dừng hoặc xóa mục này từ máy đang chạy nó",
         "alreadyStopped": "Đã dừng rồi",
         "cantStop": "Không thể dừng lúc này",
-        "clearAllLabel_one": "Gỡ worker bị lỗi",
+        "clearAllLabel_one": "Xóa worker bị lỗi",
         "clearAllLabel_other": "Xóa cả {{count}} worker bị lỗi",
         "loadingWorker": "Đang tải worker…",
         "resultUnavailable": "Không có kết quả của worker",
@@ -25319,7 +25319,7 @@
         "commandsRegion": "Lệnh chạy nền",
         "stopSubagentsAndCommands": "Dừng subagent và lệnh",
         "workersKeepRunning": "Worker vẫn tiếp tục chạy",
-        "clearFailedWorkers": "Gỡ worker bị lỗi",
+        "clearFailedWorkers": "Xóa worker bị lỗi",
         "mixedCount": "{{workers}} · {{commands}}",
         "mixedCountSpoken": "{{workers}}, {{commands}}",
         "elsewhereRow_one": "{{chat}}, {{count}} worker đang chạy, mở cuộc trò chuyện",
@@ -26360,7 +26360,7 @@
         "status": {
           "lastRunFailed": "Lần chạy gần nhất {{when}} không thể hoàn tất: {{error}}",
           "lastRunNothing": "Lần chạy gần nhất {{when}} không xóa gì.",
-          "lastRunFreed_one": "Lần chạy gần nhất {{when}} đã gỡ 1 workspace và giải phóng {{size}}.",
+          "lastRunFreed_one": "Lần chạy gần nhất {{when}} đã xóa 1 workspace và giải phóng {{size}}.",
           "lastRunFreed_other": "Lần chạy gần nhất {{when}} đã xóa {{count}} workspace và giải phóng {{size}}.",
           "lastRunRemoved_one": "Lần chạy gần nhất {{when}} đã xóa 1 workspace.",
           "lastRunRemoved_other": "Lần chạy gần nhất {{when}} đã xóa {{count}} workspace.",
@@ -27640,7 +27640,7 @@
       "statusFailed": "Orca không thể đọc các thay đổi của bản checkout này. Làm mới Quản lý mã nguồn trước khi chuyển nhánh.",
       "statusUnknown": "Đọc các thay đổi của bản checkout này trước khi chuyển nhánh.",
       "conflict": "Hoàn tất hoặc hủy {{operation}} trước khi chuyển nhánh.",
-      "dirty_one": "Commit hoặc bỏ {{count}} tệp đã thay đổi trước khi chuyển nhánh.",
+      "dirty_one": "Commit hoặc bỏ các thay đổi trong {{count}} tệp trước khi chuyển nhánh.",
       "dirty_other": "Commit hoặc bỏ các thay đổi trong {{count}} tệp trước khi chuyển nhánh.",
       "agentWorking": "Chờ agent làm xong.",
       "listFailed": "Orca không thể liệt kê các nhánh cục bộ. Thử mở lại bộ chọn nhánh.",
@@ -28172,7 +28172,7 @@
     "new": "Preset sparse mới",
     "edit": "Sửa preset sparse",
     "saveFailed": "Không thể lưu preset. Thử lại.",
-    "updateServerToRemove": "Cập nhật Orca trên server của dự án này để gỡ các preset của nó.",
+    "updateServerToRemove": "Cập nhật Orca trên server của dự án này để xóa các preset của nó.",
     "nameRequired": "Tên là bắt buộc.",
     "nameTooLong": "Tên không được dài quá 80 ký tự.",
     "nameExists": "Đã có preset tên “{{name}}”.",
@@ -28787,7 +28787,7 @@
       "ghMissingDetail": "Orca dùng `gh` để làm việc với GitHub Projects. Cài đặt từ cli.github.com, rồi đăng nhập.",
       "envTokenKeyringFallback": "Keyring của bạn đã có một phiên đăng nhập `gh` và sẽ tiếp quản khi biến môi trường không còn.",
       "envTokenLoginAfterUnset": "Sau khi bỏ biến này, chạy `gh auth login` để đăng nhập như bình thường, rồi thử lại.",
-      "envTokenRemoveWindows": "Tìm nơi đặt `{{varName}}` (biến môi trường System hoặc User, hoặc hồ sơ PowerShell), gỡ nó, rồi khởi động lại Orca để nhận môi trường mới.",
+      "envTokenRemoveWindows": "Tìm nơi đặt `{{varName}}` (biến môi trường System hoặc User, hoặc hồ sơ PowerShell), xóa nó, rồi khởi động lại Orca để nhận môi trường mới.",
       "envTokenRemovePosix": "Tìm nơi export `{{varName}}` (thường là `~/.zshrc`, `~/.zshenv`, `~/.bashrc`, `~/.profile`, hoặc trình quản lý bí mật của shell), xóa nó, rồi khởi động lại Orca để nhận môi trường mới.",
       "envTokenActive": "`{{varName}}` đang được đặt trong môi trường, nên `gh` dùng token đó thay vì phiên đăng nhập trong keyring. `gh auth refresh` không thể sửa token lấy từ biến môi trường — vì vậy chạy lệnh đó không có tác dụng.",
       "envTokenInherited": "Orca đã kế thừa `{{varName}}` từ shell của bạn, và `gh` đang dùng token đó. `gh auth refresh` không áp dụng cho token lấy từ biến môi trường.",
@@ -29364,7 +29364,7 @@
       "reloading": "Đang tải lại…",
       "reload": "Tải lại ngay",
       "close": "Đóng",
-      "review": "Quay lại danh sách dự án",
+      "review": "Về danh sách dự án",
       "browserLoginsHostUnknown": "Thông tin đăng nhập trình duyệt không được sao chép vì Orca không xác định được hồ sơ trình duyệt của máy chủ. Đăng nhập lại trong các tab trình duyệt của máy chủ.",
       "browserLoginsConflict": "Thông tin đăng nhập trình duyệt không được sao chép vì hồ sơ trình duyệt của máy chủ đang được dùng. Đăng nhập lại trong các tab trình duyệt của máy chủ.",
       "browserLoginsNotCopied": "Thông tin đăng nhập trình duyệt đã không được sao chép sang máy chủ. Đăng nhập lại trong các tab trình duyệt của máy chủ.",
@@ -29675,7 +29675,7 @@
       "orphanActiveSub": "Đang chạy nhưng không có tab nào mở",
       "orphanEmptySub": "Không có terminal mồ côi",
       "workspacesTitle": "Workspace",
-      "workspacesSub": "Gỡ các worktree đã merge hoặc không còn dùng",
+      "workspacesSub": "Xóa các worktree đã merge hoặc không còn dùng",
       "cleanUpAction": "Dọn dẹp"
     },
     "serverNeedsUpdateTitle": "{{host}} cần cập nhật",
@@ -30068,7 +30068,7 @@
       "repair": "Sửa runtime WSL của dự án này trước: distro bị thiếu hoặc WSL không khả dụng.",
       "notWindowsDrive": "Một thư mục của dự án này không nằm trên ổ đĩa Windows.",
       "gitMissing": "Chưa cài Git for Windows. Cài từ git-scm.com rồi thử lại.",
-      "wslWorktrees": "Các workspace này do Git trong WSL tạo và Git for Windows không đọc được: {{paths}}. Chọn Sửa chữa để trỏ chúng sang đường dẫn Windows (khi đó git trong terminal WSL sẽ không dùng được chúng, giống như các workspace do Git for Windows tạo), gỡ chúng, hoặc giữ dự án này dùng Git trong WSL.",
+      "wslWorktrees": "Các workspace này do Git trong WSL tạo và Git for Windows không đọc được: {{paths}}. Chọn Sửa chữa để trỏ chúng sang đường dẫn Windows (khi đó git trong terminal WSL sẽ không dùng được chúng, giống như các workspace do Git for Windows tạo), xóa chúng, hoặc giữ dự án này dùng Git trong WSL.",
       "worktreeFolder": "Workspace mới của dự án này đang được đặt bên trong WSL. Trước tiên, chọn một thư mục trên ổ đĩa Windows trong cài đặt của dự án."
     }
   },
@@ -30133,7 +30133,7 @@
       "notConvertible": "Dự án này không nằm trên ổ đĩa Windows của máy tính này.",
       "differingState": "Orca đã lưu thông tin khác nhau cho thư mục này ở cả đường dẫn WSL và {{drivePath}}, nên chưa có gì thay đổi.",
       "projectSplit": "Dự án này còn chứa một repo không được chuyển đổi, nên chưa có gì thay đổi.",
-      "wslWorktrees": "Các workspace này do Git trong WSL tạo nên Git for Windows không đọc được: {{paths}}. Gỡ chúng, hoặc tiếp tục mở dự án này qua WSL.",
+      "wslWorktrees": "Các workspace này do Git trong WSL tạo nên Git for Windows không đọc được: {{paths}}. Xóa chúng, hoặc tiếp tục mở dự án này qua WSL.",
       "mountsUnreadable": "Orca không đọc được các ổ đĩa mà {{distro}} gắn kết nên chưa có gì thay đổi. Thử lại."
     },
     "offline": {
@@ -30433,7 +30433,7 @@
       "projectPathChanged": "Đường dẫn dự án trên máy chủ tự động hóa đã chọn đã thay đổi.",
       "automationChanged": "Tự động hóa đã thay đổi trước khi lần chạy này kịp khởi chạy.",
       "destinationChanged": "Đích của tự động hóa đã thay đổi trước khi lần chạy này kịp khởi chạy.",
-      "hooksReviewBlocked": "Agent đang chờ người xem xét các hook mới hoặc đã thay đổi (\"Hook cần xem xét\"). Mở lần chạy này và tin cậy chúng, hoặc gỡ chúng. Các lần chạy theo lịch vẫn tiếp tục và sẽ thành công khi không còn gì cần xem xét.",
+      "hooksReviewBlocked": "Agent đang chờ người xem xét các hook mới hoặc đã thay đổi (\"Hook cần xem xét\"). Mở lần chạy này và tin cậy chúng, hoặc xóa chúng. Các lần chạy theo lịch vẫn tiếp tục và sẽ thành công khi không còn gì cần xem xét.",
       "agentNeverStarted": "Agent tự động hóa không khởi động sau khi prompt được gửi.",
       "agentNoCompletion": "Agent tự động hóa không báo hoàn tất.",
       "agentInterrupted": "Agent bị gián đoạn trước khi hoàn tất lần chạy này.",
@@ -32600,7 +32600,7 @@
         "paused": "Thiết lập tạm dừng ở bước {{step}}. Mọi thứ đến giờ đã được lưu.",
         "yourTurn": "Đến lượt bạn: {{step}}.",
         "noKey": "Orca cần khóa của ứng dụng trước.",
-        "keyGone": "Khóa của ứng dụng này không còn dùng được: nó đã bị gỡ trong Google Cloud.",
+        "keyGone": "Khóa của ứng dụng này không còn dùng được: nó đã bị xóa trong Google Cloud.",
         "keyOtherProject": "Khóa đã lưu dành cho dự án {{keyProject}}, không phải {{project}}.",
         "otherAccount": "Bạn đã đăng nhập bằng {{signedIn}}; thiết lập này dành cho {{wanted}}.",
         "signedOut": "Phiên đăng nhập của {{email}} đã kết thúc.",
@@ -32888,7 +32888,7 @@
       },
       "workspace-cleanup": {
         "name": "Dọn dẹp workspace",
-        "line": "Tìm các workspace đã xong hoặc bị bỏ dở và đề nghị gỡ chúng.",
+        "line": "Tìm các workspace đã xong hoặc bị bỏ dở và đề nghị xóa.",
         "firstChat": "Liệt kê các workspace có pull request đã merge hoặc không thay đổi trong hai tuần, kèm mọi thay đổi chưa commit. Bot chỉ xóa những workspace bạn chọn.",
         "watches": "Các workspace Orca của bạn và pull request của chúng",
         "does": "Liệt kê các workspace đã xong hoặc bị bỏ dở, kèm thay đổi chưa commit; chỉ xóa những workspace bạn chọn.",
@@ -32898,7 +32898,7 @@
         "schedules": {
           "weekly-list": {
             "when": "Thứ Sáu lúc 16:00",
-            "what": "Workspace sẵn sàng để gỡ"
+            "what": "Workspace sẵn sàng để xóa"
           }
         }
       },
@@ -34287,9 +34287,9 @@
       "tidyUpNotApplied": "Không thể lưu các thay đổi của lượt dọn dẹp gần nhất nên không có gì thay đổi.",
       "toolGone": "Bot này không còn công cụ đó.",
       "toolDetailsInvalid": "Thông tin công cụ không hợp lệ. Kiểm tra tên, URL hoặc tệp thực thi và các giá trị.",
-      "toolDestinationChanged": "Đích của thông tin xác thực đã thay đổi. Nhập lại các giá trị đã lưu hoặc gỡ các dòng của chúng.",
-      "toolSavedValueGone": "Giá trị đã lưu đó không còn khả dụng. Nhập lại hoặc gỡ dòng của nó.",
-      "toolValueMissing": "Nhập giá trị cho mỗi dòng hoặc gỡ dòng đó.",
+      "toolDestinationChanged": "Đích của thông tin xác thực đã thay đổi. Nhập lại các giá trị đã lưu hoặc xóa các dòng của chúng.",
+      "toolSavedValueGone": "Giá trị đã lưu đó không còn khả dụng. Nhập lại hoặc xóa dòng của nó.",
+      "toolValueMissing": "Nhập giá trị cho mỗi dòng hoặc xóa dòng đó.",
       "toolCredentialsUnreadable": "Không đọc được thông tin xác thực công cụ đã lưu của bot. Nhập lại các giá trị của công cụ.",
       "toolSignInManaged": "Orca tự đăng nhập vào công cụ này. Thay vào đó, đăng nhập hoặc đăng xuất công cụ tại đây.",
       "toolCredentialsRaced": "Thông tin xác thực công cụ của bot đã thay đổi trong một Orca khác. Thử lại.",
@@ -34391,7 +34391,7 @@
         "status-brief": "Đã thay đổi, bị chặn, cần quyết định: bản tóm tắt dưới mười dòng.",
         "spec-format": "Đặc tả một trang: vấn đề, quyết định, phạm vi, câu hỏi còn mở.",
         "incident-timeline": "Ghi dòng thời gian có mốc giờ, rồi soạn bản tổng kết không đổ lỗi.",
-        "workspace-hygiene": "Khi nào workspace đã xong hoặc bị bỏ dở, và cần kiểm tra gì trước khi gỡ."
+        "workspace-hygiene": "Khi nào workspace đã xong hoặc bị bỏ dở, và cần kiểm tra gì trước khi xóa."
       }
     },
     "notices": {
@@ -34599,8 +34599,8 @@
       "connection": {
         "installedBy": "do {{name}} cài đặt",
         "yourDefaultHere": "Mặc định của bạn ở đây: {{name}}",
-        "removeSharedNote": "Mọi người trong {{server}} sẽ không thể hỏi {{name}} nữa, và những người cùng vai trò Discord của bot này ở đây sẽ bị xóa. Tài khoản của bạn vẫn kết nối trong {{server}}; ngắt kết nối trong Cài đặt › Discord nếu không còn máy tính nào khác dùng nó.",
-        "removeLastNote": "Mọi người trong {{server}} sẽ không thể hỏi {{name}} nữa, và người cùng vai trò Discord của bot này ở đây sẽ bị gỡ. Orca sẽ ngắt kết nối {{server}} khỏi tài khoản của bạn và vẫn ở lại Discord nếu một tài khoản Orca khác còn dùng nó.",
+        "removeSharedNote": "Mọi người trong {{server}} sẽ không thể hỏi {{name}} nữa, và danh sách người dùng và vai trò Discord của bot này ở đây sẽ bị xóa. Tài khoản của bạn vẫn kết nối trong {{server}}; ngắt kết nối trong Cài đặt › Discord nếu không còn máy tính nào khác dùng nó.",
+        "removeLastNote": "Mọi người trong {{server}} sẽ không thể hỏi {{name}} nữa. Danh sách người dùng và vai trò Discord của bot này trong Orca sẽ bị xóa. Orca sẽ ngắt kết nối {{server}} khỏi tài khoản của bạn và vẫn ở lại Discord nếu một tài khoản Orca khác còn dùng server này.",
         "removeConfirm": "Gỡ",
         "disconnectRetryHint": "{{error}} Có thể thử lại việc ngắt kết nối {{server}} trong Cài đặt › Discord.",
         "finishSetup": "Hoàn tất thiết lập",
@@ -35725,8 +35725,8 @@
     "removal": {
       "gitUnconfirmed": "Không thể kiểm tra bằng Git nên việc dọn dẹp chưa hoàn tất",
       "toast": {
-        "failedSingle": "Không thể gỡ \"{{name}}\"",
-        "failedCount_one": "Không thể gỡ {{count}} workspace",
+        "failedSingle": "Không thể xóa \"{{name}}\"",
+        "failedCount_one": "Không thể xóa {{count}} workspace",
         "failedCount_other": "Không thể xóa {{count}} workspace",
         "keptFolders_one": "Đã giữ {{count}} thư mục cho checkout mới",
         "keptFolders_other": "Đã giữ {{count}} thư mục cho checkout mới",
@@ -35739,7 +35739,7 @@
           "agentRunning": "Agent đang chạy",
           "gitStatusUnavailable": "Không thể kiểm tra trạng thái Git",
           "changedSinceConfirmation": "Đã thay đổi sau khi xác nhận",
-          "nestedWorkspaceFailed": "Không thể gỡ workspace lồng bên trong",
+          "nestedWorkspaceFailed": "Không thể xóa workspace lồng bên trong",
           "workspaceMissing": "Workspace không còn tồn tại",
           "forceNeedsApproval": "Cần xác nhận trước khi buộc xóa",
           "hostOwnerUnclear": "Không rõ chủ sở hữu của máy chủ",

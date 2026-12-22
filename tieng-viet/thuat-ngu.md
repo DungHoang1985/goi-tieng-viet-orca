@@ -166,7 +166,7 @@ Phần lớn bảng Muse trùng mục 3–5 nên giữ nguyên bảng của kho.
 | Artifact | Artifact (không thêm "s") | |
 | "Duyệt thay tôi", tên tùy chọn được nhắc trong câu | đúng như nhãn tùy chọn | Muse đề nghị "Khớp terminal" trong khi nhãn là "Theo terminal" |
 
-Câu tiếng Anh giống hệt thì dịch giống nhau. Cần khác (nút và trạng thái, đối tượng khác) thì ghi vào `tieng-viet/ngoai-le-trung.json` kèm lý do; `cong-cu/kiem_trung.py` chạy trên CI chặn trường hợp thiếu. `ghep_goi.py` khi dịch bổ sung tự đưa khóa mới về cách dịch đã có.
+Câu tiếng Anh giống hệt thì dịch giống nhau. Cần khác (nút và trạng thái, đối tượng khác) thì ghi vào `tieng-viet/ngoai-le-trung.json`: lý do và từng khóa kèm bản dịch đã duyệt; `cong-cu/kiem_trung.py` chạy trên CI chặn khóa chưa duyệt. `ghep_goi.py` khi dịch bổ sung không ghi đè, chỉ ghi câu cần xem vào `tieng-viet/cho-xem.json` (CI cảnh báo, không đỏ).
 
 ## 8. Chốt 22/12/2026 (học từ bản dịch chính thức của Orca)
 
@@ -182,3 +182,4 @@ Câu tiếng Anh giống hệt thì dịch giống nhau. Cần khác (nút và t
 | soul (bot) | tính cách | đúng nhãn trên màn hình |
 
 Đã cân nhắc và giữ cách của gói: "máy chủ" cho host (bản chính thức viết "host"; đổi sẽ đụng hơn 800 câu, chờ quyết), "mức dùng", "ô" (pane), "credit", "API key", "agent con" (child agent).
+| remove khi thao tác xóa hẳn workspace, worktree, tệp, khóa đã lưu, biến, dòng dữ liệu, skill | xóa | "gỡ" chỉ khi tách ra mà dữ liệu còn (gỡ dự án khỏi Orca, gỡ khỏi nhóm, gỡ bộ lọc); hộp xác nhận dọn workspace ghi "Xóa vĩnh viễn" |

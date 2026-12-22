@@ -80,3 +80,8 @@ Phiên sau: kiểm lại `git status`, `gh pr checks 3` trước khi làm tiếp
 Phiên sau: kiểm lại `git status`, `gh pr checks 3`. Kỹ năng nên gọi: orca-plugin-authoring.
 - Đã sửa trên gói (xem commit và `tieng-viet/thuat-ngu.md` §8). Luật máy mới: nhãn bị Orca khóa phải giữ tiếng Anh (`kiem_nhan_khoa`).
 - Chờ quyết: host = "máy chủ" (gói) hay "host" (bản chính thức). Còn kiểm mù Codex.
+
+## 23/12/2026 — sửa theo Codex kiểm mù (550f720: CHƯA DUYỆT)
+Phiên sau: kiểm lại `git status`, `gh pr checks 3`. Kỹ năng nên gọi: orca-plugin-authoring.
+- Sửa câu xóa/quyền: thao tác xóa hẳn dùng "xóa", không "gỡ" (`thuat-ngu.md` §8). Bác một điểm: khóa `tab.create.menu.options.a63847a742` là từ khóa tìm kiếm (đã tra mã), không phải nhãn menu.
+- `ngoai-le-trung.json` khóa theo từng khóa + bản dịch. `ghep_goi.py` không ghi đè nữa, ghi `tieng-viet/cho-xem.json`; `cap-nhat.py` commit kèm tệp này. Lịch hằng sáng chạy từ cây của `main`: chỉ có hiệu lực sau khi gộp.
