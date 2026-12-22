@@ -7,6 +7,7 @@ import json, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from chung import lam_phang, dung_lai, doc_json, ghi_json, GOC
+from kiem_trung import dong_nhat, doc_ngoai_le
 
 args = sys.argv[1:]
 p_khoa = None
@@ -42,6 +43,8 @@ la = [k for k in sua if k not in en]
 if la:
     print('CANH BAO sua-tay có khóa không còn trong bản Anh:', la)
 vi.update({k: v for k, v in sua.items() if k in en})
+if p_khoa:  # dịch bổ sung: khóa mới theo cách dịch đã có của cùng câu (xem kiem_trung.py)
+    print(f'đồng nhất {dong_nhat(en, vi, co_moi - set(sua), doc_ngoai_le())} chuỗi trùng câu')
 thua = [k for k in vi if k not in en]
 ghi_json(p_vi, dung_lai({k: v for k, v in vi.items() if k in en}, en_mau))
 print(f'ghép {moi} chuỗi; sửa tay {len(sua)}; tổng {sum(1 for k in en if k in vi)}/{len(en)}; bỏ {len(thua)} khóa không còn trong bản Anh')

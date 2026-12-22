@@ -1,0 +1,833 @@
+{
+  "_ghi_chu": "Câu tiếng Anh được phép dịch nhiều kiểu (kiem_trung.py, chạy trên CI). Thêm mục phải ghi lý do theo ngữ cảnh khóa.",
+  "+{{value0}} more": {
+    "ban": [
+      "+{{value0}} khác",
+      "+{{value0}} tin nữa"
+    ],
+    "ly_do": "Khóa queuedMessages xác định đối tượng là tin nhắn, khóa còn lại là mục chung."
+  },
+  ", ": {
+    "ban": [
+      " · ",
+      ", "
+    ],
+    "ly_do": "khóa nối mệnh đề phải dùng \"·\" (luật kiểm của gói)"
+  },
+  "5-hour reset": {
+    "ban": [
+      "lượt đặt lại 5 giờ",
+      "Đặt lại 5 giờ"
+    ],
+    "ly_do": "Một khóa là tiêu đề, khóa _one là cụm danh từ đếm lượt trong câu nên giữ hai vai trò."
+  },
+  "Active": {
+    "ban": [
+      "Đang dùng",
+      "Đang hoạt động"
+    ],
+    "ly_do": "Tài khoản, hồ sơ trình duyệt và máy active nghĩa là đang được dùng, khác trạng thái đang hoạt động."
+  },
+  "Always": {
+    "ban": [
+      "Luôn bật",
+      "Luôn luôn"
+    ],
+    "ly_do": "chế độ \"Luôn bật\" (tắt/tự động/bật) khác trạng từ \"Luôn luôn\""
+  },
+  "Cleanup": {
+    "ban": [
+      "Dọn dẹp",
+      "Làm gọn"
+    ],
+    "ly_do": "Khóa VM và quản lý tài nguyên là dọn dẹp, còn mục cleanup trong cài đặt giọng nói là làm gọn nội dung."
+  },
+  "Clear": {
+    "ban": [
+      "Bỏ chọn",
+      "Bỏ lọc",
+      "Xóa"
+    ],
+    "ly_do": "Khóa cho thấy ba đối tượng khác nhau: nội dung bị xóa, lựa chọn bị bỏ chọn và bộ lọc bị bỏ lọc."
+  },
+  "Clear all": {
+    "ban": [
+      "Bỏ chọn tất cả",
+      "Xóa tất cả"
+    ],
+    "ly_do": "Khóa markup và hàng đợi tin nhắn xóa nội dung thật, còn khóa nhập chủ đề và bộ lọc chỉ bỏ lựa chọn."
+  },
+  "Copy key": {
+    "ban": [
+      "Sao chép khóa",
+      "Sao chép mã issue"
+    ],
+    "ly_do": "Khóa Jira chỉ mã issue, khóa webhook chỉ khóa bí mật, hai đối tượng khác nhau."
+  },
+  "Created": {
+    "ban": [
+      "Ngày tạo",
+      "Đã tạo"
+    ],
+    "ly_do": "Khóa bảng AiVault là nhãn trường thời gian tạo, khóa bot là trạng thái đã tạo xong."
+  },
+  "Current": {
+    "ban": [
+      "Hiện tại",
+      "Đang dùng"
+    ],
+    "ly_do": "ngôn ngữ \"Đang dùng\" khác mục \"Hiện tại\""
+  },
+  "Cursor": {
+    "ban": [
+      "Con trỏ",
+      "Cursor"
+    ],
+    "ly_do": "Khóa tài khoản/agent/ứng dụng chỉ sản phẩm Cursor, còn ThemeStep/terminal chỉ con trỏ nên giữ khác nhau."
+  },
+  "Cut": {
+    "ban": [
+      "Cắt",
+      "Đã cắt"
+    ],
+    "ly_do": "Hai khóa menu là lệnh Cắt, còn khóa toast báo việc cắt phần tử đã hoàn tất."
+  },
+  "Delivered": {
+    "ban": [
+      "Đã chuyển",
+      "Đã gửi tới"
+    ],
+    "ly_do": "Một khóa là trạng thái chuyển webhook, khóa kia là trạng thái tin nhắn đã tới nơi."
+  },
+  "Discard": {
+    "ban": [
+      "Bỏ",
+      "Hủy thay đổi"
+    ],
+    "ly_do": "Bỏ bản nháp hay ghi chú khác với hủy các thay đổi chưa lưu trong cài đặt và source control."
+  },
+  "Disconnected": {
+    "ban": [
+      "Mất kết nối",
+      "Đã ngắt kết nối"
+    ],
+    "ly_do": "ngắt chủ động (\"Đã ngắt kết nối\") khác mất kết nối do sự cố (\"Mất kết nối\")"
+  },
+  "Duplicate": {
+    "ban": [
+      "Nhân bản",
+      "Trùng lặp"
+    ],
+    "ly_do": "Khóa trạng thái issue nghĩa là trùng lặp, còn khóa tệp và tab là hành động nhân bản."
+  },
+  "Environment": {
+    "ban": [
+      "Biến môi trường",
+      "Môi trường"
+    ],
+    "ly_do": "Khóa launch.env của MCP chỉ mục biến môi trường, hai khóa còn lại là nhãn môi trường chung."
+  },
+  "Fable reset": {
+    "ban": [
+      "lượt đặt lại Fable",
+      "Đặt lại Fable"
+    ],
+    "ly_do": "Khóa Title là tiêu đề viết hoa, khóa _one là mảnh đếm số lượt viết thường ghép vào câu."
+  },
+  "File Explorer": {
+    "ban": [
+      "File Explorer",
+      "Trình duyệt tệp"
+    ],
+    "ly_do": "Khóa nhãn trình quản lý tệp cục bộ là tên ứng dụng hệ thống, còn hai khóa phím tắt chỉ tính năng của Orca."
+  },
+  "Forward": {
+    "ban": [
+      "Chuyển tiếp",
+      "Tiến tới"
+    ],
+    "ly_do": "Khóa điều hướng trình duyệt là tiến tới, còn khóa bảng cổng là chuyển tiếp cổng."
+  },
+  "GitHub issue": {
+    "ban": [
+      "Issue GitHub",
+      "issue GitHub"
+    ],
+    "ly_do": "Khóa waitingOn là mảnh viết thường ghép sau trạng thái chờ, khóa kind là nhãn loại liên kết viết hoa."
+  },
+  "Grab": {
+    "ban": [
+      "Chụp",
+      "Lấy"
+    ],
+    "ly_do": "nút lấy phần tử (\"Lấy\") và hộp xác nhận ảnh chụp (\"Chụp\")"
+  },
+  "Group": {
+    "ban": [
+      "Nhóm",
+      "Nhóm theo"
+    ],
+    "ly_do": "Khóa controls là nhãn điều khiển nhóm theo tiêu chí, khóa groupTag là thẻ danh từ chỉ nhóm người."
+  },
+  "Hidden": {
+    "ban": [
+      "Đã ẩn",
+      "Ẩn"
+    ],
+    "ly_do": "Khóa cài đặt là giá trị tùy chọn ẩn, khóa hiddenLabel là nhãn trạng thái đã ẩn của tab."
+  },
+  "Hide CLI-created": {
+    "ban": [
+      "Ẩn mục do CLI tạo",
+      "Ẩn workspace do CLI tạo"
+    ],
+    "ly_do": "Khóa phạm vi hoạt động ẩn mục chung, còn hai khóa lọc thanh bên ẩn workspace cụ thể."
+  },
+  "Hide automation-created": {
+    "ban": [
+      "Ẩn mục do tự động hóa tạo",
+      "Ẩn workspace do tự động hóa tạo"
+    ],
+    "ly_do": "Khóa phạm vi hoạt động ẩn mục chung, còn hai khóa lọc thanh bên ẩn workspace cụ thể."
+  },
+  "Home": {
+    "ban": [
+      "Màn hình chính",
+      "Thư mục chính",
+      "Trang chính"
+    ],
+    "ly_do": "Khóa emulator, nguồn skill và tab điều hướng chỉ ba đối tượng Home khác nhau nên giữ ba cách nói."
+  },
+  "Identity": {
+    "ban": [
+      "Danh tính",
+      "Nhận diện"
+    ],
+    "ly_do": "Khóa repo chỉ phần nhận diện của repo, khóa bots.new chỉ danh tính của bot mới."
+  },
+  "Idle": {
+    "ban": [
+      "Không hoạt động",
+      "Rảnh"
+    ],
+    "ly_do": "Trạng thái agent là Rảnh, còn hàng workspace trong màn hình dọn dẹp nói về không hoạt động."
+  },
+  "Inline": {
+    "ban": [
+      "Gộp dòng",
+      "Nội dòng"
+    ],
+    "ly_do": "Khóa xem diff chỉ chế độ gộp thay đổi vào một cột, hai khóa còn lại là tính từ nội dòng chung."
+  },
+  "Install": {
+    "ban": [
+      "Cài đặt",
+      "Tự cài"
+    ],
+    "ly_do": "Khóa modeAuto của cập nhật tự động xác định chế độ tự cài, khác nút cài đặt thông thường."
+  },
+  "Left": {
+    "ban": [
+      "Còn lại",
+      "Trái"
+    ],
+    "ly_do": "Khóa AccountSwitchList chỉ lượng còn lại của tài khoản, các khóa còn lại chỉ vị trí bên trái."
+  },
+  "Linear issue": {
+    "ban": [
+      "Issue Linear",
+      "issue Linear"
+    ],
+    "ly_do": "mảnh câu viết thường \"issue Linear\", đứng đầu nhãn thì \"Issue Linear\""
+  },
+  "Message": {
+    "ban": [
+      "Thông điệp",
+      "Tin nhắn"
+    ],
+    "ly_do": "Khóa SourceControl/gitGraph chỉ thông điệp commit, còn native-chat/Slack chỉ tin nhắn nên giữ khác nhau."
+  },
+  "Minimal": {
+    "ban": [
+      "Tối giản",
+      "Tối thiểu"
+    ],
+    "ly_do": "Khóa composer/thinking chỉ mức suy nghĩ còn worktreeCardStyle chỉ kiểu thẻ giao diện nên hai nghĩa khác nhau."
+  },
+  "Missing": {
+    "ban": [
+      "Không tìm thấy",
+      "Thiếu"
+    ],
+    "ly_do": "Khóa skill chỉ thành phần bị thiếu, còn khóa trạng thái workspace chỉ đối tượng không còn tìm thấy trên đĩa."
+  },
+  "Monitoring": {
+    "ban": [
+      "Giám sát",
+      "Đang theo dõi"
+    ],
+    "ly_do": "Một khóa là tên danh mục, khóa còn lại là nhãn trạng thái trên thẻ thanh bên."
+  },
+  "Move": {
+    "ban": [
+      "Chuyển",
+      "Di chuyển"
+    ],
+    "ly_do": "Khóa QuickOpen/palette chỉ di chuyển lựa chọn, còn thư mục/máy chủ MCP/WSL chỉ chuyển đối tượng nên giữ khác nhau."
+  },
+  "Native": {
+    "ban": [
+      "Gốc",
+      "Gốc của hệ thống"
+    ],
+    "ly_do": "phông chữ \"Gốc của hệ thống\" khác user agent \"Gốc\""
+  },
+  "Needs you": {
+    "ban": [
+      "Cần bạn",
+      "Cần bạn xử lý"
+    ],
+    "ly_do": "thẻ/nhãn gọn dùng \"Cần bạn\", câu và danh sách dùng \"Cần bạn xử lý\""
+  },
+  "Never": {
+    "ban": [
+      "Chưa bao giờ",
+      "Không bao giờ"
+    ],
+    "ly_do": "Khóa automationPageParts ghi lần chạy chưa bao giờ xảy ra, các khóa còn lại là lựa chọn không bao giờ nên giữ khác nhau."
+  },
+  "New": {
+    "ban": [
+      "Mới",
+      "Tạo mới"
+    ],
+    "ly_do": "Hầu hết khóa là nhãn Mới, còn common.new là nút tạo mới."
+  },
+  "Next": {
+    "ban": [
+      "Lần tới",
+      "Tiếp"
+    ],
+    "ly_do": "Khóa automations chỉ lần chạy tới theo lịch, các khóa còn lại là nút chuyển sang bước/mục tiếp theo."
+  },
+  "No": {
+    "ban": [
+      "Không",
+      "Không tìm thấy tự động hóa"
+    ],
+    "ly_do": "\"No\" là mảnh câu ghép \"No OpenClaw jobs found\""
+  },
+  "None": {
+    "ban": [
+      "Không chọn",
+      "Không có",
+      "Không màu",
+      "Trống"
+    ],
+    "ly_do": "Ngoài mặc định Không có, khóa pickNone, menu màu tab và bucket trống xác định chắc chắn đối tượng riêng."
+  },
+  "Not started": {
+    "ban": [
+      "Chưa bắt đầu",
+      "Chưa khởi động"
+    ],
+    "ly_do": "Nhóm bot là công việc chưa bắt đầu, còn MCP là tiến trình chưa khởi động."
+  },
+  "On": {
+    "ban": [
+      "Bật",
+      "Đang bật"
+    ],
+    "ly_do": "nhãn trạng thái \"Đang bật\" khác nút/tùy chọn \"Bật\""
+  },
+  "Open": {
+    "ban": [
+      "Mở",
+      "Đang mở"
+    ],
+    "ly_do": "Khóa trạng thái PR/công việc/tab/bộ lọc đòi Đang mở, còn nút và menu là hành động Mở."
+  },
+  "Open pull request": {
+    "ban": [
+      "Mở pull request",
+      "Pull request đang mở"
+    ],
+    "ly_do": "Khóa openPrBlocker nêu lý do chặn dọn workspace (trạng thái), còn openAction là hành động mở pull request."
+  },
+  "Plan": {
+    "ban": [
+      "Gói",
+      "Kế hoạch"
+    ],
+    "ly_do": "Khóa Cursor chỉ gói tài khoản, khóa planMode là chế độ lập kế hoạch, khóa notices là danh từ kế hoạch."
+  },
+  "Previous": {
+    "ban": [
+      "Cách cũ",
+      "Phiên bản trước",
+      "Trước"
+    ],
+    "ly_do": "Khóa plugin xác định phiên bản trước, khóa queueTag chỉ cách xếp hàng đợi cũ, còn khóa còn lại là điều hướng chung."
+  },
+  "Project on this host": {
+    "ban": [
+      "Dự án trên máy chủ này",
+      "Dự án trên máy này"
+    ],
+    "ly_do": "Khóa settingOwnership nói host nói chung, còn localHostProject chỉ rõ host cục bộ nên «máy này» đúng ngữ cảnh hơn."
+  },
+  "Pull first": {
+    "ban": [
+      "Cần pull trước",
+      "Pull trước"
+    ],
+    "ly_do": "Khóa blockedPullFirst là mục hành động khi bị chặn, còn statusPullFirst là dòng trạng thái nên cần «Cần»."
+  },
+  "Read": {
+    "ban": [
+      "Đã đọc",
+      "Đọc"
+    ],
+    "ly_do": "Khóa hộp thư và công cụ ghi trạng thái đã đọc, còn soulRead và hình minh họa là nhãn đọc nên giữ khác nhau."
+  },
+  "Remote": {
+    "ban": [
+      "Remote",
+      "Từ xa"
+    ],
+    "ly_do": "Khóa dashboard là nhãn tính từ chỉ chạy từ xa, còn defaultRemoteLabel là nhãn tên mặc định nên giữ «Remote»."
+  },
+  "Remove": {
+    "ban": [
+      "Gỡ",
+      "Xóa"
+    ],
+    "ly_do": "Gỡ kết nối/plugin/dự án không mất dữ liệu gốc, còn dữ liệu quản lý, lịch sử duyệt và runtime bị xóa thật."
+  },
+  "Remove {{value0}}": {
+    "ban": [
+      "Gỡ {{value0}}",
+      "Xóa {{value0}}"
+    ],
+    "ly_do": "Đối tượng theo khóa gồm mục liên kết bị gỡ, lệnh/mục bị xóa và quyền bị thu hồi."
+  },
+  "Removed": {
+    "ban": [
+      "Đã gỡ",
+      "Đã xóa"
+    ],
+    "ly_do": "Workspace và mục bộ nhớ bị loại bỏ hẳn nên là đã xóa, còn công cụ chỉ bị gỡ khỏi danh sách."
+  },
+  "Resolved": {
+    "ban": [
+      "Đã giải quyết",
+      "Đã xử lý"
+    ],
+    "ly_do": "Khóa xung đột và check chỉ việc đã giải quyết, còn biên nhận trong chat chỉ yêu cầu đã được xử lý."
+  },
+  "Restore": {
+    "ban": [
+      "Khôi phục",
+      "Khôi phục kích thước"
+    ],
+    "ly_do": "nút thu cửa sổ terminal về đúng cỡ: \"Khôi phục kích thước\""
+  },
+  "Retry all": {
+    "ban": [
+      "Thử lại hết",
+      "Thử lại tất cả"
+    ],
+    "ly_do": "Khóa retryAllNarrow là biến thể cho giao diện hẹp nên cố ý ngắn hơn bản thường."
+  },
+  "Review": {
+    "ban": [
+      "Review",
+      "Xem xét"
+    ],
+    "ly_do": "Khóa nút/menu là hành động Xem xét, còn nhãn trạng thái PR và workspace giữ thuật ngữ Review."
+  },
+  "Review requested": {
+    "ban": [
+      "Yêu cầu review",
+      "Được yêu cầu review"
+    ],
+    "ly_do": "Khóa PRFilterSections là mục lọc theo trạng thái được yêu cầu review, còn khóa automationRun là tên sự kiện đã xảy ra."
+  },
+  "Run": {
+    "ban": [
+      "Chạy",
+      "Lần chạy"
+    ],
+    "ly_do": "Khóa AutomationRunHistory là danh từ chỉ một lần chạy, các khóa còn lại là lệnh chạy."
+  },
+  "Scheduled": {
+    "ban": [
+      "Theo lịch",
+      "Đã lên lịch"
+    ],
+    "ly_do": "Khóa triggerScheduled chỉ loại kích hoạt theo lịch, hai khóa còn lại chỉ trạng thái đã lên lịch của lượt chạy."
+  },
+  "Shared": {
+    "ban": [
+      "Dùng chung",
+      "Được chia sẻ"
+    ],
+    "ly_do": "Khóa Linear chỉ trạng thái được chia sẻ, còn khóa profileScope là tùy chọn hồ sơ dùng chung."
+  },
+  "Source": {
+    "ban": [
+      "Mã nguồn",
+      "Nguồn"
+    ],
+    "ly_do": "Khóa EditorViewToggle và source control chỉ mã nguồn, các khóa còn lại chỉ nguồn gốc/dữ liệu nên giữ khác nhau."
+  },
+  "Split": {
+    "ban": [
+      "Chia ô",
+      "Song song"
+    ],
+    "ly_do": "Khóa diffSplit chỉ cách xem diff song song, còn khóa BrowserLinkPlacement chỉ mở liên kết trong ô chia."
+  },
+  "Start": {
+    "ban": [
+      "Bắt đầu",
+      "Khởi động"
+    ],
+    "ly_do": "Khóa hostOutage.start là khởi động lại host, các khóa còn lại là bắt đầu công việc."
+  },
+  "Started": {
+    "ban": [
+      "Bắt đầu",
+      "Đã bắt đầu",
+      "Đã khởi động"
+    ],
+    "ly_do": "cột/nhãn thời điểm \"Bắt đầu\" khác trạng thái \"Đã khởi động\", \"Đã bắt đầu\""
+  },
+  "Steer": {
+    "ban": [
+      "Chen ngay",
+      "Gửi ngay"
+    ],
+    "ly_do": "Khóa composer chỉ chen vào lượt đang chạy, còn khóa queuedMessages là gửi ngay tin đang chờ."
+  },
+  "Target": {
+    "ban": [
+      "Mục tiêu",
+      "Ngày mục tiêu"
+    ],
+    "ly_do": "Khóa TaskPage là trường ngày mục tiêu, còn khóa Linear là mục tiêu dự án nói chung."
+  },
+  "Test": {
+    "ban": [
+      "Kiểm tra",
+      "Thử"
+    ],
+    "ly_do": "Khóa SSH và tích hợp chỉ việc kiểm tra kết nối, còn khóa micTest chỉ việc thử micrô."
+  },
+  "Thinking": {
+    "ban": [
+      "Suy luận",
+      "Đang suy nghĩ"
+    ],
+    "ly_do": "Khóa composer là nhãn chế độ suy luận, còn khóa status là trạng thái đang suy nghĩ."
+  },
+  "Time": {
+    "ban": [
+      "Giờ",
+      "Thời gian"
+    ],
+    "ly_do": "Khóa AutomationSchedulePicker chọn thời gian chạy, còn khóa snooze chọn giờ hoãn."
+  },
+  "Type": {
+    "ban": [
+      "Gõ",
+      "Loại"
+    ],
+    "ly_do": "Hai khóa là tiêu đề cột loại, còn khóa hình minh họa trình soạn thảo chỉ hành động gõ phím."
+  },
+  "Unassigned": {
+    "ban": [
+      "Chưa giao",
+      "Chưa gán"
+    ],
+    "ly_do": "Khóa Jira/TaskPage chỉ việc chưa giao cho người, còn cổng/phím tắt/pty là chưa gán nên giữ hai cách nói."
+  },
+  "Untitled": {
+    "ban": [
+      "Chưa đặt tên",
+      "Không có tiêu đề"
+    ],
+    "ly_do": "Khóa QuickCommandsPane chỉ lệnh nhanh chưa đặt tên, các khóa còn lại chỉ mục không có tiêu đề."
+  },
+  "Update all": {
+    "ban": [
+      "Cập nhật hết",
+      "Cập nhật tất cả"
+    ],
+    "ly_do": "Khóa updateAllNarrow là biến thể cho bề ngang hẹp nên cần bản ngắn hơn."
+  },
+  "Updated": {
+    "ban": [
+      "Cập nhật",
+      "Cập nhật lúc",
+      "Đã cập nhật"
+    ],
+    "ly_do": "Tiêu đề cột, nhãn trạng thái hoàn tất và nhãn kèm mốc thời gian là ba vai trò khác nhau."
+  },
+  "View": {
+    "ban": [
+      "Chế độ xem",
+      "Hiển thị",
+      "Xem"
+    ],
+    "ly_do": "Nút và menu ngữ cảnh là Xem, tiêu đề mục là Hiển thị, còn mục trong menu mức dùng là Chế độ xem."
+  },
+  "Visibility": {
+    "ban": [
+      "Phạm vi hiển thị",
+      "Theo dõi"
+    ],
+    "ly_do": "\"Visibility\" là phạm vi hiển thị hoặc trạng thái theo dõi tùy màn hình"
+  },
+  "Zoom": {
+    "ban": [
+      "Phóng to",
+      "Thu phóng"
+    ],
+    "ly_do": "\"Zoom\" ở bản đồ dung lượng là phóng to, ở menu là thu phóng"
+  },
+  "active": {
+    "ban": [
+      "đang dùng",
+      "đang hoạt động"
+    ],
+    "ly_do": "Khóa tìm kiếm trong cài đặt tài khoản chỉ tài khoản đang dùng, còn khóa terminal và đích agent chỉ trạng thái đang hoạt động."
+  },
+  "ai credits": {
+    "ban": [
+      "credit ai",
+      "tín dụng ai"
+    ],
+    "ly_do": "từ khóa tìm kiếm credit được có \"tín dụng\" (bảng thuật ngữ §4b)"
+  },
+  "background": {
+    "ban": [
+      "chạy nền (background)",
+      "nền (background)"
+    ],
+    "ly_do": "Khóa appearance/terminal chỉ nền giao diện, còn tray và nén ngữ cảnh chỉ tiến trình chạy nền nên giữ khác nhau; khóa tìm kiếm giữ dạng «tiếng Việt (tiếng Anh)» theo bảng thuật ngữ của gói."
+  },
+  "compact": {
+    "ban": [
+      "gọn (compact)",
+      "nén (compact)"
+    ],
+    "ly_do": "Khóa bố cục thẻ chỉ độ gọn, còn hai khóa compaction chỉ việc nén ngữ cảnh; khóa tìm kiếm giữ dạng «tiếng Việt (tiếng Anh)» theo bảng thuật ngữ của gói."
+  },
+  "conflicts": {
+    "ban": [
+      "có xung đột",
+      "xung đột"
+    ],
+    "ly_do": "Một khóa là nhãn trạng thái trên bản đồ PR, khóa kia là từ khóa tìm kiếm danh từ."
+  },
+  "cursor": {
+    "ban": [
+      "con trỏ",
+      "cursor"
+    ],
+    "ly_do": "Khóa tài khoản/menu mở ứng dụng chỉ sản phẩm Cursor, còn tìm kiếm terminal chỉ con trỏ nên giữ khác nhau."
+  },
+  "default": {
+    "ban": [
+      "default",
+      "mặc định"
+    ],
+    "ly_do": "Khóa awsProfilePlaceholder là tên profile AWS mẫu giữ nguyên «default», các khóa tìm kiếm còn lại dịch là mặc định."
+  },
+  "deploy": {
+    "ban": [
+      "deploy",
+      "triển khai"
+    ],
+    "ly_do": "Hai khóa placeholder là tên người dùng SSH mẫu phải giữ nguyên, còn khóa bots là trạng thái chờ triển khai."
+  },
+  "global": {
+    "ban": [
+      "global",
+      "toàn cục"
+    ],
+    "ly_do": "Khóa vị trí Antigravity là giá trị global giữ nguyên, còn hai khóa tìm kiếm dịch là toàn cục."
+  },
+  "idle": {
+    "ban": [
+      "không hoạt động",
+      "rảnh",
+      "đang rảnh"
+    ],
+    "ly_do": "từ khóa tìm kiếm: \"không hoạt động\" (workspace) và \"rảnh\" (agent) là hai khái niệm"
+  },
+  "input": {
+    "ban": [
+      "nhập liệu",
+      "đầu vào"
+    ],
+    "ly_do": "Khóa cài đặt nhập/terminal chỉ thao tác nhập liệu, còn mic và thống kê token chỉ đầu vào nên giữ khác nhau."
+  },
+  "interface": {
+    "ban": [
+      "giao diện",
+      "giao diện mạng"
+    ],
+    "ly_do": "từ khóa \"interface\": giao diện mạng khác giao diện"
+  },
+  "leading": {
+    "ban": [
+      "giãn dòng",
+      "đầu dòng"
+    ],
+    "ly_do": "Leading ở clipboard là đầu dòng, còn trong line height là giãn dòng."
+  },
+  "now": {
+    "ban": [
+      "bây giờ",
+      "hiện tại",
+      "vừa xong"
+    ],
+    "ly_do": "Khóa thời gian tương đối, mốc bây giờ trên thanh mức dùng và trạng thái chủ đề hiện tại khác vai trò."
+  },
+  "open": {
+    "ban": [
+      "mở",
+      "đang mở"
+    ],
+    "ly_do": "Khóa hình minh họa PR và sơ đồ PR chỉ trạng thái, còn khóa search chỉ là từ khóa tìm kiếm."
+  },
+  "remote": {
+    "ban": [
+      "remote",
+      "từ xa"
+    ],
+    "ly_do": "Khóa branchPicker.remote là remote của Git giữ tiếng Anh, còn các khóa search là từ khóa từ xa."
+  },
+  "routing": {
+    "ban": [
+      "điều hướng",
+      "định tuyến"
+    ],
+    "ly_do": "Khóa linkRoutingModifier nói điều hướng liên kết, còn sshWorkspaceRouting nói định tuyến kết nối SSH."
+  },
+  "source": {
+    "ban": [
+      "mã nguồn",
+      "nguồn"
+    ],
+    "ly_do": "Khóa markdownSourceKw chỉ mã nguồn Markdown, các khóa còn lại là từ khóa nguồn nói chung."
+  },
+  "spacing": {
+    "ban": [
+      "giãn dòng",
+      "khoảng cách"
+    ],
+    "ly_do": "Khóa editorTypography chỉ giãn dòng, còn khóa terminal là khoảng cách nói chung."
+  },
+  "support": {
+    "ban": [
+      "hỗ trợ",
+      "ủng hộ"
+    ],
+    "ly_do": "từ khóa \"support\": hỗ trợ (trợ giúp) và ủng hộ (dự án)"
+  },
+  "test": {
+    "ban": [
+      "kiểm tra",
+      "thử"
+    ],
+    "ly_do": "Khóa notifications chỉ gửi thử thông báo, còn khóa ssh chỉ kiểm tra kết nối."
+  },
+  "working": {
+    "ban": [
+      "đang chạy",
+      "đang làm việc"
+    ],
+    "ly_do": "Khóa trạng thái agent chỉ đang làm việc, còn backgroundTasks chỉ công việc nền đang chạy nên giữ khác nhau."
+  },
+  "wrapper": {
+    "ban": [
+      "trình bao bọc (wrapper)",
+      "wrapper"
+    ],
+    "ly_do": "Khóa trong ô terminal giữ thuật ngữ wrapper, còn khóa tìm kiếm dùng nghĩa tiếng Việt trình bao bọc theo chuẩn từ khóa không kèm tiếng Anh trong ngoặc; khóa tìm kiếm giữ dạng «tiếng Việt (tiếng Anh)» theo bảng thuật ngữ của gói."
+  },
+  "{{count}} added": {
+    "ban": [
+      "Đã thêm {{count}}",
+      "đã thêm {{count}}"
+    ],
+    "ly_do": "Khóa bots là nhãn độc lập viết hoa, còn summary là mảnh trong câu tóm tắt viết thường."
+  },
+  "{{count}} removed": {
+    "ban": [
+      "Đã gỡ {{count}}",
+      "đã gỡ {{count}}",
+      "đã xóa {{count}}"
+    ],
+    "ly_do": "Khóa summaryRemoved là mảnh tóm tắt cập nhật bộ nhớ viết thường và chỉ mục bộ nhớ bị xóa, khác thông báo gỡ độc lập."
+  },
+  "{{count}} reset available": {
+    "ban": [
+      "Có {{count}} lượt đặt lại",
+      "Có {{count}} lượt đặt lại hạn mức"
+    ],
+    "ly_do": "Thanh trạng thái cần ngắn, còn chú thích rateLimit nêu rõ đối tượng hạn mức."
+  },
+  "{{count}} resets available": {
+    "ban": [
+      "Có {{count}} lượt đặt lại",
+      "Có {{count}} lượt đặt lại hạn mức"
+    ],
+    "ly_do": "Thanh trạng thái cần ngắn, còn chú thích rateLimit nêu rõ đối tượng hạn mức."
+  },
+  "{{count}} updates": {
+    "ban": [
+      "{{count}} bản cập nhật",
+      "{{count}} cập nhật"
+    ],
+    "ly_do": "Khóa server và attention là bản cập nhật phần mềm, còn botFold là các mục cập nhật trong chat."
+  },
+  "{{names}} +{{count}} more": {
+    "ban": [
+      "{{names}} và {{count}} biến khác",
+      "{{names}} và {{count}} hồ sơ khác"
+    ],
+    "ly_do": "đối tượng đếm khác nhau: hồ sơ, biến"
+  },
+  "{{names}} and {{count}} more": {
+    "ban": [
+      "{{names}} và {{count}} bot khác",
+      "{{names}} và {{count}} mục khác"
+    ],
+    "ly_do": "Khóa batchMenu xác định đối tượng là bot, hai khóa còn lại chỉ là mục chung."
+  },
+  "{{value0}} active": {
+    "ban": [
+      "{{value0}} đang dùng",
+      "{{value0}} đang áp dụng"
+    ],
+    "ly_do": "Khóa danh bạ tài khoản đếm tài khoản đang dùng còn khóa bảng chọn worktree đếm bộ lọc đang áp dụng."
+  },
+  "{{value0}} and {{value1}}": {
+    "ban": [
+      "{{value0}} và {{value1}}",
+      "{{value0}} · {{value1}}"
+    ],
+    "ly_do": "khóa nối mệnh đề phải dùng \"·\" (luật kiểm của gói)"
+  },
+  "{{value0}} working": {
+    "ban": [
+      "{{value0}} đang chạy",
+      "{{value0}} đang làm"
+    ],
+    "ly_do": "Khóa backgroundTasks đếm công việc nền đang chạy, khóa subagents đếm subagent đang làm việc."
+  }
+}
