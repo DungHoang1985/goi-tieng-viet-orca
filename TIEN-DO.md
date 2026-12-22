@@ -69,3 +69,9 @@ Phiên sau: kiểm lại `git status`, PR của nhánh `DungHoang1985/orca-sessi
 - Máy chặn thêm (`cong-cu/kiem_chuoi.py`): "API key" dịch thành "khóa API"; "Approve for me" dịch "Duyệt giúp tôi". Phân biệt remove/delete chưa chặn được bằng máy: "xóa" đúng hay sai tùy câu.
 - `bots.access.titleMixed` là khóa Orca bảo vệ: đã sửa trong gói nhưng Orca vẫn hiện tiếng Anh.
 - Còn lại: 576 câu dịch nhiều kiểu (chờ bảng thống nhất của Muse); 172 khóa của bản Orca mới hơn 1.4.316 (danh sách cuối bảng, để lịch dịch bổ sung làm); kiểm mù Codex/Gemini.
+
+## 22/12/2026 (tối) — thống nhất câu trùng theo bảng Muse lần 2
+Phiên sau: kiểm lại `git status`, `gh pr checks 3` trước khi làm tiếp. Kỹ năng nên gọi: orca-plugin-authoring.
+- Bảng từng câu và độ tin của Muse: `ra-soat-giao-dien/BANG-THONG-NHAT-MUSE.md`. Không gửi lô, 0 USD.
+- Phép kiểm mới trên CI: `cong-cu/kiem_trung.py` + `tieng-viet/ngoai-le-trung.json` + `kiem-thu/test_kiem_trung.py`. `ghep_goi.py` khi dịch bổ sung tự đưa khóa mới về cách dịch đã có để lịch hằng sáng không làm CI đỏ (khi câu tiếng Anh cũ bị đổi chữ vẫn có thể phát sinh; xem CI).
+- Còn lại: kiểm mù Codex/Gemini; PR #3 vẫn nháp.
