@@ -41,3 +41,9 @@ jobs:
       - name: Phép thử cap-nhat (không API, không mạng)
         if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
         run: python -X utf8 kiem-thu/test_cap_nhat.py
+      - name: Kiểm câu trùng dịch nhiều kiểu
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        run: python -X utf8 cong-cu/kiem_trung.py reference/en.json locales/vi-VN.json
+      - name: Phép thử kiem_trung
+        if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+        run: python -X utf8 kiem-thu/test_kiem_trung.py

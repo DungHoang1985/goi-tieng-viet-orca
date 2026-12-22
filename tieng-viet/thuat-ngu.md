@@ -82,7 +82,7 @@ Duyệt 15/12/2026 (điều phối Thủy Côi, theo quyền anh Dũng giao), c�
 | shortcut / keybinding | phím tắt |
 | review (code) | review / xem xét: "Review" khi là tính năng review mã; "xem xét" trong câu thường |
 | comment | bình luận |
-| approve / approval | duyệt / phê duyệt |
+| approve / approval | phê duyệt |
 | permission | quyền |
 | automation | tự động hóa |
 | task | công việc: trang/nút Tasks, Task sources (Nguồn công việc), task status/view/mode, linked task, task của Linear/GitHub đều là "công việc" (máy kiểm chặn "Việc"). "việc" đứng riêng chỉ khi là từ thường ("việc cần làm", "giao việc cho bot", "việc xóa"). Chốt 15/12/2026 |
@@ -113,6 +113,7 @@ Duyệt 15/12/2026 (điều phối Thủy Côi, theo quyền anh Dũng giao), c�
 | run / stop / restart | chạy / dừng / khởi động lại |
 | retry | thử lại |
 | cancel | hủy |
+| discard | bỏ ("Bỏ thay đổi"); không dùng "hủy" vì trùng nút Cancel |
 | clear | xóa (khi xóa nội dung), "bỏ chọn" (khi bỏ lọc/chọn) |
 | delete / remove | xóa / gỡ (gỡ khỏi danh sách, không xóa dữ liệu) |
 | archive | lưu trữ |
@@ -144,3 +145,41 @@ Duyệt 15/12/2026 (điều phối Thủy Côi, theo quyền anh Dũng giao), c�
 
 Left, Right, Back, Clear, Run, Open, Reset, Apply, Done, Close, Pin, Stage, Pull, Push, Fetch, Sync, Review, Issue, Ready, Idle, Busy, Draft, Default, Auto, None, All, New, Used, Free, Plan, Limit, Rate, Session, Usage.
 Nếu đoạn mã không đủ rõ, chọn nghĩa phổ biến nhất trong Orca (phần mềm quản lý agent lập trình) và dịch ngắn.
+
+## 7. Chốt 22/12/2026 (đối chiếu bảng thuật ngữ Muse đề nghị)
+
+Phần lớn bảng Muse trùng mục 3–5 nên giữ nguyên bảng của kho. Bổ sung hoặc làm rõ:
+
+| Tiếng Anh | Cách viết | Vì sao |
+|---|---|---|
+| lock / clear the lock | khóa / gỡ khóa chặn | kho chưa có; "xóa khóa" dễ đọc thành xóa API key |
+| clear (bộ lọc) / clear (lựa chọn) | bỏ lọc / bỏ chọn | nhận của Muse: đúng cách gói đang dùng |
+| revoke | thu hồi | chỉ cho quyền, liên kết, phê duyệt đã cấp; remove vẫn là gỡ |
+| dismiss | bỏ qua | |
+| Open (nút) / Open (trạng thái) | mở / đang mở | |
+| Completed (trạng thái) | đã hoàn thành | Muse vừa ghi "đã hoàn thành" vừa đề nghị "Hoàn tất"; chọn theo bảng |
+| recommended | khuyên dùng | |
+| rate limit (GitHub, GitLab) | giới hạn tần suất | không theo Muse ("tốc độ"): đa số trong gói là "tần suất" |
+| checks (danh từ) | check | giữ bảng của kho, bỏ các đề xuất "kiểm tra" của Muse |
+| hosted review | PR/MR | giữ bảng của kho, bỏ "review trên nền tảng lưu trữ" |
+| chat | trò chuyện | giữ bảng của kho, bỏ "Giao diện chat" |
+| Artifact | Artifact (không thêm "s") | |
+| "Duyệt thay tôi", tên tùy chọn được nhắc trong câu | đúng như nhãn tùy chọn | Muse đề nghị "Khớp terminal" trong khi nhãn là "Theo terminal" |
+
+Câu tiếng Anh giống hệt thì dịch giống nhau. Cần khác (nút và trạng thái, đối tượng khác) thì ghi vào `tieng-viet/ngoai-le-trung.json`: lý do và từng khóa kèm bản dịch đã duyệt; `cong-cu/kiem_trung.py` chạy trên CI chặn khóa chưa duyệt. `ghep_goi.py` khi dịch bổ sung không ghi đè, chỉ ghi câu cần xem vào `tieng-viet/cho-xem.json` (CI cảnh báo, không đỏ).
+
+## 8. Chốt 22/12/2026 (học từ bản dịch chính thức của Orca)
+
+| Tiếng Anh | Cách viết | Ghi chú |
+|---|---|---|
+| nhãn bị Orca khóa được nhắc trong câu ("Approve for me", "Full access", "Allow", "End all", "Edit details", "Update in Slack") | giữ đúng chữ Anh, đặt trong ngoặc kép | màn hình hiện tiếng Anh; máy kiểm `kiem_nhan_khoa` |
+| destroy (VM) | xóa VM / xóa hẳn VM | "hủy" đọc như Cancel, người dùng tưởng máy ảo vẫn còn |
+| approve / approval | phê duyệt | "duyệt" còn là duyệt web |
+| recipe (VM, tạo văn bản) | recipe | "Action recipes" vẫn là "Công thức thao tác"; từ khóa tìm kiếm "recipe" viết "công thức (recipe)" |
+| Computer Use | Computer Use | tên tính năng; từ khóa tìm kiếm vẫn "điều khiển máy tính (computer use)" |
+| SSH target | máy chủ SSH | không "đích SSH" |
+| thread bình luận review (GitHub) | cuộc thảo luận | thread trò chuyện vẫn là "luồng" |
+| soul (bot) | tính cách | đúng nhãn trên màn hình |
+
+Đã cân nhắc và giữ cách của gói: "máy chủ" cho host (bản chính thức viết "host"; đổi sẽ đụng hơn 800 câu, chờ quyết), "mức dùng", "ô" (pane), "credit", "API key", "agent con" (child agent).
+| remove khi thao tác xóa hẳn workspace, worktree, tệp, khóa đã lưu, biến, dòng dữ liệu, skill | xóa | "gỡ" chỉ khi tách ra mà dữ liệu còn (gỡ dự án khỏi Orca, gỡ khỏi nhóm, gỡ bộ lọc); hộp xác nhận dọn workspace ghi "Xóa vĩnh viễn" |

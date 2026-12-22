@@ -2,7 +2,7 @@
 import re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from chung import cac_bien, thu_tu_the
+from chung import cac_bien, thu_tu_the, lam_phang, doc_json, GOC
 from bao_ve import bi_bao_ve
 
 # từ cấm -> chỉ cấm khi câu gốc có thuật ngữ Anh tương ứng (None = luôn cấm)
@@ -45,6 +45,10 @@ LUAT_NHAT_QUAN += [
      re.compile(r'(?<![Cc]ông )(?<![Ll]àm )\b[Vv]iệc\b|[Tt]ác vụ')),
     # Nhóm 1: "WSL host" = "máy chủ WSL".
     ('"WSL host" phải là "máy chủ WSL"', re.compile(r'WSL hosts?\b'), re.compile(r'(?i)\bmáy WSL')),
+    # Soát Muse 22/12/2026: các lỗi lệch thuật ngữ đã gặp lại sau nhiều đợt dịch bổ sung.
+    # Chuỗi chỉ gồm "api key" là từ khóa tìm kiếm, được viết "khóa API (api key)".
+    ('"API key" giữ nguyên, không dịch "khóa API"',
+     re.compile(r'(?i)^(?!\s*api keys?\s*$).*\bAPI[ -]keys?\b', re.S), re.compile(r'(?i)khóa API')),
 ]
 
 # Nhóm 1: server chung (của dịch vụ ngoài) = "máy chủ"; còn lại (server Orca, MCP, SSH, Discord, language server) giữ "server".
@@ -103,6 +107,30 @@ def canh_bao_tieng_anh(en, vi):
         return ['có thể là câu tiếng Anh chưa dịch (tên riêng thì bỏ qua)']
     return []
 
+# Nhãn Orca khóa (nằm ở khóa bảo vệ nên màn hình luôn hiện tiếng Anh): câu nhắc tới nhãn phải giữ nguyên tên.
+# (a) các tên được nhắc không kèm động từ; (b) tự dò: "Choose/Click/Use… <nhãn chỉ có ở khóa bảo vệ>".
+NHAN_KHOA_LUON = ('Approve for me', 'Full access', 'Edit details', 'Update in Slack')
+_NHAN_TU_DO = None
+
+def nhan_chi_bao_ve():
+    """Chữ Anh ngắn kiểu nhãn chỉ xuất hiện ở khóa bảo vệ (không có khóa nào gói dịch được)."""
+    global _NHAN_TU_DO
+    if _NHAN_TU_DO is None:
+        en = lam_phang(doc_json(GOC / 'reference/en.json'))
+        mau = re.compile(r"[A-Z][A-Za-z’'-]*(?: [A-Za-z0-9’'-]+){0,4}")
+        tu_do = {e for k, e in en.items() if not bi_bao_ve(k)}
+        _NHAN_TU_DO = {e for k, e in en.items() if bi_bao_ve(k) and mau.fullmatch(e)} - tu_do
+    return _NHAN_TU_DO
+
+def kiem_nhan_khoa(en, vi):
+    nhan = {n for n in NHAN_KHOA_LUON if re.search(r'(?<![\w-])' + re.escape(n) + r'(?![\w-])', en)}
+    for m in re.finditer(r"(?:[Cc]hoose|[Cc]lick|[Uu]se|[Ss]elect|[Pp]ress|[Tt]ap|[Pp]ick) (?=[A-Z])", en):
+        con = en[m.end():]
+        for n in nhan_chi_bao_ve():
+            if con.startswith(n) and not re.match(r'[\w-]| [A-Z]', con[len(n):]):
+                nhan.add(n)
+    return [f'nhãn bị Orca khóa phải giữ nguyên tiếng Anh: "{n}"' for n in sorted(nhan) if en != n and n not in vi]
+
 def kiem_cap(en, vi, khoa=''):
     loi, cb = [], []
     if not isinstance(vi, str) or not vi.strip():
@@ -113,7 +141,7 @@ def kiem_cap(en, vi, khoa=''):
         for ten, m_en, m_vi in LUAT_NHAT_QUAN:
             if m_en.search(en) and m_vi.search(vi):
                 loi.append(ten)
-        loi += kiem_server(en, vi) + kiem_session(en, vi) + kiem_giu_tieng_anh(en, vi, khoa)
+        loi += kiem_server(en, vi) + kiem_session(en, vi) + kiem_giu_tieng_anh(en, vi, khoa) + kiem_nhan_khoa(en, vi)
         if re.search(r'(?i)\bcredits?\b(?! cards?)', en) and 'tín dụng' in vi.lower() and not re.search(r'(?i)search|keyword', khoa):
             loi.append('"credit" giữ nguyên, không dịch "tín dụng" (trừ từ khóa tìm kiếm)')
     bien_vi = cac_bien(vi)

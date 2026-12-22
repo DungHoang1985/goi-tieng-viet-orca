@@ -138,7 +138,8 @@ def main():
 
     # Mọi tệp gói có thể bị đổi: chụp lại, chỉ giữ thay đổi khi cả quy trình đạt.
     GIU = ['locales/vi-VN.json', 'reference/en.json', 'reference/phien-ban.txt', 'reference/protected-copy-keys.json',
-           'reference/translatable-plugin-chrome.json', 'reference/ORCA-LICENSE', 'tieng-viet/sua-tay.json', 'orca-plugin.json']
+           'reference/translatable-plugin-chrome.json', 'reference/ORCA-LICENSE', 'tieng-viet/sua-tay.json', 'orca-plugin.json',
+           'tieng-viet/cho-xem.json']
     chup = {f: (G / f).read_bytes() for f in GIU if (G / f).exists()}
     xong_het = False
     try:

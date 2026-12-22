@@ -62,3 +62,29 @@ Phiên sau: kiểm lại `git status`, `python -X utf8 cong-cu/kiem_goi.py refer
 - Luật máy mới (`cong-cu/kiem_chuoi.py`): kiem_server, "WSL host", "task"→công việc, kiem_session, kiem_giu_tieng_anh (CAU_ANH + TU_KHOA_PHAI_DICH), credit≠tín dụng. Phép kiểm `kiem-thu/test_kiem_chuoi.py` 106/106 (mỗi luật có ca cố ý sai, thêm 7 ca không được bắt nhầm).
 - Bản nháp đề xuất Orca (CHƯA ĐĂNG, chờ anh Dũng duyệt): `de-xuat-orca/01-them-vi-vao-lowercase-continuation.md`, `de-xuat-orca/02-chuoi-tieng-anh-chua-dich-duoc.md`.
 - Còn để ngỏ: hậu tố thời gian thu gọn thanh trạng thái "ph/g/ng" (Orca ghép liền số, "3ng" khó đọc) — chờ ảnh chụp thật mới quyết.
+
+## 22/12/2026 — sửa theo bảng soát của Muse, bản 0.3.6
+Phiên sau: kiểm lại `git status`, PR của nhánh `DungHoang1985/orca-session-task` và `gh pr checks` trước khi làm tiếp. Kỹ năng nên gọi: orca-plugin-authoring.
+- Bảng từng dòng (nhận/bỏ, lý do, độ tin của Muse 29/40): `ra-soat-giao-dien/BANG-SOAT-MUSE.md`. Nhận 254, bỏ 158; không gửi lô, 0 USD.
+- Máy chặn thêm (`cong-cu/kiem_chuoi.py`): "API key" dịch thành "khóa API"; "Approve for me" dịch "Duyệt giúp tôi". Phân biệt remove/delete chưa chặn được bằng máy: "xóa" đúng hay sai tùy câu.
+- `bots.access.titleMixed` là khóa Orca bảo vệ: đã sửa trong gói nhưng Orca vẫn hiện tiếng Anh.
+- Còn lại: 576 câu dịch nhiều kiểu (chờ bảng thống nhất của Muse); 172 khóa của bản Orca mới hơn 1.4.316 (danh sách cuối bảng, để lịch dịch bổ sung làm); kiểm mù Codex/Gemini.
+
+## 22/12/2026 (tối) — thống nhất câu trùng theo bảng Muse lần 2
+Phiên sau: kiểm lại `git status`, `gh pr checks 3` trước khi làm tiếp. Kỹ năng nên gọi: orca-plugin-authoring.
+- Bảng từng câu và độ tin của Muse: `ra-soat-giao-dien/BANG-THONG-NHAT-MUSE.md`. Không gửi lô, 0 USD.
+- Phép kiểm mới trên CI: `cong-cu/kiem_trung.py` + `tieng-viet/ngoai-le-trung.json` + `kiem-thu/test_kiem_trung.py`. `ghep_goi.py` khi dịch bổ sung tự đưa khóa mới về cách dịch đã có để lịch hằng sáng không làm CI đỏ (khi câu tiếng Anh cũ bị đổi chữ vẫn có thể phát sinh; xem CI).
+- Còn lại: kiểm mù Codex/Gemini; PR #3 vẫn nháp.
+
+## 22/12/2026 (đêm) — đối chiếu 15 mục nhận xét bản dịch chính thức
+Phiên sau: kiểm lại `git status`, `gh pr checks 3`. Kỹ năng nên gọi: orca-plugin-authoring.
+- Đã sửa trên gói (xem commit và `tieng-viet/thuat-ngu.md` §8). Luật máy mới: nhãn bị Orca khóa phải giữ tiếng Anh (`kiem_nhan_khoa`).
+- Chờ quyết: host = "máy chủ" (gói) hay "host" (bản chính thức). Còn kiểm mù Codex.
+
+## 23/12/2026 — sửa theo Codex kiểm mù (550f720: CHƯA DUYỆT)
+Phiên sau: kiểm lại `git status`, `gh pr checks 3`. Kỹ năng nên gọi: orca-plugin-authoring.
+- Sửa câu xóa/quyền: thao tác xóa hẳn dùng "xóa", không "gỡ" (`thuat-ngu.md` §8). Bác một điểm: khóa `tab.create.menu.options.a63847a742` là từ khóa tìm kiếm (đã tra mã), không phải nhãn menu.
+- `ngoai-le-trung.json` khóa theo từng khóa + bản dịch. `ghep_goi.py` không ghi đè nữa, ghi `tieng-viet/cho-xem.json`; `cap-nhat.py` commit kèm tệp này. Lịch hằng sáng chạy từ cây của `main`: chỉ có hiệu lực sau khi gộp.
+
+## 23/12/2026 — Codex vòng 2 (c1e3512)
+Sửa `kiem_trung.py`: khóa đã duyệt luôn đối chiếu trước, lệch là lỗi, không vào `cho-xem.json`; hai ca của Codex thành phép thử. KHÔNG gộp: gộp vào main là người dùng nhận bản mới, chờ anh Dũng.

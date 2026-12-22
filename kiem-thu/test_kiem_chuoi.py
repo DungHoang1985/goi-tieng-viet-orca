@@ -111,6 +111,16 @@ SAI = [
     ('<b>Bold</b> text', '</b>Đậm<b> chữ'),                  # đảo thứ tự thẻ
     ('Use Shift+Tab', 'Dùng Shift+Tabs'),                     # "Tabs" không phải phím Tab
 ]
+DUNG += [('Approve for me', 'Duyệt thay tôi'), ('Agents without Approve for me', 'Agent không có "Approve for me"'),
+         ('If prompted, choose Allow.', 'Nếu được hỏi, chọn Allow.'), ('Use Add Project to enter a path.', 'Dùng Thêm dự án để nhập đường dẫn.'), ('api key', 'khóa API (api key)'), ('Get API key', 'Lấy API key')]
+SAI += [('Agents without Approve for me', 'Agent không hỗ trợ Duyệt thay tôi'),
+        ('{{agent}} won\'t use Full access as root.', '{{agent}} không dùng Toàn quyền khi chạy dưới root.'),
+        ('If prompted, choose Allow.', 'Nếu được hỏi, chọn Cho phép.'), ('Work started. Use End all again to review.', 'Dùng Kết thúc tất cả lần nữa.'),
+        ('Get API key', 'Lấy khóa API'),
+        ('No subscription plan — API key billing', 'Không có gói đăng ký — tính phí theo khóa API')]
+from kiem_chuoi import NHAN_KHOA_LUON, nhan_chi_bao_ve
+cu = [n for n in NHAN_KHOA_LUON if n not in nhan_chi_bao_ve()]
+if cu: print('CANH BAO nhãn không còn bị khóa, xem lại NHAN_KHOA_LUON:', cu)  # không đỏ: Orca đổi khi dịch bổ sung
 hong = 0
 for en, vi in DUNG:
     l, _ = kiem_cap(en, vi)
