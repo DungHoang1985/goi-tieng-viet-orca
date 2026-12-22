@@ -64,7 +64,7 @@ Phiên sau: kiểm lại `git status`, `python -X utf8 cong-cu/kiem_goi.py refer
 - Còn để ngỏ: hậu tố thời gian thu gọn thanh trạng thái "ph/g/ng" (Orca ghép liền số, "3ng" khó đọc) — chờ ảnh chụp thật mới quyết.
 
 ## 22/12/2026 — sửa theo bảng soát của Muse, bản 0.3.6
-Phiên sau: kiểm lại `git status`, PR của nhánh `DungHoang1985/seapen` và `gh pr checks` trước khi làm tiếp. Kỹ năng nên gọi: orca-plugin-authoring.
+Phiên sau: kiểm lại `git status`, PR của nhánh `DungHoang1985/orca-session-task` và `gh pr checks` trước khi làm tiếp. Kỹ năng nên gọi: orca-plugin-authoring.
 - Bảng từng dòng (nhận/bỏ, lý do, độ tin của Muse 29/40): `ra-soat-giao-dien/BANG-SOAT-MUSE.md`. Nhận 254, bỏ 158; không gửi lô, 0 USD.
 - Máy chặn thêm (`cong-cu/kiem_chuoi.py`): "API key" dịch thành "khóa API"; "Approve for me" dịch "Duyệt giúp tôi". Phân biệt remove/delete chưa chặn được bằng máy: "xóa" đúng hay sai tùy câu.
 - `bots.access.titleMixed` là khóa Orca bảo vệ: đã sửa trong gói nhưng Orca vẫn hiện tiếng Anh.
