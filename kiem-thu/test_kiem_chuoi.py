@@ -111,7 +111,7 @@ SAI = [
     ('<b>Bold</b> text', '</b>Đậm<b> chữ'),                  # đảo thứ tự thẻ
     ('Use Shift+Tab', 'Dùng Shift+Tabs'),                     # "Tabs" không phải phím Tab
 ]
-DUNG += [('Approve for me', 'Duyệt thay tôi'), ('Agents without Approve for me', 'Agent không có "Approve for me"'),
+DUNG += [('Approve for me', 'Phê duyệt thay tôi'), ('Agents without Approve for me', 'Agent không có "Approve for me"'),
          ('If prompted, choose Allow.', 'Nếu được hỏi, chọn Allow.'), ('Use Add Project to enter a path.', 'Dùng Thêm dự án để nhập đường dẫn.'), ('api key', 'khóa API (api key)'), ('Get API key', 'Lấy API key')]
 SAI += [('Agents without Approve for me', 'Agent không hỗ trợ Duyệt thay tôi'),
         ('{{agent}} won\'t use Full access as root.', '{{agent}} không dùng Toàn quyền khi chạy dưới root.'),
@@ -124,6 +124,12 @@ SAI += [('Discard all', 'Hủy tất cả'), ('Dismiss destroys the VM.', 'Bỏ 
         ('Base branch', 'Nhánh gốc'), ('Effort', 'Mức nỗ lực'), ('Start dictation', 'Bắt đầu đọc chính tả'),
         ('Waiting on coordinator', 'Đang chờ điều phối viên'), ('Self-hosted', 'Tự lưu trữ'),
         ('Someone must review ("Hooks need review").', 'Cần người xem ("Hook cần xem xét").')]
+DUNG += [('Approve plan', 'Phê duyệt kế hoạch'), ('Start agent', 'Khởi chạy agent'), ("Setup didn't run.", 'Thiết lập đã không chạy.'),
+         ('Open Home Chat', 'Mở Trò chuyện chính'), ('Chat was rewound.', 'Đã quay về trong cuộc trò chuyện.'), ('No grace', 'Không có thời hạn chạy bù')]
+SAI += [('Approve plan', 'Duyệt kế hoạch'), ('Start agent', 'Khởi động agent'), ("Setup didn't run.", 'Chưa chạy thiết lập.'),
+        ('Open Home Chat', 'Mở trang chủ'), ('Orca resolves the selected host threads.', 'Orca resolve các luồng trên máy chủ.'),
+        ('Choose Forget… to continue.', 'Chọn Gỡ… để tiếp tục.'), ('No grace', 'Không có thời gian chờ bù'),
+        ('Chat was rewound.', 'Đã quay lại cuộc trò chuyện.')]
 from kiem_chuoi import NHAN_KHOA_LUON, nhan_chi_bao_ve
 cu = [n for n in NHAN_KHOA_LUON if n not in nhan_chi_bao_ve()]
 if cu: print('CANH BAO nhãn không còn bị khóa, xem lại NHAN_KHOA_LUON:', cu)  # không đỏ: Orca đổi khi dịch bổ sung

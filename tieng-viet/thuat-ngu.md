@@ -204,3 +204,17 @@ Câu tiếng Anh giống hệt thì dịch giống nhau. Cần khác (nút và t
 | All {{count}} agents ... | Tất cả {{count}} agent đều ... | |
 | Dismiss (thông báo cập nhật) / Dismiss agent | đóng thông báo / ẩn agent | còn lại vẫn "bỏ qua" |
 | Close as ... | Đóng với trạng thái ... | |
+
+## 10. Một khái niệm một cách gọi (23/12/2026, soát lần 3)
+
+| Tiếng Anh | Cách viết | Ghi chú |
+|---|---|---|
+| approve | phê duyệt | kể cả nhãn "Phê duyệt thay tôi" |
+| start / launch an agent | khởi chạy agent | |
+| didn't run | đã không chạy | "chưa chạy" gợi còn chạy sau |
+| Home Chat / Home | Trò chuyện chính / Trang chính | |
+| Forget… (server ghép nối) | Bỏ liên kết… | thay dòng "gỡ" ở mục 9 |
+| Forget (workspace Slack) | Gỡ khỏi Orca | bot vẫn còn bên Slack |
+| Rewind kèm tệp | hoàn tác thay đổi tệp | phải cho biết thay đổi sau đó bị hoàn tác |
+| missed-run grace | thời hạn chạy bù | |
+| host thread (review) | cuộc thảo luận trên GitHub/GitLab | |
