@@ -118,6 +118,12 @@ SAI += [('Agents without Approve for me', 'Agent không hỗ trợ Duyệt thay 
         ('If prompted, choose Allow.', 'Nếu được hỏi, chọn Cho phép.'), ('Work started. Use End all again to review.', 'Dùng Kết thúc tất cả lần nữa.'),
         ('Get API key', 'Lấy khóa API'),
         ('No subscription plan — API key billing', 'Không có gói đăng ký — tính phí theo khóa API')]
+DUNG += [('Discard all', 'Bỏ tất cả'), ('This cancels the merge and can discard fixes.', 'Thao tác này hủy merge và có thể làm mất phần sửa.'),
+         ("Don't forget to save.", 'Đừng quên lưu.'), ('Forget key', 'Xóa key'), ('Base branch', 'Nhánh cơ sở')]
+SAI += [('Discard all', 'Hủy tất cả'), ('Dismiss destroys the VM.', 'Bỏ qua sẽ hủy VM.'), ('Forget key', 'Quên key'),
+        ('Base branch', 'Nhánh gốc'), ('Effort', 'Mức nỗ lực'), ('Start dictation', 'Bắt đầu đọc chính tả'),
+        ('Waiting on coordinator', 'Đang chờ điều phối viên'), ('Self-hosted', 'Tự lưu trữ'),
+        ('Someone must review ("Hooks need review").', 'Cần người xem ("Hook cần xem xét").')]
 from kiem_chuoi import NHAN_KHOA_LUON, nhan_chi_bao_ve
 cu = [n for n in NHAN_KHOA_LUON if n not in nhan_chi_bao_ve()]
 if cu: print('CANH BAO nhãn không còn bị khóa, xem lại NHAN_KHOA_LUON:', cu)  # không đỏ: Orca đổi khi dịch bổ sung
