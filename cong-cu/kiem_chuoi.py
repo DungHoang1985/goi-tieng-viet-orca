@@ -51,6 +51,32 @@ LUAT_NHAT_QUAN += [
      re.compile(r'(?i)^(?!\s*api keys?\s*$).*\bAPI[ -]keys?\b', re.S), re.compile(r'(?i)khóa API')),
 ]
 
+# Soát hai bản dịch 23/12/2026 (bản 0.3.7): chặn các cách dịch đã sửa quay lại khi dịch bổ sung.
+LUAT_NHAT_QUAN += [
+    ('nút/câu "Discard" là "Bỏ", không dùng "Hủy" (trùng Cancel)', re.compile(r'^Discard\b'), re.compile(r'^Hủy')),
+    ('"destroy" (VM) là "xóa", không "hủy"', re.compile(r'(?i)\bdestroy'), re.compile(r'(?i)\bhủy')),
+    ('"forget" là "xóa"/"gỡ", không "quên"', re.compile(r"(?i)^(?!.*(?:don[’']t|never) forget).*\bforg(?:et|ot)", re.S), re.compile(r'(?i)\bquên\b')),
+    ('"base branch/ref" là "nhánh/ref cơ sở"', re.compile(r'(?i)\bbase (?:branch|ref)'), re.compile(r'(?i)(?:nhánh|ref) gốc')),
+    ('"effort" (model) là "mức độ suy luận"', re.compile(r'(?i)\beffort\b'), re.compile(r'(?i)nỗ lực')),
+    ('"dictation" là "nhập bằng giọng nói"', re.compile(r'(?i)\bdictat'), re.compile(r'(?i)chính tả')),
+    ('"coordinator" là "agent điều phối"', re.compile(r'(?i)\bcoordinator'), re.compile(r'(?i)điều phối viên')),
+    # Chữ trên màn hình terminal của Codex (không phải chuỗi của Orca) nên người dùng chỉ thấy tiếng Anh.
+    ('"Hooks need review" giữ nguyên tiếng Anh', re.compile(r'Hooks need review'), re.compile(r'^(?!.*Hooks need review)', re.S)),
+    ('"self-hosted" là "tự vận hành"', re.compile(r'(?i)self[- ]hosted'), re.compile(r'(?i)tự lưu trữ')),
+]
+
+# Soát Muse lần 3 (23/12/2026): một khái niệm một cách gọi. Áp cả khóa Orca bảo vệ để cả gói thống nhất.
+LUAT_CA_GOI = [
+    ('"approve" là "phê duyệt", không "duyệt" trơn', re.compile(r'(?i)\b(?:auto-?)?approv'), re.compile(r'(?<![Pp]hê )(?<![Tt]rình )\b[Dd]uyệt\b')),
+    ('"start/launch an agent" là "khởi chạy agent"', re.compile(r'(?i)\b(?:start|launch)\w* (?:(?:an?|the|new|another) )*agents?\b'), re.compile(r'(?i)(?:khởi động|bắt đầu)(?: một| được)? agent\b')),
+    ('"didn\'t run" là "đã không chạy", không "chưa chạy"', re.compile(r"(?i)\b(?:didn[’']t|did not) run\b"), re.compile(r'(?i)chưa chạy')),
+    ('"Home Chat" là "Trò chuyện chính"', re.compile(r'\bHome Chats?\b'), re.compile(r'^(?!.*Trò chuyện chính)', re.S)),
+    ('"host thread" là cuộc thảo luận trên GitHub/GitLab, không "trên máy chủ"', re.compile(r'(?i)host threads?\b|thread on the host'), re.compile(r'(?i)trên máy chủ')),
+    ('"Forget…" server ghép nối là "Bỏ liên kết…"', re.compile(r'Forget…'), re.compile(r'^(?!.*Bỏ liên kết…)', re.S)),
+    ('"grace" (chạy bù) là "thời hạn chạy bù"', re.compile(r'(?i)missed-run grace|\bgrace period\b|^No grace$'), re.compile(r'(?i)ân hạn|chờ bù')),
+    ('"rewound" là "quay về"', re.compile(r'(?i)\brewound\b'), re.compile(r'(?i)quay lại')),
+]
+
 # Nhóm 1: server chung (của dịch vụ ngoài) = "máy chủ"; còn lại (server Orca, MCP, SSH, Discord, language server) giữ "server".
 SERVER_CHUNG = re.compile(r"(?i)\bserver errors?\b|\bservers? busy\b|provider[’']s servers?|\blocal servers\b|\bthe update server\b")
 
@@ -137,6 +163,7 @@ def kiem_cap(en, vi, khoa=''):
         return ['trống'], cb
     if khoa in KHOA_NOI_MENH_DE and '·' not in vi:
         loi.append('khóa nối mệnh đề phải dùng "·" (Orca không viết thường mệnh đề sau cho tiếng Việt)')
+    loi += [ten for ten, m_en, m_vi in LUAT_CA_GOI if m_en.search(en) and m_vi.search(vi)]
     if not (khoa and bi_bao_ve(khoa)):
         for ten, m_en, m_vi in LUAT_NHAT_QUAN:
             if m_en.search(en) and m_vi.search(vi):
