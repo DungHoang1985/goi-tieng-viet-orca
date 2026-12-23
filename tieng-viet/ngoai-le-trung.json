@@ -235,13 +235,6 @@
       "workspace.links.kind.github_issue": "Issue GitHub"
     }
   },
-  "Grab": {
-    "ly_do": "nút lấy phần tử (\"Lấy\") và hộp xác nhận ảnh chụp (\"Chụp\")",
-    "khoa": {
-      "auto.components.browser.pane.GrabConfirmationSheet.f3575229df": "Chụp",
-      "browser.toolbar.grab": "Lấy"
-    }
-  },
   "Group": {
     "ly_do": "Khóa controls là nhãn điều khiển nhóm theo tiêu chí, khóa groupTag là thẻ danh từ chỉ nhóm người.",
     "khoa": {
@@ -599,7 +592,7 @@
   "Remove": {
     "ly_do": "Gỡ kết nối/plugin/dự án không mất dữ liệu gốc, còn dữ liệu quản lý, lịch sử duyệt và runtime bị xóa thật.",
     "khoa": {
-      "accounts.antigravity.apiKeyRemove": "Gỡ",
+      "accounts.antigravity.apiKeyRemove": "Xóa",
       "accounts.antigravity.remove": "Gỡ",
       "auto.components.right.sidebar.PortsPanel.e740075063": "Gỡ",
       "auto.components.settings.CliSection.9a5f8a4568": "Gỡ",

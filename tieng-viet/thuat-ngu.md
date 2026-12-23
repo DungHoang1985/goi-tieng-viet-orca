@@ -183,3 +183,24 @@ Câu tiếng Anh giống hệt thì dịch giống nhau. Cần khác (nút và t
 
 Đã cân nhắc và giữ cách của gói: "máy chủ" cho host (bản chính thức viết "host"; đổi sẽ đụng hơn 800 câu, chờ quyết), "mức dùng", "ô" (pane), "credit", "API key", "agent con" (child agent).
 | remove khi thao tác xóa hẳn workspace, worktree, tệp, khóa đã lưu, biến, dòng dữ liệu, skill | xóa | "gỡ" chỉ khi tách ra mà dữ liệu còn (gỡ dự án khỏi Orca, gỡ khỏi nhóm, gỡ bộ lọc); hộp xác nhận dọn workspace ghi "Xóa vĩnh viễn" |
+
+## 9. Chốt 23/12/2026 (soát hai bản dịch, bản 0.3.7)
+
+| Tiếng Anh | Cách viết | Ghi chú |
+|---|---|---|
+| base branch / base ref | nhánh cơ sở / ref cơ sở | không "nhánh gốc" |
+| dictation | nhập bằng giọng nói | không "đọc chính tả" |
+| coordinator | agent điều phối | không "điều phối viên" (gợi người thật) |
+| effort (model) | mức độ suy luận | |
+| forget (key, cookie, bộ nhớ) / forget (server ghép nối) | xóa / gỡ | không "quên" |
+| self-hosted | tự vận hành | |
+| annotation | chú thích | |
+| file encoding | bảng mã tệp | "mã hóa" đọc thành encryption |
+| translucent | trong mờ | |
+| rewind | quay về; rewind files = khôi phục tệp | |
+| unload (tab, model) | dỡ | |
+| archive script | script archive | khớp khóa `archive:` trong orca.yaml |
+| weekdays | ngày trong tuần | |
+| All {{count}} agents ... | Tất cả {{count}} agent đều ... | |
+| Dismiss (thông báo cập nhật) / Dismiss agent | đóng thông báo / ẩn agent | còn lại vẫn "bỏ qua" |
+| Close as ... | Đóng với trạng thái ... | |
