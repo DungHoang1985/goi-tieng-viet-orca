@@ -2,6 +2,13 @@
 
 Gói ngôn ngữ (language pack) đưa giao diện [Orca](https://github.com/stablyai/orca) sang tiếng Việt.
 
+> [!IMPORTANT]
+> **Kho này dừng cập nhật từ 23/12/2026.** Orca đã có gói tiếng Việt chính thức, do đội Orca bảo trì.
+>
+> - **Cài gói chính thức:** trong Orca trên máy tính, mở trang Plugin, cài **Tiếng Việt**, rồi chọn ngôn ngữ này trong Cài đặt.
+> - **Báo câu dịch sai:** [stablyai/orca-plugins](https://github.com/stablyai/orca-plugins/issues), kèm câu tiếng Anh, câu tiếng Việt và chỗ hiện.
+> - **English:** this community pack is no longer updated. Please use the official Vietnamese plugin from Orca's plugins page.
+
 > **Bản dịch cộng đồng, không chính thức.** Gói này không do Stably / Orca làm hay bảo trợ. Tên "Orca" thuộc chủ sở hữu của nó.
 
 ## Điểm khác
